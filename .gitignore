@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+.pytest_cache/
+runs/
+lcw_results_*.json
+*.npz
+*.npy
+adapter/
+*.safetensors
+*.bin
+.DS_Store
+my_world.png
+world.png

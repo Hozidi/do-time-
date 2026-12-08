@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "causal-worlds"
+version = "0.1.0"
+description = "SCM simulator, exact Bayes-optimal reference policy and regret gate for training and certifying LLM agents (Learning Causal Worlds)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Hocine Zidi" }]
+dependencies = ["numpy>=1.24", "networkx>=3.0", "matplotlib>=3.6"]
+
+[project.optional-dependencies]
+llm = ["torch>=2.2", "transformers>=4.45", "peft>=0.12", "accelerate>=0.30"]
+modal = ["modal>=0.70"]
+dev = ["pytest>=7"]
+
+[tool.setuptools]
+packages = ["causal_worlds"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning", "ignore::UserWarning", "ignore::FutureWarning"]
