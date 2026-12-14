@@ -1,0 +1,7 @@
+delays,clock noise,"order violations, clock head","order violations, joint head","marginal CRPS, clock head","marginal CRPS, joint head"
+moderate skew,low (r 0.1-0.2),1%,0%,0.051,0.050
+moderate skew,medium (r 0.7-1.4),18%,3%,0.223,0.226
+moderate skew,high (r 2.6-5),56%,9%,0.438,0.437
+heavy skew,low (r 0.1-0.2),25%,14%,0.110,0.111
+heavy skew,medium (r 0.7-1.4),65%,8%,0.464,0.470
+heavy skew,high (r 2.6-5),79%,10%,0.888,0.884

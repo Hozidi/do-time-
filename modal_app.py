@@ -94,7 +94,7 @@ def main(smoke: bool = False, arms: str = "full,partial,control,base", seed: int
          grpo_minutes: int = 0, resume_arm: str = "grpo", grpo_reward: str = "", warmup: int = 0,
          grpo_contexts: int = 0, grpo_group: int = 0, grpo_mode: str = "", grpo_samples: int = 0,
          grpo_decay: bool = False, grpo_decay_by: str = "", recipe: str = "", tier: str = "", world: str = "lcw_pilot_v2",
-         eval_only: bool = False, recover_cbn: bool = False):
+         eval_only: bool = False, recover_cbn: bool = False, train_shifts: str = ""):
     if analyse_runs:   # no training: CKA across every arm of the listed runs (e.g. seed 0 vs seed 1)
         cka = analyse.remote([r.strip() for r in analyse_runs.split(",") if r.strip()])
         print(json.dumps(cka, indent=2) if cka else "no prompt-bank activations found for those runs")
@@ -106,7 +106,7 @@ def main(smoke: bool = False, arms: str = "full,partial,control,base", seed: int
                       grpo_minutes=grpo_minutes, grpo_reward=grpo_reward, warmup=warmup, grpo_contexts=grpo_contexts,
                       grpo_group=grpo_group, grpo_mode=grpo_mode, grpo_samples=grpo_samples, grpo_decay=grpo_decay,
                       grpo_decay_by=grpo_decay_by, eval_only=eval_only, recover_cbn=recover_cbn,
-                      tier=tier, world=world,
+                      tier=tier, world=world, train_shifts=train_shifts,
                       init_adapter=f"/results/{resume_from}/{resume_arm}/adapter" if resume_from else "")
     if resume_from:
         opts["resumed_from"] = f"{resume_from}/{resume_arm}"
@@ -114,13 +114,17 @@ def main(smoke: bool = False, arms: str = "full,partial,control,base", seed: int
     for a in arm_list:
         assert a in ARMS, f"unknown arm {a}; choose from {list(ARMS)}"
     fn = run_arm_l4 if smoke else {"H100": run_arm_h100, "A100-80GB": run_arm_a100}[gpu]
-    if not smoke and opts["grpo_max_minutes"] > 60:
-        fn = run_arm_h100_long
+    if not smoke and gpu == "H100" and (opts["grpo_max_minutes"] > 60 or opts.get("recover_cbn")):
+        fn = run_arm_h100_long   # 4-hour limit: long GRPO, or CBN recovery after a full SFT run
     run_id = (time.strftime("%Y%m%d-%H%M%S") + ("-smoke" if smoke else f"-seed{seed}") + ("-goal" if opts["goal"] else "")
               + (f"-{model.split('/')[-1]}" if model else ""))
     print(f"run {run_id}: {model_name}, arms {arm_list}, opts {opts}")
     download.remote(model_name)
-    calls = [fn.spawn(a, model_name, opts, run_id) for a in arm_list]   # independent calls, not a client-driven map
+    def arm_opts(a):   # --resume-arm same: every arm resumes from its own folder of the earlier run
+        if resume_from and resume_arm == "same":
+            return dict(opts, init_adapter=f"/results/{resume_from}/{a}/adapter")
+        return opts
+    calls = [fn.spawn(a, model_name, arm_opts(a), run_id) for a in arm_list]   # independent calls, not a client-driven map
     for a, c in zip(arm_list, calls):
         print(f"  [{a}] function call {c.object_id}; results land in volume lcw-results under {run_id}/{a}/")
     outs = []

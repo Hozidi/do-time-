@@ -1,0 +1,10 @@
+,robust Bayes,clean Bayes,majority vote,trust the EHR
+clock A alone,0.0,0.27,0.0,0.97
+clock B alone,0.0,0.27,0.0,0.0
+clock C alone,0.0,0.27,0.01,0.0
+clock D alone,0.0,0.27,0.01,0.0
+all four clocks (the server),0.08,1.0,0.98,0.97
+sensor 1 (window light),0.76,0.01,0.01,0.0
+sensor 2 (cortisol) alone,0.0,0.0,0.0,0.0
+sensor 3 (temperature) alone,0.02,0.0,0.01,0.0
+sensors 2 and 3 (the body clock),0.02,0.0,0.01,0.0

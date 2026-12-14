@@ -74,8 +74,13 @@ def _decoder(model):
 
 
 def train_sft(model, tok, data: List[Dict], sym_ids: List[int], epochs: int, batch_size: int, lr: float,
-              device: str, log: Callable[[str], None], seed: int = 0) -> List[float]:
-    """Cross-entropy on the teacher's action at every unmasked decision, restricted to the action tokens."""
+              device: str, log: Callable[[str], None], seed: int = 0, checkpoint: Optional[Callable] = None,
+              ckpt_minutes: float = 5.0, resume_state: Optional[Dict] = None) -> List[float]:
+    """Cross-entropy on the teacher's action at every unmasked decision, restricted to the action tokens.
+
+    checkpoint(step, losses, opt, sched) is called every `ckpt_minutes` of wall-clock time and at the end, so an
+    interrupted run can continue. resume_state (step, losses, opt, sched state dicts, as saved by the checkpoint)
+    continues exactly: the same seeded batch order is replayed without computing the first `step` batches."""
     import torch
     import torch.nn.functional as Fnn
     enc = [encode_example(tok, ex, sym_ids) for ex in data]
@@ -91,11 +96,22 @@ def train_sft(model, tok, data: List[Dict], sym_ids: List[int], epochs: int, bat
         opt, lambda s: min(1.0, (s + 1) / warm) * 0.5 * (1 + math.cos(math.pi * min(1.0, s / total))))
     rng = np.random.default_rng(seed)
     losses, step = [], 0
+    skip = 0
+    if resume_state is not None:
+        opt.load_state_dict(resume_state["opt"])
+        sched.load_state_dict(resume_state["sched"])
+        losses, skip = list(resume_state["losses"]), int(resume_state["step"])
+        log(f"  resuming SFT at step {skip}/{total}")
+    t_ckpt = time.time()
     model.train()
     for ep in range(epochs):
         order = rng.permutation(len(enc))
         for b0 in range(0, len(order), batch_size):
             batch = [enc[i] for i in order[b0:b0 + batch_size]]
+            if skip and step < skip:   # replay the seeded order without training until the checkpointed step
+                if any(e["targets"] for e in batch):
+                    step += 1
+                continue
             L = max(len(e["input_ids"]) for e in batch)
             ids = torch.full((len(batch), L), tok.pad_token_id, dtype=torch.long)
             att = torch.zeros((len(batch), L), dtype=torch.long)
@@ -119,7 +135,12 @@ def train_sft(model, tok, data: List[Dict], sym_ids: List[int], epochs: int, bat
             losses.append(float(loss.item()))
             if step % 50 == 0 or step == total:
                 log(f"  step {step}/{total}  loss {np.mean(losses[-50:]):.4f}")
+            if checkpoint is not None and (time.time() - t_ckpt > 60 * ckpt_minutes):
+                checkpoint(step, losses, opt, sched)
+                t_ckpt = time.time()
     model.eval()
+    if checkpoint is not None:
+        checkpoint(step, losses, opt, sched)
     return losses
 
 
@@ -175,7 +196,9 @@ class LLMPolicy:
         self.records.append({"h": self._last_feats, lat: r.obs[-1][lat].copy(), "mu_O": r.mu_O(),
                              "goal": r.env.ystar.copy(), "mu_known": r.mu_known(), "action": w.action_grid[a].copy(),
                              "t": np.full(r.n, r.k), "shift": np.full(r.n, sidx),
-                             "episode": np.arange(r.n) + 10000 * sidx})
+                             "episode": np.arange(r.n) + 10000 * sidx,
+                             **{f"obs_{k}": np.asarray(r.obs[-1][k], float).copy() for k in w.tiers[r.tier]
+                                if k not in w.action_nodes and k != w.target}})
 
 
 def train_grpo(model, tok, sym_ids, world: World, tier: str, goal: bool, opts: Dict, device: str, log,
@@ -209,7 +232,8 @@ def train_grpo(model, tok, sym_ids, world: World, tier: str, goal: bool, opts: D
                 frac = min(1.0, (time.time() - t0) / (opts["grpo_max_minutes"] * 60))
             for g_ in opt.param_groups:
                 g_["lr"] = opts["grpo_lr"] * (0.1 + 0.9 * 0.5 * (1 + np.cos(np.pi * frac)))
-        shifts = rng.choice(list(world.shifts), B)
+        pool = [x.strip() for x in opts["train_shifts"].split(",")] if opts.get("train_shifts") else list(world.shifts)
+        shifts = rng.choice(pool, B)
         samples, regs, ents = [], [], []
         model.eval()
         if per_state:

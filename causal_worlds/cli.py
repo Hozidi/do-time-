@@ -43,6 +43,8 @@ def _add_train_flags(p: argparse.ArgumentParser):
     p.add_argument("--grpo-decay-by", default="", help="'time' (default, as in the pilot) or 'iters' (reproducible)")
     p.add_argument("--eval-only", action="store_true", help="with --init-adapter: evaluate a trained adapter, no training")
     p.add_argument("--recover-cbn", action="store_true", help="after the gate, recover the CBN from the agent's behaviour")
+    p.add_argument("--train-shifts", default="", help="comma list of shifts for arms that train on all of Sigma "
+                                                      "(held-out design); control arms keep the base shift")
 
 
 def opts_from_args(a) -> dict:
@@ -52,7 +54,8 @@ def opts_from_args(a) -> dict:
                       grpo_minutes=a.grpo_minutes, grpo_reward=a.grpo_reward, warmup=a.warmup,
                       grpo_contexts=a.grpo_contexts, grpo_group=a.grpo_group, grpo_mode=a.grpo_mode,
                       grpo_samples=a.grpo_samples, grpo_decay=a.grpo_decay, grpo_decay_by=a.grpo_decay_by, tier=a.tier,
-                      init_adapter=a.init_adapter, world=a.world, eval_only=a.eval_only, recover_cbn=a.recover_cbn)
+                      init_adapter=a.init_adapter, world=a.world, eval_only=a.eval_only, recover_cbn=a.recover_cbn,
+                      train_shifts=a.train_shifts)
 
 
 def main(argv=None):

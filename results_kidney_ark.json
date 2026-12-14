@@ -1,0 +1,58 @@
+{
+ "n_all": 2578,
+ "n_both": 2433,
+ "primary": {
+  "CKD-EPI 2021 creatinine": {
+   "stage": 47.143444307439374,
+   "below60": 81.99753390875463,
+   "p30": 60.090423345663794,
+   "bias": 15.072851785655004
+  },
+  "CKD-EPI 2021 creatinine + cystatin C": {
+   "stage": 52.56884504726674,
+   "below60": 82.44965063707357,
+   "p30": 70.11919441019317,
+   "bias": 7.006721345950837
+  },
+  "CKD-EPI 2012 cystatin C": {
+   "stage": 48.7875051376901,
+   "below60": 77.96958487464036,
+   "p30": 70.40690505548706,
+   "bias": -0.9363868268899367
+  },
+  "synthetic-world Bayes reader, with body size": {
+   "stage": 53.144266337854496,
+   "below60": 81.2577065351418,
+   "p30": 74.10604192355117,
+   "bias": 1.9556916383590561
+  },
+  "synthetic-world Bayes reader, without body size": {
+   "stage": 54.78832716810522,
+   "below60": 81.62762022194822,
+   "p30": 75.8734073160707,
+   "bias": 1.6911810712610844
+  }
+ },
+ "all_creatinine": {
+  "CKD-EPI 2021 creatinine (all)": {
+   "stage": 47.36229635376261,
+   "below60": 82.00155159038015,
+   "p30": 59.96896819239721,
+   "bias": 14.983784529912533
+  }
+ },
+ "exploratory_after_the_test": {
+  "EXPLORATORY clean-world Bayes reader (no interventions), with body size": {
+   "stage": 52.32223592272914,
+   "below60": 80.72338676531031,
+   "p30": 74.31154952733252,
+   "bias": 0.6259854804059444
+  },
+  "EXPLORATORY clean-world Bayes reader (no interventions), without body size": {
+   "stage": 54.54171804356761,
+   "below60": 81.21660501438554,
+   "p30": 76.03781339909577,
+   "bias": 0.2736683384137564
+  }
+ }
+}

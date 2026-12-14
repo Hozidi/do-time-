@@ -13,3 +13,7 @@ adapter/
 .DS_Store
 my_world.png
 world.png
+*.pt
+
+# Modal run downloads (shared by Drive link, not in git)
+/2026*/

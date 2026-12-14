@@ -1,0 +1,110 @@
+{
+ "normal": {
+  "aware Bayes": 2.6,
+  "robust Bayes": 2.6,
+  "robust Bayes, jet lag in training": 2.6,
+  "clean Bayes": 2.6,
+  "majority vote": 4.3999999999999995,
+  "trust the EHR": 5.4,
+  "always no": 33.6
+ },
+ "EHR clock drifts +3 h": {
+  "aware Bayes": 3.5999999999999996,
+  "robust Bayes": 3.5999999999999996,
+  "robust Bayes, jet lag in training": 3.5999999999999996,
+  "clean Bayes": 31.6,
+  "majority vote": 5.2,
+  "trust the EHR": 39.4,
+  "always no": 32.2
+ },
+ "one device clock random": {
+  "aware Bayes": 3.4000000000000004,
+  "robust Bayes": 3.4000000000000004,
+  "robust Bayes, jet lag in training": 3.4000000000000004,
+  "clean Bayes": 26.6,
+  "majority vote": 2.1999999999999997,
+  "trust the EHR": 5.0,
+  "always no": 33.2
+ },
+ "server +3 h (four clocks wrong)": {
+  "aware Bayes": 1.7999999999999998,
+  "robust Bayes": 2.4,
+  "robust Bayes, jet lag in training": 2.4,
+  "clean Bayes": 38.0,
+  "majority vote": 38.4,
+  "trust the EHR": 38.2,
+  "always no": 30.4
+ },
+ "window sensor blocked": {
+  "aware Bayes": 2.1999999999999997,
+  "robust Bayes": 2.1999999999999997,
+  "robust Bayes, jet lag in training": 2.1999999999999997,
+  "clean Bayes": 2.6,
+  "majority vote": 2.6,
+  "trust the EHR": 4.8,
+  "always no": 30.599999999999998
+ },
+ "patient jet-lagged +6 h": {
+  "aware Bayes": 2.6,
+  "robust Bayes": 21.2,
+  "robust Bayes, jet lag in training": 2.6,
+  "clean Bayes": 2.1999999999999997,
+  "majority vote": 3.0,
+  "trust the EHR": 4.8,
+  "always no": 35.199999999999996
+ },
+ "held out: EHR clock stuck at 08:00": {
+  "aware Bayes": 2.0,
+  "robust Bayes": 2.0,
+  "robust Bayes, jet lag in training": 2.0,
+  "clean Bayes": 48.6,
+  "majority vote": 4.0,
+  "trust the EHR": 60.6,
+  "always no": 39.4
+ },
+ "held out: server frozen at 08:00": {
+  "aware Bayes": 5.6000000000000005,
+  "robust Bayes": 33.6,
+  "robust Bayes, jet lag in training": 33.6,
+  "clean Bayes": 33.6,
+  "majority vote": 20.599999999999998,
+  "trust the EHR": 66.4,
+  "always no": 33.6
+ },
+ "held out: server flipped 12 h": {
+  "aware Bayes": 1.7999999999999998,
+  "robust Bayes": 42.0,
+  "robust Bayes, jet lag in training": 42.0,
+  "clean Bayes": 39.0,
+  "majority vote": 38.800000000000004,
+  "trust the EHR": 38.800000000000004,
+  "always no": 33.2
+ },
+ "no window sensor + EHR clock drifts +3 h": {
+  "aware Bayes": 2.1999999999999997,
+  "robust Bayes": 2.1999999999999997,
+  "robust Bayes, jet lag in training": 2.1999999999999997,
+  "clean Bayes": 34.2,
+  "majority vote": 3.0,
+  "trust the EHR": 45.0,
+  "always no": 37.2
+ },
+ "no window sensor + server +3 h": {
+  "aware Bayes": 2.0,
+  "robust Bayes": 27.400000000000002,
+  "robust Bayes, jet lag in training": 35.6,
+  "clean Bayes": 46.0,
+  "majority vote": 46.800000000000004,
+  "trust the EHR": 45.800000000000004,
+  "always no": 35.4
+ },
+ "server +3 h and patient jet-lagged +3 h": {
+  "aware Bayes": 2.4,
+  "robust Bayes": 4.3999999999999995,
+  "robust Bayes, jet lag in training": 4.3999999999999995,
+  "clean Bayes": 41.199999999999996,
+  "majority vote": 40.8,
+  "trust the EHR": 40.0,
+  "always no": 33.0
+ }
+}

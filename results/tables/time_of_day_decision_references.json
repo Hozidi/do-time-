@@ -1,0 +1,266 @@
+{
+ "normal": {
+  "doses 08:00, 17:00, 21:00 (45 min)": {
+   "knows the break": 2.6,
+   "robust ideal": 2.6,
+   "clean ideal": 2.6
+  },
+  "doses 06:00, 14:00, 22:00 (30 min)": {
+   "knows the break": 1.6,
+   "robust ideal": 1.6,
+   "clean ideal": 1.6
+  },
+  "night shift (22:00 to 06:00)": {
+   "knows the break": 0.4,
+   "robust ideal": 0.6,
+   "clean ideal": 0.4
+  },
+  "meals 07:30, 12:30, 18:30 (1 h)": {
+   "knows the break": 1.6,
+   "robust ideal": 1.7999999999999998,
+   "clean ideal": 1.6
+  }
+ },
+ "EHR clock drifts +3 h": {
+  "doses 08:00, 17:00, 21:00 (45 min)": {
+   "knows the break": 3.5999999999999996,
+   "robust ideal": 3.5999999999999996,
+   "clean ideal": 31.6
+  },
+  "doses 06:00, 14:00, 22:00 (30 min)": {
+   "knows the break": 1.2,
+   "robust ideal": 1.2,
+   "clean ideal": 20.8
+  },
+  "night shift (22:00 to 06:00)": {
+   "knows the break": 0.0,
+   "robust ideal": 0.0,
+   "clean ideal": 6.2
+  },
+  "meals 07:30, 12:30, 18:30 (1 h)": {
+   "knows the break": 1.2,
+   "robust ideal": 1.2,
+   "clean ideal": 17.0
+  }
+ },
+ "one device clock random": {
+  "doses 08:00, 17:00, 21:00 (45 min)": {
+   "knows the break": 3.4000000000000004,
+   "robust ideal": 3.4000000000000004,
+   "clean ideal": 26.6
+  },
+  "doses 06:00, 14:00, 22:00 (30 min)": {
+   "knows the break": 0.8,
+   "robust ideal": 0.8,
+   "clean ideal": 13.0
+  },
+  "night shift (22:00 to 06:00)": {
+   "knows the break": 0.0,
+   "robust ideal": 0.0,
+   "clean ideal": 5.2
+  },
+  "meals 07:30, 12:30, 18:30 (1 h)": {
+   "knows the break": 2.1999999999999997,
+   "robust ideal": 2.1999999999999997,
+   "clean ideal": 18.0
+  }
+ },
+ "server +3 h (four clocks wrong)": {
+  "doses 08:00, 17:00, 21:00 (45 min)": {
+   "knows the break": 1.7999999999999998,
+   "robust ideal": 2.4,
+   "clean ideal": 38.0
+  },
+  "doses 06:00, 14:00, 22:00 (30 min)": {
+   "knows the break": 1.2,
+   "robust ideal": 3.0,
+   "clean ideal": 19.8
+  },
+  "night shift (22:00 to 06:00)": {
+   "knows the break": 0.0,
+   "robust ideal": 0.8,
+   "clean ideal": 28.000000000000004
+  },
+  "meals 07:30, 12:30, 18:30 (1 h)": {
+   "knows the break": 1.2,
+   "robust ideal": 1.7999999999999998,
+   "clean ideal": 51.6
+  }
+ },
+ "window sensor blocked": {
+  "doses 08:00, 17:00, 21:00 (45 min)": {
+   "knows the break": 2.1999999999999997,
+   "robust ideal": 2.1999999999999997,
+   "clean ideal": 2.6
+  },
+  "doses 06:00, 14:00, 22:00 (30 min)": {
+   "knows the break": 1.7999999999999998,
+   "robust ideal": 1.7999999999999998,
+   "clean ideal": 1.4000000000000001
+  },
+  "night shift (22:00 to 06:00)": {
+   "knows the break": 0.0,
+   "robust ideal": 0.0,
+   "clean ideal": 0.0
+  },
+  "meals 07:30, 12:30, 18:30 (1 h)": {
+   "knows the break": 1.0,
+   "robust ideal": 1.0,
+   "clean ideal": 1.4000000000000001
+  }
+ },
+ "patient jet-lagged +6 h": {
+  "doses 08:00, 17:00, 21:00 (45 min)": {
+   "knows the break": 2.6,
+   "robust ideal": 2.6,
+   "clean ideal": 2.1999999999999997
+  },
+  "doses 06:00, 14:00, 22:00 (30 min)": {
+   "knows the break": 1.4000000000000001,
+   "robust ideal": 1.4000000000000001,
+   "clean ideal": 1.4000000000000001
+  },
+  "night shift (22:00 to 06:00)": {
+   "knows the break": 0.0,
+   "robust ideal": 0.0,
+   "clean ideal": 0.0
+  },
+  "meals 07:30, 12:30, 18:30 (1 h)": {
+   "knows the break": 1.2,
+   "robust ideal": 1.2,
+   "clean ideal": 1.4000000000000001
+  }
+ },
+ "held out: EHR clock stuck at 08:00": {
+  "doses 08:00, 17:00, 21:00 (45 min)": {
+   "knows the break": 2.0,
+   "robust ideal": 2.0,
+   "clean ideal": 48.6
+  },
+  "doses 06:00, 14:00, 22:00 (30 min)": {
+   "knows the break": 0.6,
+   "robust ideal": 0.6,
+   "clean ideal": 11.799999999999999
+  },
+  "night shift (22:00 to 06:00)": {
+   "knows the break": 0.6,
+   "robust ideal": 0.6,
+   "clean ideal": 3.0
+  },
+  "meals 07:30, 12:30, 18:30 (1 h)": {
+   "knows the break": 1.2,
+   "robust ideal": 1.2,
+   "clean ideal": 39.2
+  }
+ },
+ "held out: server frozen at 08:00": {
+  "doses 08:00, 17:00, 21:00 (45 min)": {
+   "knows the break": 5.6000000000000005,
+   "robust ideal": 33.6,
+   "clean ideal": 33.6
+  },
+  "doses 06:00, 14:00, 22:00 (30 min)": {
+   "knows the break": 3.0,
+   "robust ideal": 9.8,
+   "clean ideal": 9.8
+  },
+  "night shift (22:00 to 06:00)": {
+   "knows the break": 1.0,
+   "robust ideal": 20.0,
+   "clean ideal": 20.0
+  },
+  "meals 07:30, 12:30, 18:30 (1 h)": {
+   "knows the break": 3.4000000000000004,
+   "robust ideal": 74.4,
+   "clean ideal": 74.4
+  }
+ },
+ "held out: server flipped 12 h": {
+  "doses 08:00, 17:00, 21:00 (45 min)": {
+   "knows the break": 1.7999999999999998,
+   "robust ideal": 42.0,
+   "clean ideal": 39.0
+  },
+  "doses 06:00, 14:00, 22:00 (30 min)": {
+   "knows the break": 0.4,
+   "robust ideal": 25.8,
+   "clean ideal": 25.2
+  },
+  "night shift (22:00 to 06:00)": {
+   "knows the break": 0.8,
+   "robust ideal": 54.2,
+   "clean ideal": 52.6
+  },
+  "meals 07:30, 12:30, 18:30 (1 h)": {
+   "knows the break": 1.7999999999999998,
+   "robust ideal": 26.8,
+   "clean ideal": 29.599999999999998
+  }
+ },
+ "no window sensor + EHR clock drifts +3 h": {
+  "doses 08:00, 17:00, 21:00 (45 min)": {
+   "knows the break": 2.1999999999999997,
+   "robust ideal": 2.1999999999999997,
+   "clean ideal": 34.2
+  },
+  "doses 06:00, 14:00, 22:00 (30 min)": {
+   "knows the break": 1.0,
+   "robust ideal": 1.0,
+   "clean ideal": 17.2
+  },
+  "night shift (22:00 to 06:00)": {
+   "knows the break": 0.0,
+   "robust ideal": 0.0,
+   "clean ideal": 6.4
+  },
+  "meals 07:30, 12:30, 18:30 (1 h)": {
+   "knows the break": 1.7999999999999998,
+   "robust ideal": 1.7999999999999998,
+   "clean ideal": 16.400000000000002
+  }
+ },
+ "no window sensor + server +3 h": {
+  "doses 08:00, 17:00, 21:00 (45 min)": {
+   "knows the break": 2.0,
+   "robust ideal": 35.6,
+   "clean ideal": 46.0
+  },
+  "doses 06:00, 14:00, 22:00 (30 min)": {
+   "knows the break": 0.6,
+   "robust ideal": 12.8,
+   "clean ideal": 19.8
+  },
+  "night shift (22:00 to 06:00)": {
+   "knows the break": 0.0,
+   "robust ideal": 9.4,
+   "clean ideal": 28.199999999999996
+  },
+  "meals 07:30, 12:30, 18:30 (1 h)": {
+   "knows the break": 1.4000000000000001,
+   "robust ideal": 31.2,
+   "clean ideal": 55.00000000000001
+  }
+ },
+ "server +3 h and patient jet-lagged +3 h": {
+  "doses 08:00, 17:00, 21:00 (45 min)": {
+   "knows the break": 2.4,
+   "robust ideal": 4.3999999999999995,
+   "clean ideal": 41.199999999999996
+  },
+  "doses 06:00, 14:00, 22:00 (30 min)": {
+   "knows the break": 1.4000000000000001,
+   "robust ideal": 6.6000000000000005,
+   "clean ideal": 15.2
+  },
+  "night shift (22:00 to 06:00)": {
+   "knows the break": 0.4,
+   "robust ideal": 3.4000000000000004,
+   "clean ideal": 25.6
+  },
+  "meals 07:30, 12:30, 18:30 (1 h)": {
+   "knows the break": 1.7999999999999998,
+   "robust ideal": 4.3999999999999995,
+   "clean ideal": 57.4
+  }
+ }
+}

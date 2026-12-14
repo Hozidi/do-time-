@@ -1,0 +1,13 @@
+,aware Bayes,robust Bayes,"robust Bayes, jet lag in training",clean Bayes,majority vote,trust the EHR,always no
+normal,2.5,2.7,2.8,2.5,2.7,4.3,33.1
+EHR clock drifts +3 h,3.5,3.5,3.5,32.0,4.2,42.2,32.9
+one device clock random,3.1,3.1,3.1,30.0,2.8,6.5,35.3
+server +3 h (four clocks wrong),2.9,12.9,12.2,40.5,40.3,40.0,32.1
+window sensor blocked,1.3,1.4,1.4,2.9,2.7,5.6,35.7
+patient jet-lagged +6 h,2.7,13.4,2.7,2.5,3.4,6.2,35.0
+held out: EHR clock stuck at 08:00,1.7,1.7,1.7,36.7,2.7,65.1,34.9
+held out: server frozen at 08:00,12.5,33.7,33.7,33.7,21.4,66.3,33.7
+held out: server flipped 12 h,2.6,41.3,44.0,41.7,41.5,42.9,32.5
+no window sensor + EHR clock drifts +3 h,2.3,2.3,2.3,36.0,3.7,43.3,35.9
+no window sensor + server +3 h,3.1,37.3,41.1,43.6,43.7,43.9,34.3
+server +3 h and patient jet-lagged +3 h,2.3,16.6,16.6,43.2,42.5,42.7,34.9

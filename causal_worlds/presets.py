@@ -91,6 +91,15 @@ def hvac_periodic() -> World:
 PRESETS = {"lcw_pilot_v2": lcw_pilot_v2, "hvac_notebook": hvac_notebook, "hvac_periodic": hvac_periodic}
 
 
+def patient_time_v0() -> World:
+    """Fake patient with a hidden timeline and a fallible hospital record (see patient_time_world.py)."""
+    from .patient_time_world import make_world
+    return make_world()
+
+
+PRESETS["patient_time_v0"] = patient_time_v0
+
+
 def get_world(spec: str = "lcw_pilot_v2") -> World:
     """A preset name, or 'path/to/file.py:function' returning a World."""
     if spec in PRESETS:

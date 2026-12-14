@@ -65,7 +65,7 @@ def build_opts(smoke: bool = False, seed: int = 0, goal: bool = False, recipe: s
                grpo_reward: str = "", warmup: int = 0, grpo_contexts: int = 0, grpo_group: int = 0,
                grpo_mode: str = "", grpo_samples: int = 0, grpo_decay: bool = False, grpo_decay_by: str = "", tier: str = "",
                init_adapter: str = "", world: str = "lcw_pilot_v2", eval_only: bool = False,
-               recover_cbn: bool = False) -> Dict:
+               recover_cbn: bool = False, train_shifts: str = "") -> Dict:
     """Same flag semantics as reference/pilot.py (0, -1 or "" mean 'not given'), plus recipe, tier and world."""
     opts = dict(SMOKE_OPTS if smoke else DEFAULT_OPTS, seed=seed, goal=goal)
     if recipe:
@@ -118,10 +118,23 @@ def build_opts(smoke: bool = False, seed: int = 0, goal: bool = False, recipe: s
         opts["eval_only"] = True
     if recover_cbn:
         opts["recover_cbn"] = True
+    if train_shifts:   # comma list; applies only to arms that would otherwise train on every shift (held-out design)
+        opts["train_shifts"] = train_shifts
     return opts
 
 
-def _train_shifts(world: World, spec: str) -> List[str]:
+def _train_shifts(world: World, spec: str, override: str = "") -> List[str]:
+    """Shifts an arm trains on. `override` (a comma list from --train-shifts) replaces "all" only, so control arms
+    (base shift) and untrained arms are unaffected; the gate still evaluates every shift in Sigma."""
+    if override and spec == "all":
+        names = [x.strip() for x in override.split(",") if x.strip()]
+        unknown = [x for x in names if x not in world.shifts]
+        if unknown:
+            raise KeyError(f"unknown training shifts {unknown}; world {world.name!r} has {list(world.shifts)}")
+        if len(world.shifts) % len(names):
+            raise ValueError(f"{len(names)} training shifts do not divide the {len(world.shifts)} shifts of Sigma, "
+                             f"so the SFT data size could not be matched to the control arm")
+        return names
     return {"all": list(world.shifts), "base": [world.base_shift], "none": []}[spec]
 
 
@@ -136,7 +149,7 @@ def run_arm(arm: str, model_name: str, opts: Dict, out_dir: str, device: str = "
     t0 = time.time()
     spec = ARMS[arm]
     tier, goal = opts.get("tier") or spec["tier"], bool(opts.get("goal", False))
-    train_shifts = _train_shifts(world, spec["train_shifts"])
+    train_shifts = _train_shifts(world, spec["train_shifts"], opts.get("train_shifts", ""))
     lat = world.latent
     torch.manual_seed(opts["seed"])
     os.makedirs(out_dir, exist_ok=True)
@@ -201,8 +214,25 @@ def run_arm(arm: str, model_name: str, opts: Dict, out_dir: str, device: str = "
                                  opts["episodes_per_shift"] * (len(world.shifts) // len(train_shifts)),
                                  seed=opts["seed"], goal=goal)
             log(f"[{arm}] SFT on {len(data)} episodes ({sum(sum(e['loss_mask']) for e in data)} supervised actions)")
+
+            def _sft_ckpt(step_, losses_, opt_, sched_):
+                model.save_pretrained(os.path.join(out_dir, "adapter"))
+                torch.save({"step": step_, "losses": losses_, "opt": opt_.state_dict(), "sched": sched_.state_dict()},
+                           os.path.join(out_dir, "sft_state.pt"))
+                with open(os.path.join(out_dir, "checkpoint.json"), "w") as f_:
+                    json.dump({"phase": "sft", "step": step_, "opts": opts}, f_, indent=2, default=float)
+                if on_commit is not None:
+                    on_commit()
+                log(f"  [checkpoint] SFT step {step_}: adapter and optimiser state saved in {out_dir}")
+
+            resume_state = None
+            if opts.get("init_adapter"):   # resuming an interrupted SFT arm: continue from its saved step
+                state_path = os.path.join(os.path.dirname(opts["init_adapter"].rstrip("/")), "sft_state.pt")
+                if os.path.exists(state_path):
+                    resume_state = torch.load(state_path, map_location="cpu", weights_only=False)
             losses = llm.train_sft(model, tok, data, sym_ids, opts["epochs"], opts["batch_size"], opts["lr"], device,
-                                   log, seed=opts["seed"])
+                                   log, seed=opts["seed"], checkpoint=_sft_ckpt,
+                                   ckpt_minutes=opts.get("sft_ckpt_minutes", 5), resume_state=resume_state)
     t_train = time.time() - t0
     cfg_ = model.get_base_model().config if hasattr(model, "get_base_model") else model.config
     n_layers = cfg_.num_hidden_layers
