@@ -1,4 +1,4 @@
-# A Brief History of do(Time): causal world models of latent time for clinical decisions
+# A Brief History of do(Time): Learning Time as a Latent Cause
 
 Code for a short report on one capability: **telling a broken clock from a changed time**.
 
@@ -86,6 +86,11 @@ MIT.
 
 ---
 
-*On the title:* Hawking's *A Brief History of Time*, Pearl's do-operator, and doing time, which is where timing
-errors in a clinic can end up. Sublime (and Lana Del Rey) fans may spot a fourth. The six pages stay straight-faced;
-the joke lives only here.
+### On the title
+
+*A Brief History of do(Time)* carries four layers of meaning:
+
+* **A Brief History** — the *causal sequence* pillar: reconstructing chronology from event order and causal delays when clocks are noisy or absent.
+* **$\mathrm{do}(\text{Time})$** — the *interventional* pillar: treating observation time as a latent cause in a structural causal model and distinguishing $p(x \mid \mathrm{do}(\cdot))$ from observational fit $p(x)$.
+* **A nod to DAMTP** — Stephen Hawking's *A Brief History of Time*, written at Cambridge's Department of Applied Mathematics and Theoretical Physics.
+* **"Doin' Time"** — a quiet nod to Sublime / Lana Del Rey, and to the stakes of being trapped by a broken clock in a clinical setting.
