@@ -63,7 +63,7 @@ A Brief History of do(Time) carries four layers of meaning:
 
 ---
 
-**Use of AI tools.** The ideas, experimental design and interpretation are my own. AI tools helped edit the prose, and the code was written with AI assistance from my design; I ran and checked every result.
+**Use of AI tools.** The ideas, experimental design and interpretation are my own. AI tools helped edit the prose, work through and check proof steps, and write the code from my designs. I verified every proof and result.
 
 I used Modal's free compute credits for the experiments.
 
