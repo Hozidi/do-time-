@@ -2,7 +2,7 @@
 
 The weights are too large for GitHub.
 
-**Download: [PASTE THE GOOGLE DRIVE LINK HERE](PASTE_THE_GOOGLE_DRIVE_LINK_HERE)**
+**Download: [PASTE THE GOOGLE DRIVE LINK HERE](https://drive.google.com/drive/folders/1MDIWUz_PbhHBA4_aSHaYWXCemfeL-XDh?usp=share_link)**
 
 Put the downloaded folders here, so that the paths look like this:
 
