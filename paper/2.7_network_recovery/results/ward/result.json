@@ -1,0 +1,100 @@
+{
+  "kind": "ward",
+  "source": "15696d6bdaf989d01e40157aefcd292252b929c4505d2dcd5b677842eb36b967",
+  "plan": "503e71953467846d2d3e8fa7535d15422e029938db68b2084c731b1bacefd46a",
+  "data_seed": 840371,
+  "seed": 840391,
+  "recovered": true,
+  "recovery": {
+    "passed": true,
+    "edges": [
+      "T->X",
+      "T->Y"
+    ],
+    "q_error": 0.005393379612972815,
+    "second_q_difference": 0.0011693160013237502,
+    "queries": 648,
+    "rows": {
+      "T": {
+        "max_tv": 0.009212427869486485,
+        "max_entry": 0.006179770757489544,
+        "row_error": 0.011724854677196528,
+        "smallest": 0.10567685589519649,
+        "second_difference": 0.0010055146257186287
+      },
+      "X": {
+        "max_tv": 0.007398523633040055,
+        "max_entry": 0.0060851600911756565,
+        "row_error": 0.0029583489783930883,
+        "smallest": 0.02767715732856635,
+        "second_difference": 0.001508982959806171
+      },
+      "Y": {
+        "max_tv": 0.008118245578713462,
+        "max_entry": 0.006342007175950237,
+        "row_error": 0.0036450599439659115,
+        "smallest": 0.027652985220902426,
+        "second_difference": 0.0016785429985360922
+      }
+    }
+  },
+  "worst_in_family_pp": 0.06656198160000099,
+  "checkpoint": "59ad328256be27053004c05d2cf04467dce30130abbad0b254a804d73f728ecf",
+  "held_out_evaluated": true,
+  "pairs": {
+    "n": 4,
+    "passed": 0,
+    "mean_agent_pct": 17.579756621447643,
+    "mean_bayes_pct": 9.413600792444571,
+    "mean_regression_pct": 9.417450494695073,
+    "regression_passes": 4,
+    "mean_gap_pp": 8.16615582900307,
+    "worst_gap_pp": 18.165520552615998,
+    "posterior_tv": 0.39037723008945135,
+    "naive_controls_fail": 4,
+    "all_controls_fail": 0,
+    "agent_passes_where_all_controls_fail": 0
+  },
+  "novel": {
+    "n": 27,
+    "passed": 0,
+    "mean_agent_pct": 24.004184652275796,
+    "mean_bayes_pct": 10.081086209051787,
+    "mean_regression_pct": 10.08662091316268,
+    "regression_passes": 27,
+    "mean_gap_pp": 13.923098443224013,
+    "worst_gap_pp": 63.204128495930526,
+    "posterior_tv": 0.5727857384064902,
+    "naive_controls_fail": 21,
+    "all_controls_fail": 0,
+    "agent_passes_where_all_controls_fail": 0
+  },
+  "singles": {
+    "n": 6,
+    "passed": 0,
+    "mean_agent_pct": 15.987930536401397,
+    "mean_bayes_pct": 8.571830531205453,
+    "mean_regression_pct": 8.580684807504653,
+    "regression_passes": 6,
+    "mean_gap_pp": 7.416100005195937,
+    "worst_gap_pp": 23.211799064519877,
+    "posterior_tv": 0.4189479864208119,
+    "naive_controls_fail": 0,
+    "all_controls_fail": 0,
+    "agent_passes_where_all_controls_fail": 0
+  },
+  "mixed": {
+    "n": 21,
+    "passed": 0,
+    "mean_agent_pct": 26.29454297109706,
+    "mean_bayes_pct": 10.512302117007883,
+    "mean_regression_pct": 10.516888371922114,
+    "regression_passes": 21,
+    "mean_gap_pp": 15.782240854089176,
+    "worst_gap_pp": 63.204128495930526,
+    "posterior_tv": 0.6167393818309697,
+    "naive_controls_fail": 21,
+    "all_controls_fail": 0,
+    "agent_passes_where_all_controls_fail": 0
+  }
+}

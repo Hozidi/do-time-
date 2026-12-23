@@ -1,9 +1,10 @@
-"""Learning Causal Worlds: SCM simulator, exact Bayes-optimal reference policy and regret gate for LLM agents."""
-from .world import World, Exogenous, Linear, Polynomial, Custom, Constant
-from .simulator import EnvBatch, CausalWorldSimulator
-from .filtering import ShiftFilter
-from .rollout import Rollout, gate_table, run_policy, reference_policies, expected_regret, snap_idx, DELTA
-from .recovery import recover_cbn, true_effects
-from .presets import get_world, lcw_pilot_v2, hvac_notebook, hvac_periodic, PRESETS
+"""
+The simulated hospital ward and the model that reads it (Sections 2.2 to 2.6 of the paper).
 
-__version__ = "0.1.0"
+  time_of_day_world   the ward: hidden time, four clocks on one server, daylight, cortisol, temperature, and the faults
+  interventions       moving one clock, one source, or time itself
+  time_of_day_pfn     WardPFN, the transformer that reads a whole ward and returns a distribution over the hour
+  world3              the ward in which any one source can shift (Section 2.5, "Removing the trusted reference")
+  kidney_world, kidney_time   Appendix C
+  ward_recovery       Appendices D and E
+"""

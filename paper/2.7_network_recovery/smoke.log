@@ -1,0 +1,22 @@
+control main True ['T->X', 'T->Y'] 0.0011468523004081188
+control rewired False ['T->X', 'X->Y'] 0.4276151194155795
+control prior False ['T->X', 'T->Y'] 0.09033644826788656
+control noisy True ['T->X', 'T->Y'] 0.015738440948782628
+control observational False [] 0.37171521212885295
+ward step 1 loss 13.918336868286133
+Resume step 3
+ward step 6 loss 13.867115020751953
+ward step 1 loss 13.918336868286133
+ward step 6 loss 13.867115020751953
+ward resume exact
+wardfresh False ['X->T', 'Y->T'] q err 0.4366153331285112 max tv 1.1390916445272274 worst regret 0.49659950240000006
+ward failed gate blocked
+qwen step 1 loss 13.882978439331055
+Resume step 3
+qwen step 6 loss 13.837773323059082
+qwen step 1 loss 13.882978439331055
+qwen step 6 loss 13.837773323059082
+qwen resume exact
+qwenfresh False ['X->T', 'Y->T'] q err 0.43245731310897995 max tv 1.126490970350897 worst regret 0.5946743984
+qwen failed gate blocked
+Local integration passed

@@ -1,0 +1,116 @@
+{
+ "World 3": {
+  "clock noise (h)": {
+   "estimate": 0.15,
+   "spread across replicates": 0.0002,
+   "truth": 0.15
+  },
+  "server: mean clock offset (h)": {
+   "estimate": 0.0,
+   "spread across replicates": 0.0005,
+   "truth": 0.0
+  },
+  "daylight phase (h)": {
+   "estimate": -0.0004,
+   "spread across replicates": 0.002,
+   "truth": 0.0
+  },
+  "daylight half-length (h)": {
+   "estimate": 12.0024,
+   "spread across replicates": 0.0109,
+   "truth": 12.0
+  },
+  "light noise": {
+   "estimate": 0.0701,
+   "spread across replicates": 0.0003,
+   "truth": 0.07
+  },
+  "body noise": {
+   "estimate": 0.1497,
+   "spread across replicates": 0.0005,
+   "truth": 0.15
+  },
+  "chronotype spread (h)": {
+   "estimate": 0.7469,
+   "spread across replicates": 0.0117,
+   "truth": 0.75
+  },
+  "corr(cortisol offset, temperature offset)": {
+   "estimate": 0.5463,
+   "spread across replicates": 0.0103,
+   "truth": null
+  },
+  "cortisol phase error (h)": {
+   "estimate": 0.0064,
+   "spread across replicates": 0.0124,
+   "truth": 0.0
+  },
+  "temperature phase error (h)": {
+   "estimate": -0.0075,
+   "spread across replicates": 0.0062,
+   "truth": 0.0
+  },
+  "prior: uniform weight": {
+   "estimate": 0.5051,
+   "spread across replicates": 0.0076,
+   "truth": 0.5
+  }
+ },
+ "control: body as two sources": {
+  "clock noise (h)": {
+   "estimate": 0.15,
+   "spread across replicates": 0.0002,
+   "truth": 0.15
+  },
+  "server: mean clock offset (h)": {
+   "estimate": 0.0,
+   "spread across replicates": 0.0005,
+   "truth": 0.0
+  },
+  "daylight phase (h)": {
+   "estimate": -0.0004,
+   "spread across replicates": 0.002,
+   "truth": 0.0
+  },
+  "daylight half-length (h)": {
+   "estimate": 12.0024,
+   "spread across replicates": 0.0109,
+   "truth": 12.0
+  },
+  "light noise": {
+   "estimate": 0.0701,
+   "spread across replicates": 0.0003,
+   "truth": 0.07
+  },
+  "body noise": {
+   "estimate": 0.1499,
+   "spread across replicates": 0.0005,
+   "truth": 0.15
+  },
+  "chronotype spread (h)": {
+   "estimate": 0.0153,
+   "spread across replicates": 0.0342,
+   "truth": 0.75
+  },
+  "corr(cortisol offset, temperature offset)": {
+   "estimate": -0.0128,
+   "spread across replicates": 0.0145,
+   "truth": null
+  },
+  "cortisol phase error (h)": {
+   "estimate": 0.0064,
+   "spread across replicates": 0.0124,
+   "truth": 0.0
+  },
+  "temperature phase error (h)": {
+   "estimate": -0.0097,
+   "spread across replicates": 0.0142,
+   "truth": 0.0
+  },
+  "prior: uniform weight": {
+   "estimate": 0.5051,
+   "spread across replicates": 0.0076,
+   "truth": 0.5
+  }
+ }
+}

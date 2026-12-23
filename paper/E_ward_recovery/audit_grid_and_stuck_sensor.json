@@ -1,0 +1,282 @@
+{
+ "told: nothing": {
+  "as used": 1.9,
+  "stuck fixed": 1.9,
+  "both fixed": 1.3,
+  "agent 4242": 1.9,
+  "agent 4243": 1.9
+ },
+ "told: server": {
+  "as used": 1.5,
+  "stuck fixed": 1.5,
+  "both fixed": 1.3,
+  "agent 4242": 1.9,
+  "agent 4243": 1.4
+ },
+ "told: daylight": {
+  "as used": 1.0,
+  "stuck fixed": 1.0,
+  "both fixed": 0.5,
+  "agent 4242": 0.9,
+  "agent 4243": 1.1
+ },
+ "told: body": {
+  "as used": 2.3,
+  "stuck fixed": 2.3,
+  "both fixed": 1.1,
+  "agent 4242": 2.2,
+  "agent 4243": 2.2
+ },
+ "told: one clock mapped": {
+  "as used": 1.6,
+  "stuck fixed": 1.6,
+  "both fixed": 0.6,
+  "agent 4242": 1.8,
+  "agent 4243": 1.9
+ },
+ "told: light node": {
+  "as used": 2.4,
+  "stuck fixed": 2.4,
+  "both fixed": 1.7,
+  "agent 4242": 2.4,
+  "agent 4243": 2.4
+ },
+ "told: cortisol": {
+  "as used": 2.0,
+  "stuck fixed": 2.0,
+  "both fixed": 1.3,
+  "agent 4242": 2.0,
+  "agent 4243": 1.9
+ },
+ "told: temperature": {
+  "as used": 1.7,
+  "stuck fixed": 1.7,
+  "both fixed": 0.9,
+  "agent 4242": 1.7,
+  "agent 4243": 1.8
+ },
+ "told: no clocks": {
+  "as used": 7.5,
+  "stuck fixed": 7.5,
+  "both fixed": 7.2,
+  "agent 4242": 7.6,
+  "agent 4243": 7.5
+ },
+ "told: no clocks, daylight": {
+  "as used": 8.9,
+  "stuck fixed": 8.9,
+  "both fixed": 8.6,
+  "agent 4242": 8.9,
+  "agent 4243": 8.9
+ },
+ "told: no clocks, light node": {
+  "as used": 14.0,
+  "stuck fixed": 14.0,
+  "both fixed": 13.3,
+  "agent 4242": 14.2,
+  "agent 4243": 14.4
+ },
+ "told: no clocks, body": {
+  "as used": 7.2,
+  "stuck fixed": 7.2,
+  "both fixed": 7.0,
+  "agent 4242": 7.5,
+  "agent 4243": 7.2
+ },
+ "told: no clocks, cortisol": {
+  "as used": 6.3,
+  "stuck fixed": 6.3,
+  "both fixed": 6.5,
+  "agent 4242": 6.5,
+  "agent 4243": 6.5
+ },
+ "told: no clocks, temperature": {
+  "as used": 7.4,
+  "stuck fixed": 7.4,
+  "both fixed": 6.8,
+  "agent 4242": 7.1,
+  "agent 4243": 7.1
+ },
+ "told: no clocks or light": {
+  "as used": 27.8,
+  "stuck fixed": 27.8,
+  "both fixed": 27.6,
+  "agent 4242": 27.6,
+  "agent 4243": 27.8
+ },
+ "told: no clocks or light, body": {
+  "as used": 27.5,
+  "stuck fixed": 27.5,
+  "both fixed": 27.0,
+  "agent 4242": 27.4,
+  "agent 4243": 27.6
+ },
+ "told: no clocks or light, cortisol": {
+  "as used": 27.1,
+  "stuck fixed": 27.1,
+  "both fixed": 28.2,
+  "agent 4242": 27.5,
+  "agent 4243": 27.3
+ },
+ "told: no clocks or body": {
+  "as used": 7.8,
+  "stuck fixed": 7.8,
+  "both fixed": 8.2,
+  "agent 4242": 7.8,
+  "agent 4243": 7.8
+ },
+ "told: no clocks or body, daylight": {
+  "as used": 9.3,
+  "stuck fixed": 9.3,
+  "both fixed": 8.4,
+  "agent 4242": 8.9,
+  "agent 4243": 9.3
+ },
+ "told: no clocks or body, light node": {
+  "as used": 13.8,
+  "stuck fixed": 13.8,
+  "both fixed": 14.5,
+  "agent 4242": 13.8,
+  "agent 4243": 13.8
+ },
+ "mixture: light only: daylight +2 h": {
+  "as used": 17.6,
+  "stuck fixed": 17.6,
+  "both fixed": 17.5,
+  "agent 4242": 17.5,
+  "agent 4243": 17.6
+ },
+ "mixture: light only: daylight -1 h": {
+  "as used": 14.2,
+  "stuck fixed": 14.2,
+  "both fixed": 14.4,
+  "agent 4242": 14.2,
+  "agent 4243": 14.2
+ },
+ "mixture: light only: light level +0.2": {
+  "as used": 7.9,
+  "stuck fixed": 7.9,
+  "both fixed": 8.0,
+  "agent 4242": 7.8,
+  "agent 4243": 7.7
+ },
+ "mixture: body only: body +2 h": {
+  "as used": 33.7,
+  "stuck fixed": 33.7,
+  "both fixed": 33.8,
+  "agent 4242": 33.7,
+  "agent 4243": 33.4
+ },
+ "mixture: body only: body -1 h": {
+  "as used": 30.6,
+  "stuck fixed": 30.6,
+  "both fixed": 30.5,
+  "agent 4242": 30.3,
+  "agent 4243": 30.4
+ },
+ "mixture: body only: cortisol level +0.3": {
+  "as used": 26.6,
+  "stuck fixed": 26.6,
+  "both fixed": 27.3,
+  "agent 4242": 26.8,
+  "agent 4243": 26.8
+ },
+ "mixture: body only: temperature level -0.3": {
+  "as used": 27.7,
+  "stuck fixed": 27.7,
+  "both fixed": 28.1,
+  "agent 4242": 28.0,
+  "agent 4243": 28.0
+ },
+ "mixture: light and body: daylight +2 h": {
+  "as used": 10.5,
+  "stuck fixed": 10.5,
+  "both fixed": 10.3,
+  "agent 4242": 10.6,
+  "agent 4243": 10.4
+ },
+ "mixture: light and body: body +2 h": {
+  "as used": 8.4,
+  "stuck fixed": 8.4,
+  "both fixed": 8.3,
+  "agent 4242": 8.3,
+  "agent 4243": 8.4
+ },
+ "mixture: clocks only: server +3 h": {
+  "as used": 12.0,
+  "stuck fixed": 12.0,
+  "both fixed": 10.3,
+  "agent 4242": 12.1,
+  "agent 4243": 12.3
+ },
+ "mixture: clocks only: clock 1 +0.5 h": {
+  "as used": 1.6,
+  "stuck fixed": 1.6,
+  "both fixed": 1.5,
+  "agent 4242": 1.9,
+  "agent 4243": 1.9
+ },
+ "mixture: light and clocks: server +1 h": {
+  "as used": 2.2,
+  "stuck fixed": 2.2,
+  "both fixed": 1.3,
+  "agent 4242": 2.4,
+  "agent 4243": 2.3
+ },
+ "mixture: light and clocks: clock 1 +1 h": {
+  "as used": 1.7,
+  "stuck fixed": 1.7,
+  "both fixed": 0.7,
+  "agent 4242": 1.7,
+  "agent 4243": 1.5
+ },
+ "mixture: everything: server +3 h": {
+  "as used": 2.4,
+  "stuck fixed": 2.4,
+  "both fixed": 1.0,
+  "agent 4242": 2.4,
+  "agent 4243": 2.5
+ },
+ "mixture: everything: clock 1 +0.5 h": {
+  "as used": 1.9,
+  "stuck fixed": 1.9,
+  "both fixed": 1.1,
+  "agent 4242": 1.9,
+  "agent 4243": 1.8
+ },
+ "mixture: light only: daylight +3 h": {
+  "as used": 18.0,
+  "stuck fixed": 18.0,
+  "both fixed": 17.4,
+  "agent 4242": 17.7,
+  "agent 4243": 17.9
+ },
+ "mixture: light only: daylight -2 h": {
+  "as used": 18.4,
+  "stuck fixed": 18.4,
+  "both fixed": 18.0,
+  "agent 4242": 18.2,
+  "agent 4243": 18.5
+ },
+ "mixture: body only: body +3 h": {
+  "as used": 29.7,
+  "stuck fixed": 29.7,
+  "both fixed": 29.9,
+  "agent 4242": 29.7,
+  "agent 4243": 29.5
+ },
+ "mixture: body only: body -2 h": {
+  "as used": 32.9,
+  "stuck fixed": 32.9,
+  "both fixed": 32.1,
+  "agent 4242": 33.2,
+  "agent 4243": 33.5
+ },
+ "mixture: clocks only: server -2 h": {
+  "as used": 14.9,
+  "stuck fixed": 14.9,
+  "both fixed": 13.9,
+  "agent 4242": 14.8,
+  "agent 4243": 14.5
+ }
+}

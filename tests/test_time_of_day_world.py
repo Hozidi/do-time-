@@ -18,7 +18,7 @@ def test_server_break_moves_four_clocks_together():
     assert np.allclose(np.median(err, 0), 3.0, atol=0.1)
 
 
-def test_aware_doctor_is_good_and_vote_fails_when_the_server_breaks():
+def test_aware_reader_is_good_and_vote_fails_when_the_server_breaks():
     rng = np.random.default_rng(2)
     x = w.sample(400, w.TEST_REGIMES[0], rng)
     assert np.mean(w.bayes_aware(x, w.TEST_REGIMES[0]) != w.in_window(x["T"])) < 0.06
@@ -29,14 +29,14 @@ def test_aware_doctor_is_good_and_vote_fails_when_the_server_breaks():
     assert np.mean(w.bayes_mixture(x, True) != truth) < 0.2
 
 
-def test_balanced_training_draws_and_matched_doctor():
+def test_balanced_training_draws_and_matched_reader():
     rng = np.random.default_rng(3)
     x = w.sample_training(40, True, rng, balanced=True)
     assert w.in_window(x["T"]).sum() == 20                     # exactly half inside a dose window
     assert 0.3 < w.P_IN < 0.4
     x = w.sample(400, w.TEST_REGIMES[0], rng)
     nat, bal = w.bayes_mixture(x, True), w.bayes_mixture(x, True, balanced=True)
-    assert bal.sum() >= nat.sum()                              # the balanced doctor doses a little more readily
+    assert bal.sum() >= nat.sum()                              # the balanced reader doses a little more readily
     assert np.mean(bal != w.in_window(x["T"])) < 0.08          # and is still good in the normal ward
 
 

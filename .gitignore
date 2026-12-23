@@ -1,19 +1,17 @@
+# Python
 __pycache__/
 *.pyc
 *.egg-info/
 .venv/
 .pytest_cache/
-runs/
-lcw_results_*.json
-*.npz
-*.npy
-adapter/
-*.safetensors
-*.bin
 .DS_Store
-my_world.png
-world.png
-*.pt
+.cache/
 
-# Modal run downloads (shared by Drive link, not in git)
-/2026*/
+# Trained models: shared by Google Drive, see checkpoints/README.md
+checkpoints/*
+!checkpoints/README.md
+*.pt
+*.safetensors
+
+# Old runs, drafts and notes that are not part of the paper
+private/

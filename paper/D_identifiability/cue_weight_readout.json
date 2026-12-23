@@ -1,0 +1,51 @@
+{
+ "clock noise x1.25": {
+  "flags": [],
+  "clock noise": {
+   "morning": 0.1871,
+   "afternoon": 0.1849
+  }
+ },
+ "clock noise x0.8": {
+  "flags": [],
+  "clock noise": {
+   "morning": 0.1203,
+   "afternoon": 0.1193
+  }
+ },
+ "light noise x1.25": {
+  "flags": [],
+  "clock noise": {
+   "morning": 0.1203,
+   "afternoon": 0.1193
+  }
+ },
+ "body noise x1.25": {
+  "flags": [],
+  "clock noise": {
+   "morning": 0.151,
+   "afternoon": 0.1489
+  }
+ },
+ "chronotype spread x1.25": {
+  "flags": [],
+  "clock noise": {
+   "morning": 0.151,
+   "afternoon": 0.1489
+  }
+ },
+ "temperature 0.25 h late": {
+  "flags": [],
+  "clock noise": {
+   "morning": 0.151,
+   "afternoon": 0.1489
+  }
+ },
+ "prior weight 0.4 near doses": {
+  "flags": [],
+  "clock noise": {
+   "morning": 0.151,
+   "afternoon": 0.1489
+  }
+ }
+}

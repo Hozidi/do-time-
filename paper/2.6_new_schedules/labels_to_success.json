@@ -1,0 +1,61 @@
+{
+ "what": "Figure 6: decision labels used at the first checkpoint after which the model kept passing, one number per run (three runs per task; the majority-estimate encoder has one)",
+ "from scratch": {
+  "original doses": [
+   2304000,
+   4608000,
+   4608000
+  ],
+  "revised doses": [
+   4608000,
+   3072000,
+   2304000
+  ],
+  "night shift": [
+   153600,
+   153600,
+   460800
+  ],
+  "meals": [
+   3072000,
+   3072000,
+   4608000
+  ]
+ },
+ "pretrained on true time": {
+  "original doses": [
+   153600,
+   153600,
+   153600
+  ],
+  "revised doses": [
+   153600,
+   307200,
+   153600
+  ],
+  "night shift": [
+   153600,
+   153600,
+   153600
+  ],
+  "meals": [
+   153600,
+   153600,
+   307200
+  ]
+ },
+ "pretrained on the majority estimate": {
+  "original doses": [
+   6144000
+  ],
+  "revised doses": [
+   1152000
+  ],
+  "night shift": [
+   460800
+  ],
+  "meals": [
+   2304000
+  ]
+ }
+}

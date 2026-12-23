@@ -1,0 +1,657 @@
+{
+ "reachability": {
+  "lower_bound_points": 1.8,
+  "upper_bound_points": 2.1,
+  "training_prior_regret_by_kind": {
+   "no break": 0.0,
+   "server shifted": 2.1,
+   "sun shifted": 1.7,
+   "body shifted": 0.0
+  },
+  "best_prior_regret_by_kind": {
+   "no break": 0.0,
+   "server shifted": 2.1,
+   "sun shifted": 1.7,
+   "body shifted": 0.0
+  },
+  "records_per_kind": 1500
+ },
+ "reachability with 1-hour breaks": {
+  "lower_bound_points": 2.9,
+  "upper_bound_points": 3.9,
+  "training_prior_regret_by_kind": {
+   "no break": 0.0,
+   "server shifted": 3.9,
+   "sun shifted": 3.6,
+   "body shifted": 0.0
+  },
+  "best_prior_regret_by_kind": {
+   "no break": 1.3,
+   "server shifted": 2.5,
+   "sun shifted": 3.9,
+   "body shifted": 0.5
+  },
+  "records_per_kind": 1500
+ },
+ "wards": {
+  "normal": {
+   "world-2 WardPFN (frozen)": {
+    "error": 4.0,
+    "ci95": [
+     2.6,
+     6.1
+    ]
+   },
+   "world-3 ideal (source-aware)": {
+    "error": 2.6,
+    "ci95": [
+     1.5,
+     4.4
+    ]
+   },
+   "independent-fault ideal": {
+    "error": 2.6,
+    "ci95": [
+     1.5,
+     4.4
+    ]
+   },
+   "world-2 ideal (the light never shifts)": {
+    "error": 2.6,
+    "ci95": [
+     1.5,
+     4.4
+    ]
+   },
+   "vote over cues": {
+    "error": 4.4,
+    "ci95": [
+     2.9,
+     6.6
+    ]
+   },
+   "vote over sources": {
+    "error": 5.0,
+    "ci95": [
+     3.4,
+     7.3
+    ]
+   },
+   "reader told the break": {
+    "error": 2.6,
+    "ci95": [
+     1.5,
+     4.4
+    ]
+   }
+  },
+  "server +3 h": {
+   "world-2 WardPFN (frozen)": {
+    "error": 2.6,
+    "ci95": [
+     1.5,
+     4.4
+    ]
+   },
+   "world-3 ideal (source-aware)": {
+    "error": 6.6,
+    "ci95": [
+     4.7,
+     9.1
+    ]
+   },
+   "independent-fault ideal": {
+    "error": 40.8,
+    "ci95": [
+     36.6,
+     45.2
+    ]
+   },
+   "world-2 ideal (the light never shifts)": {
+    "error": 4.2,
+    "ci95": [
+     2.8,
+     6.3
+    ]
+   },
+   "vote over cues": {
+    "error": 41.2,
+    "ci95": [
+     37.0,
+     45.6
+    ]
+   },
+   "vote over sources": {
+    "error": 32.6,
+    "ci95": [
+     28.6,
+     36.8
+    ]
+   },
+   "reader told the break": {
+    "error": 3.6,
+    "ci95": [
+     2.3,
+     5.6
+    ]
+   }
+  },
+  "server -3 h": {
+   "world-2 WardPFN (frozen)": {
+    "error": 3.4,
+    "ci95": [
+     2.1,
+     5.4
+    ]
+   },
+   "world-3 ideal (source-aware)": {
+    "error": 4.4,
+    "ci95": [
+     2.9,
+     6.6
+    ]
+   },
+   "independent-fault ideal": {
+    "error": 44.2,
+    "ci95": [
+     39.9,
+     48.6
+    ]
+   },
+   "world-2 ideal (the light never shifts)": {
+    "error": 3.0,
+    "ci95": [
+     1.8,
+     4.9
+    ]
+   },
+   "vote over cues": {
+    "error": 44.4,
+    "ci95": [
+     40.1,
+     48.8
+    ]
+   },
+   "vote over sources": {
+    "error": 30.6,
+    "ci95": [
+     26.7,
+     34.8
+    ]
+   },
+   "reader told the break": {
+    "error": 2.8,
+    "ci95": [
+     1.7,
+     4.6
+    ]
+   }
+  },
+  "light 3 h late (shifted daylight)": {
+   "world-2 WardPFN (frozen)": {
+    "error": 41.8,
+    "ci95": [
+     37.6,
+     46.2
+    ]
+   },
+   "world-3 ideal (source-aware)": {
+    "error": 2.6,
+    "ci95": [
+     1.5,
+     4.4
+    ]
+   },
+   "independent-fault ideal": {
+    "error": 2.0,
+    "ci95": [
+     1.1,
+     3.6
+    ]
+   },
+   "world-2 ideal (the light never shifts)": {
+    "error": 42.4,
+    "ci95": [
+     38.1,
+     46.8
+    ]
+   },
+   "vote over cues": {
+    "error": 4.0,
+    "ci95": [
+     2.6,
+     6.1
+    ]
+   },
+   "vote over sources": {
+    "error": 5.4,
+    "ci95": [
+     3.7,
+     7.7
+    ]
+   },
+   "reader told the break": {
+    "error": 2.0,
+    "ci95": [
+     1.1,
+     3.6
+    ]
+   }
+  },
+  "light 3 h early (shifted daylight)": {
+   "world-2 WardPFN (frozen)": {
+    "error": 46.4,
+    "ci95": [
+     42.1,
+     50.8
+    ]
+   },
+   "world-3 ideal (source-aware)": {
+    "error": 4.2,
+    "ci95": [
+     2.8,
+     6.3
+    ]
+   },
+   "independent-fault ideal": {
+    "error": 3.0,
+    "ci95": [
+     1.8,
+     4.9
+    ]
+   },
+   "world-2 ideal (the light never shifts)": {
+    "error": 43.0,
+    "ci95": [
+     38.7,
+     47.4
+    ]
+   },
+   "vote over cues": {
+    "error": 4.0,
+    "ci95": [
+     2.6,
+     6.1
+    ]
+   },
+   "vote over sources": {
+    "error": 5.4,
+    "ci95": [
+     3.7,
+     7.7
+    ]
+   },
+   "reader told the break": {
+    "error": 3.0,
+    "ci95": [
+     1.8,
+     4.9
+    ]
+   }
+  },
+  "body +3 h": {
+   "world-2 WardPFN (frozen)": {
+    "error": 1.8,
+    "ci95": [
+     0.9,
+     3.4
+    ]
+   },
+   "world-3 ideal (source-aware)": {
+    "error": 2.4,
+    "ci95": [
+     1.4,
+     4.1
+    ]
+   },
+   "independent-fault ideal": {
+    "error": 2.4,
+    "ci95": [
+     1.4,
+     4.1
+    ]
+   },
+   "world-2 ideal (the light never shifts)": {
+    "error": 2.4,
+    "ci95": [
+     1.4,
+     4.1
+    ]
+   },
+   "vote over cues": {
+    "error": 3.6,
+    "ci95": [
+     2.3,
+     5.6
+    ]
+   },
+   "vote over sources": {
+    "error": 4.2,
+    "ci95": [
+     2.8,
+     6.3
+    ]
+   },
+   "reader told the break": {
+    "error": 2.4,
+    "ci95": [
+     1.4,
+     4.1
+    ]
+   }
+  },
+  "body -3 h": {
+   "world-2 WardPFN (frozen)": {
+    "error": 3.6,
+    "ci95": [
+     2.3,
+     5.6
+    ]
+   },
+   "world-3 ideal (source-aware)": {
+    "error": 2.8,
+    "ci95": [
+     1.7,
+     4.6
+    ]
+   },
+   "independent-fault ideal": {
+    "error": 2.8,
+    "ci95": [
+     1.7,
+     4.6
+    ]
+   },
+   "world-2 ideal (the light never shifts)": {
+    "error": 2.8,
+    "ci95": [
+     1.7,
+     4.6
+    ]
+   },
+   "vote over cues": {
+    "error": 5.8,
+    "ci95": [
+     4.1,
+     8.2
+    ]
+   },
+   "vote over sources": {
+    "error": 7.0,
+    "ci95": [
+     5.1,
+     9.6
+    ]
+   },
+   "reader told the break": {
+    "error": 2.8,
+    "ci95": [
+     1.7,
+     4.6
+    ]
+   }
+  }
+ },
+ "small breaks (stress, 1 hour)": {
+  "server +1 h": {
+   "world-2 WardPFN (frozen)": {
+    "error": 2.4,
+    "ci95": [
+     1.4,
+     4.1
+    ]
+   },
+   "world-3 ideal (source-aware)": {
+    "error": 37.6,
+    "ci95": [
+     33.5,
+     41.9
+    ]
+   },
+   "independent-fault ideal": {
+    "error": 38.8,
+    "ci95": [
+     34.6,
+     43.1
+    ]
+   },
+   "world-2 ideal (the light never shifts)": {
+    "error": 4.2,
+    "ci95": [
+     2.8,
+     6.3
+    ]
+   },
+   "vote over cues": {
+    "error": 35.0,
+    "ci95": [
+     30.9,
+     39.3
+    ]
+   },
+   "vote over sources": {
+    "error": 32.8,
+    "ci95": [
+     28.8,
+     37.0
+    ]
+   },
+   "reader told the break": {
+    "error": 2.6,
+    "ci95": [
+     1.5,
+     4.4
+    ]
+   }
+  },
+  "light 1 h late": {
+   "world-2 WardPFN (frozen)": {
+    "error": 40.6,
+    "ci95": [
+     36.4,
+     45.0
+    ]
+   },
+   "world-3 ideal (source-aware)": {
+    "error": 3.8,
+    "ci95": [
+     2.4,
+     5.9
+    ]
+   },
+   "independent-fault ideal": {
+    "error": 6.8,
+    "ci95": [
+     4.9,
+     9.4
+    ]
+   },
+   "world-2 ideal (the light never shifts)": {
+    "error": 38.4,
+    "ci95": [
+     34.2,
+     42.7
+    ]
+   },
+   "vote over cues": {
+    "error": 4.2,
+    "ci95": [
+     2.8,
+     6.3
+    ]
+   },
+   "vote over sources": {
+    "error": 7.4,
+    "ci95": [
+     5.4,
+     10.0
+    ]
+   },
+   "reader told the break": {
+    "error": 3.6,
+    "ci95": [
+     2.3,
+     5.6
+    ]
+   }
+  },
+  "body +1 h": {
+   "world-2 WardPFN (frozen)": {
+    "error": 3.2,
+    "ci95": [
+     2.0,
+     5.1
+    ]
+   },
+   "world-3 ideal (source-aware)": {
+    "error": 2.8,
+    "ci95": [
+     1.7,
+     4.6
+    ]
+   },
+   "independent-fault ideal": {
+    "error": 2.8,
+    "ci95": [
+     1.7,
+     4.6
+    ]
+   },
+   "world-2 ideal (the light never shifts)": {
+    "error": 2.8,
+    "ci95": [
+     1.7,
+     4.6
+    ]
+   },
+   "vote over cues": {
+    "error": 2.8,
+    "ci95": [
+     1.7,
+     4.6
+    ]
+   },
+   "vote over sources": {
+    "error": 3.8,
+    "ci95": [
+     2.4,
+     5.9
+    ]
+   },
+   "reader told the break": {
+    "error": 3.0,
+    "ci95": [
+     1.8,
+     4.9
+    ]
+   }
+  }
+ },
+ "scenarios": {
+  "world-2 WardPFN (frozen)": {
+   "A right (%)": 98.8,
+   "B right (%)": 5.9,
+   "C right (%)": 97.0,
+   "D right (%)": 100.0,
+   "AB both right (%)": 4.7,
+   "AC both right (%)": 95.8,
+   "BD both right (%)": 5.9
+  },
+  "world-3 ideal (source-aware)": {
+   "A right (%)": 97.9,
+   "B right (%)": 95.2,
+   "C right (%)": 98.7,
+   "D right (%)": 100.0,
+   "AB both right (%)": 93.2,
+   "AC both right (%)": 96.7,
+   "BD both right (%)": 95.2
+  },
+  "independent-fault ideal": {
+   "A right (%)": 1.2,
+   "B right (%)": 98.9,
+   "C right (%)": 98.7,
+   "D right (%)": 100.0,
+   "AB both right (%)": 0.0,
+   "AC both right (%)": 0.0,
+   "BD both right (%)": 98.9
+  },
+  "world-2 ideal (the light never shifts)": {
+   "A right (%)": 99.0,
+   "B right (%)": 18.6,
+   "C right (%)": 98.7,
+   "D right (%)": 99.9,
+   "AB both right (%)": 18.1,
+   "AC both right (%)": 97.7,
+   "BD both right (%)": 18.5
+  },
+  "vote over cues": {
+   "A right (%)": 1.0,
+   "B right (%)": 99.2,
+   "C right (%)": 99.0,
+   "D right (%)": 100.0,
+   "AB both right (%)": 0.5,
+   "AC both right (%)": 0.1,
+   "BD both right (%)": 99.2
+  },
+  "vote over sources": {
+   "A right (%)": 47.9,
+   "B right (%)": 99.2,
+   "C right (%)": 98.9,
+   "D right (%)": 100.0,
+   "AB both right (%)": 47.2,
+   "AC both right (%)": 46.9,
+   "BD both right (%)": 99.2
+  }
+ },
+ "history": {
+  "normal": {
+   "error, 12 hours of rounds": 2.4,
+   "error, present round only": 3.4,
+   "night records": 251,
+   "night error, 12 hours": 1.6,
+   "night error, present only": 3.2
+  },
+  "server +3 h": {
+   "error, 12 hours of rounds": 5.2,
+   "error, present round only": 33.4,
+   "night records": 263,
+   "night error, 12 hours": 5.7,
+   "night error, present only": 46.8
+  },
+  "server -3 h": {
+   "error, 12 hours of rounds": 4.2,
+   "error, present round only": 22.0,
+   "night records": 240,
+   "night error, 12 hours": 5.0,
+   "night error, present only": 32.5
+  },
+  "light 3 h late (shifted daylight)": {
+   "error, 12 hours of rounds": 3.0,
+   "error, present round only": 4.8,
+   "night records": 247,
+   "night error, 12 hours": 3.6,
+   "night error, present only": 6.1
+  },
+  "light 3 h early (shifted daylight)": {
+   "error, 12 hours of rounds": 3.2,
+   "error, present round only": 5.2,
+   "night records": 239,
+   "night error, 12 hours": 5.0,
+   "night error, present only": 6.3
+  },
+  "body +3 h": {
+   "error, 12 hours of rounds": 1.2,
+   "error, present round only": 2.8,
+   "night records": 223,
+   "night error, 12 hours": 1.3,
+   "night error, present only": 3.6
+  },
+  "body -3 h": {
+   "error, 12 hours of rounds": 1.6,
+   "error, present round only": 2.8,
+   "night records": 276,
+   "night error, 12 hours": 1.1,
+   "night error, present only": 2.2
+  }
+ }
+}

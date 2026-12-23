@@ -1,0 +1,72 @@
+{
+  "ward": {
+    "model": "ward",
+    "recovered": true,
+    "errors": {
+      "T": 0.009212427869486485,
+      "X": 0.007398523633040055,
+      "Y": 0.008118245578713462
+    },
+    "in_family_gap_pp": 0.0665619815999996,
+    "edges": [
+      "T->X",
+      "T->Y"
+    ],
+    "draw_hashes": [
+      "cc3f0dd3879bffb9fb0f911104af8d51f8d5891ceb1f06f541786ea4cb09e34a",
+      "8e244d87441d824d01c121fc6769133c81e41bba24e7bf66de71a41512a410d2",
+      "fbb10c58e197030d641397638d51731fded40ffc9eb63e33b964ca786b69f4ba"
+    ],
+    "pairs": {
+      "passed": 0,
+      "n": 4,
+      "error_pct": 17.57975662144764,
+      "bayes_pct": 9.41360079244457,
+      "largest_gap_pp": 18.165520552616
+    },
+    "novel": {
+      "passed": 0,
+      "n": 27,
+      "error_pct": 24.0041846522758,
+      "bayes_pct": 10.081086209051787,
+      "largest_gap_pp": 63.20412849593055
+    },
+    "single": 0,
+    "both": 0
+  },
+  "qwen": {
+    "model": "qwen",
+    "recovered": true,
+    "errors": {
+      "T": 0.00924163707697754,
+      "X": 0.007390106004866226,
+      "Y": 0.008250438720641046
+    },
+    "in_family_gap_pp": 0.0665619815999996,
+    "edges": [
+      "T->X",
+      "T->Y"
+    ],
+    "draw_hashes": [
+      "cc3f0dd3879bffb9fb0f911104af8d51f8d5891ceb1f06f541786ea4cb09e34a",
+      "8e244d87441d824d01c121fc6769133c81e41bba24e7bf66de71a41512a410d2",
+      "fbb10c58e197030d641397638d51731fded40ffc9eb63e33b964ca786b69f4ba"
+    ],
+    "pairs": {
+      "passed": 0,
+      "n": 4,
+      "error_pct": 21.253162913563855,
+      "bayes_pct": 9.41360079244457,
+      "largest_gap_pp": 35.44544705052199
+    },
+    "novel": {
+      "passed": 0,
+      "n": 27,
+      "error_pct": 23.179581526948045,
+      "bayes_pct": 10.081086209051787,
+      "largest_gap_pp": 48.937553032377465
+    },
+    "single": 0,
+    "both": 0
+  }
+}

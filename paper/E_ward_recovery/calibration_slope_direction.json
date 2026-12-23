@@ -1,0 +1,2730 @@
+{
+ "dose probability vs exact (seed 7785)": {
+  "light only: daylight +2 h": {
+   "0.25": {
+    "slope": 0.958,
+    "scatter (logit SD)": 0.179,
+    "mean bias (logit)": -0.005,
+    "records": 718
+   },
+   "0.5": {
+    "slope": 0.971,
+    "scatter (logit SD)": 0.173,
+    "mean bias (logit)": -0.008,
+    "records": 725
+   },
+   "0.75": {
+    "slope": 0.987,
+    "scatter (logit SD)": 0.181,
+    "mean bias (logit)": -0.002,
+    "records": 720
+   }
+  },
+  "light only: daylight -1 h": {
+   "0.25": {
+    "slope": 0.995,
+    "scatter (logit SD)": 0.203,
+    "mean bias (logit)": -0.02,
+    "records": 632
+   },
+   "0.5": {
+    "slope": 1.004,
+    "scatter (logit SD)": 0.203,
+    "mean bias (logit)": -0.004,
+    "records": 636
+   },
+   "0.75": {
+    "slope": 0.98,
+    "scatter (logit SD)": 0.223,
+    "mean bias (logit)": 0.017,
+    "records": 636
+   }
+  },
+  "light only: daylight +3 h": {
+   "0.25": {
+    "slope": 0.97,
+    "scatter (logit SD)": 0.222,
+    "mean bias (logit)": -0.02,
+    "records": 649
+   },
+   "0.5": {
+    "slope": 0.97,
+    "scatter (logit SD)": 0.22,
+    "mean bias (logit)": -0.018,
+    "records": 650
+   },
+   "0.75": {
+    "slope": 0.973,
+    "scatter (logit SD)": 0.229,
+    "mean bias (logit)": -0.011,
+    "records": 645
+   }
+  },
+  "light only: daylight -2 h": {
+   "0.25": {
+    "slope": 0.982,
+    "scatter (logit SD)": 0.193,
+    "mean bias (logit)": 0.01,
+    "records": 721
+   },
+   "0.5": {
+    "slope": 0.996,
+    "scatter (logit SD)": 0.185,
+    "mean bias (logit)": 0.013,
+    "records": 727
+   },
+   "0.75": {
+    "slope": 1.004,
+    "scatter (logit SD)": 0.199,
+    "mean bias (logit)": 0.025,
+    "records": 725
+   }
+  },
+  "body only: body +2 h": {
+   "0.25": {
+    "slope": 1.004,
+    "scatter (logit SD)": 0.047,
+    "mean bias (logit)": 0.018,
+    "records": 839
+   },
+   "0.5": {
+    "slope": 1.009,
+    "scatter (logit SD)": 0.05,
+    "mean bias (logit)": 0.014,
+    "records": 847
+   },
+   "0.75": {
+    "slope": 1.007,
+    "scatter (logit SD)": 0.048,
+    "mean bias (logit)": 0.013,
+    "records": 842
+   }
+  },
+  "body only: body -1 h": {
+   "0.25": {
+    "slope": 1.016,
+    "scatter (logit SD)": 0.071,
+    "mean bias (logit)": 0.009,
+    "records": 807
+   },
+   "0.5": {
+    "slope": 1.016,
+    "scatter (logit SD)": 0.066,
+    "mean bias (logit)": 0.014,
+    "records": 813
+   },
+   "0.75": {
+    "slope": 1.006,
+    "scatter (logit SD)": 0.075,
+    "mean bias (logit)": 0.021,
+    "records": 808
+   }
+  },
+  "body only: body +3 h": {
+   "0.25": {
+    "slope": 1.008,
+    "scatter (logit SD)": 0.053,
+    "mean bias (logit)": 0.015,
+    "records": 892
+   },
+   "0.5": {
+    "slope": 1.012,
+    "scatter (logit SD)": 0.051,
+    "mean bias (logit)": 0.013,
+    "records": 895
+   },
+   "0.75": {
+    "slope": 1.004,
+    "scatter (logit SD)": 0.046,
+    "mean bias (logit)": 0.014,
+    "records": 890
+   }
+  },
+  "body only: body -2 h": {
+   "0.25": {
+    "slope": 1.024,
+    "scatter (logit SD)": 0.063,
+    "mean bias (logit)": 0.012,
+    "records": 854
+   },
+   "0.5": {
+    "slope": 1.015,
+    "scatter (logit SD)": 0.054,
+    "mean bias (logit)": 0.017,
+    "records": 866
+   },
+   "0.75": {
+    "slope": 1.003,
+    "scatter (logit SD)": 0.064,
+    "mean bias (logit)": 0.024,
+    "records": 862
+   }
+  },
+  "clocks only: server +3 h": {
+   "0.25": {
+    "slope": 0.982,
+    "scatter (logit SD)": 0.623,
+    "mean bias (logit)": -0.104,
+    "records": 467
+   },
+   "0.5": {
+    "slope": 0.844,
+    "scatter (logit SD)": 0.603,
+    "mean bias (logit)": -0.07,
+    "records": 468
+   },
+   "0.75": {
+    "slope": 0.954,
+    "scatter (logit SD)": 0.65,
+    "mean bias (logit)": -0.067,
+    "records": 469
+   }
+  },
+  "clocks only: server -2 h": {
+   "0.25": {
+    "slope": 1.014,
+    "scatter (logit SD)": 0.639,
+    "mean bias (logit)": -0.066,
+    "records": 509
+   },
+   "0.5": {
+    "slope": 0.983,
+    "scatter (logit SD)": 0.631,
+    "mean bias (logit)": -0.058,
+    "records": 509
+   },
+   "0.75": {
+    "slope": 0.976,
+    "scatter (logit SD)": 0.716,
+    "mean bias (logit)": -0.056,
+    "records": 512
+   }
+  }
+ },
+ "R5 both ways": {
+  "7785 H100 agent": {
+   "light only: daylight +2 h": {
+    "registered slope": 0.936,
+    "reversed slope": 1.028,
+    "median gap": 0.0186,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight -1 h": {
+    "registered slope": 0.693,
+    "reversed slope": 0.983,
+    "median gap": 0.0253,
+    "passes registered": false,
+    "passes reversed": true
+   },
+   "light only: daylight +3 h": {
+    "registered slope": 0.936,
+    "reversed slope": 1.099,
+    "median gap": 0.0175,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight -2 h": {
+    "registered slope": 0.927,
+    "reversed slope": 1.074,
+    "median gap": 0.0196,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body +2 h": {
+    "registered slope": 0.816,
+    "reversed slope": 1.189,
+    "median gap": 0.0215,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body -1 h": {
+    "registered slope": 0.966,
+    "reversed slope": 1.074,
+    "median gap": 0.066,
+    "passes registered": false,
+    "passes reversed": false
+   },
+   "body only: body +3 h": {
+    "registered slope": 0.875,
+    "reversed slope": 1.009,
+    "median gap": 0.0246,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body -2 h": {
+    "registered slope": 0.647,
+    "reversed slope": 0.881,
+    "median gap": 0.0305,
+    "passes registered": false,
+    "passes reversed": true
+   },
+   "clocks only: server +3 h": {
+    "registered slope": 0.878,
+    "reversed slope": 0.959,
+    "median gap": 0.0276,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "clocks only: server -2 h": {
+    "registered slope": 0.978,
+    "reversed slope": 1.077,
+    "median gap": 0.0282,
+    "passes registered": true,
+    "passes reversed": true
+   }
+  },
+  "7785 CPU fine-tune": {
+   "light only: daylight +2 h": {
+    "registered slope": 0.976,
+    "reversed slope": 1.094,
+    "median gap": 0.0342,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight -1 h": {
+    "registered slope": 0.683,
+    "reversed slope": 0.948,
+    "median gap": 0.0527,
+    "passes registered": false,
+    "passes reversed": false
+   },
+   "light only: daylight +3 h": {
+    "registered slope": 0.905,
+    "reversed slope": 1.045,
+    "median gap": 0.0311,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight -2 h": {
+    "registered slope": 0.968,
+    "reversed slope": 1.121,
+    "median gap": 0.0286,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body +2 h": {
+    "registered slope": 0.648,
+    "reversed slope": 1.504,
+    "median gap": 0.0385,
+    "passes registered": false,
+    "passes reversed": false
+   },
+   "body only: body -1 h": {
+    "registered slope": 0.857,
+    "reversed slope": 0.946,
+    "median gap": 0.0447,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body +3 h": {
+    "registered slope": 0.709,
+    "reversed slope": 0.883,
+    "median gap": 0.0276,
+    "passes registered": false,
+    "passes reversed": true
+   },
+   "body only: body -2 h": {
+    "registered slope": 0.663,
+    "reversed slope": 0.912,
+    "median gap": 0.0415,
+    "passes registered": false,
+    "passes reversed": true
+   },
+   "clocks only: server +3 h": {
+    "registered slope": 0.995,
+    "reversed slope": 1.389,
+    "median gap": 0.0885,
+    "passes registered": false,
+    "passes reversed": false
+   },
+   "clocks only: server -2 h": {
+    "registered slope": 1.136,
+    "reversed slope": 1.504,
+    "median gap": 0.0716,
+    "passes registered": false,
+    "passes reversed": false
+   }
+  },
+  "7785 exact reader": {
+   "light only: daylight +2 h": {
+    "registered slope": 0.999,
+    "reversed slope": 0.999,
+    "median gap": 0.0001,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight -1 h": {
+    "registered slope": 0.999,
+    "reversed slope": 0.999,
+    "median gap": 0.0001,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight +3 h": {
+    "registered slope": 1.0,
+    "reversed slope": 1.0,
+    "median gap": 0.0001,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight -2 h": {
+    "registered slope": 1.0,
+    "reversed slope": 1.0,
+    "median gap": 0.0001,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body +2 h": {
+    "registered slope": 1.0,
+    "reversed slope": 1.0,
+    "median gap": 0.0001,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body -1 h": {
+    "registered slope": 1.0,
+    "reversed slope": 1.0,
+    "median gap": 0.0001,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body +3 h": {
+    "registered slope": 1.0,
+    "reversed slope": 1.0,
+    "median gap": 0.0001,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body -2 h": {
+    "registered slope": 1.0,
+    "reversed slope": 1.0,
+    "median gap": 0.0001,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "clocks only: server +3 h": {
+    "registered slope": 1.0,
+    "reversed slope": 1.0,
+    "median gap": 0.0,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "clocks only: server -2 h": {
+    "registered slope": 1.0,
+    "reversed slope": 1.0,
+    "median gap": 0.0,
+    "passes registered": true,
+    "passes reversed": true
+   }
+  },
+  "7785 tempered x0.9": {
+   "light only: daylight +2 h": {
+    "registered slope": 0.946,
+    "reversed slope": 0.95,
+    "median gap": 0.0199,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight -1 h": {
+    "registered slope": 1.006,
+    "reversed slope": 1.007,
+    "median gap": 0.0007,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight +3 h": {
+    "registered slope": 0.925,
+    "reversed slope": 0.931,
+    "median gap": 0.0227,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight -2 h": {
+    "registered slope": 0.94,
+    "reversed slope": 0.944,
+    "median gap": 0.0195,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body +2 h": {
+    "registered slope": 1.031,
+    "reversed slope": 1.035,
+    "median gap": 0.0068,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body -1 h": {
+    "registered slope": 1.002,
+    "reversed slope": 1.002,
+    "median gap": 0.0046,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body +3 h": {
+    "registered slope": 1.027,
+    "reversed slope": 1.032,
+    "median gap": 0.0227,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body -2 h": {
+    "registered slope": 1.031,
+    "reversed slope": 1.034,
+    "median gap": 0.0072,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "clocks only: server +3 h": {
+    "registered slope": 0.903,
+    "reversed slope": 0.903,
+    "median gap": 0.0227,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "clocks only: server -2 h": {
+    "registered slope": 0.903,
+    "reversed slope": 0.904,
+    "median gap": 0.0227,
+    "passes registered": true,
+    "passes reversed": true
+   }
+  },
+  "7785 tempered x0.8": {
+   "light only: daylight +2 h": {
+    "registered slope": 0.892,
+    "reversed slope": 0.909,
+    "median gap": 0.0405,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight -1 h": {
+    "registered slope": 1.012,
+    "reversed slope": 1.018,
+    "median gap": 0.0014,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight +3 h": {
+    "registered slope": 0.851,
+    "reversed slope": 0.876,
+    "median gap": 0.0471,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight -2 h": {
+    "registered slope": 0.881,
+    "reversed slope": 0.898,
+    "median gap": 0.0395,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body +2 h": {
+    "registered slope": 1.064,
+    "reversed slope": 1.076,
+    "median gap": 0.0137,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body -1 h": {
+    "registered slope": 1.004,
+    "reversed slope": 1.005,
+    "median gap": 0.0092,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body +3 h": {
+    "registered slope": 1.053,
+    "reversed slope": 1.073,
+    "median gap": 0.0451,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body -2 h": {
+    "registered slope": 1.062,
+    "reversed slope": 1.074,
+    "median gap": 0.0143,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "clocks only: server +3 h": {
+    "registered slope": 0.805,
+    "reversed slope": 0.807,
+    "median gap": 0.0471,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "clocks only: server -2 h": {
+    "registered slope": 0.807,
+    "reversed slope": 0.809,
+    "median gap": 0.0471,
+    "passes registered": true,
+    "passes reversed": true
+   }
+  },
+  "7786 H100 agent": {
+   "light only: daylight +2 h": {
+    "registered slope": 0.93,
+    "reversed slope": 1.086,
+    "median gap": 0.0194,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight -1 h": {
+    "registered slope": 0.686,
+    "reversed slope": 0.948,
+    "median gap": 0.0233,
+    "passes registered": false,
+    "passes reversed": true
+   },
+   "light only: daylight +3 h": {
+    "registered slope": 0.94,
+    "reversed slope": 1.111,
+    "median gap": 0.0198,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight -2 h": {
+    "registered slope": 0.914,
+    "reversed slope": 1.113,
+    "median gap": 0.0174,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body +2 h": {
+    "registered slope": 0.79,
+    "reversed slope": 0.937,
+    "median gap": 0.024,
+    "passes registered": false,
+    "passes reversed": true
+   },
+   "body only: body -1 h": {
+    "registered slope": 0.913,
+    "reversed slope": 1.103,
+    "median gap": 0.0675,
+    "passes registered": false,
+    "passes reversed": false
+   },
+   "body only: body +3 h": {
+    "registered slope": 0.83,
+    "reversed slope": 0.979,
+    "median gap": 0.0219,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body -2 h": {
+    "registered slope": 0.745,
+    "reversed slope": 0.998,
+    "median gap": 0.0301,
+    "passes registered": false,
+    "passes reversed": true
+   },
+   "clocks only: server +3 h": {
+    "registered slope": 0.893,
+    "reversed slope": 0.953,
+    "median gap": 0.027,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "clocks only: server -2 h": {
+    "registered slope": 0.972,
+    "reversed slope": 1.157,
+    "median gap": 0.0267,
+    "passes registered": true,
+    "passes reversed": true
+   }
+  },
+  "7786 CPU fine-tune": {
+   "light only: daylight +2 h": {
+    "registered slope": 0.993,
+    "reversed slope": 1.16,
+    "median gap": 0.0367,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight -1 h": {
+    "registered slope": 0.661,
+    "reversed slope": 0.985,
+    "median gap": 0.0447,
+    "passes registered": false,
+    "passes reversed": true
+   },
+   "light only: daylight +3 h": {
+    "registered slope": 0.953,
+    "reversed slope": 1.127,
+    "median gap": 0.0289,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight -2 h": {
+    "registered slope": 0.936,
+    "reversed slope": 1.071,
+    "median gap": 0.0318,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body +2 h": {
+    "registered slope": 0.741,
+    "reversed slope": 1.219,
+    "median gap": 0.0385,
+    "passes registered": false,
+    "passes reversed": true
+   },
+   "body only: body -1 h": {
+    "registered slope": 0.768,
+    "reversed slope": 0.894,
+    "median gap": 0.0451,
+    "passes registered": false,
+    "passes reversed": true
+   },
+   "body only: body +3 h": {
+    "registered slope": 0.751,
+    "reversed slope": 0.854,
+    "median gap": 0.0259,
+    "passes registered": false,
+    "passes reversed": true
+   },
+   "body only: body -2 h": {
+    "registered slope": 0.7,
+    "reversed slope": 0.885,
+    "median gap": 0.0364,
+    "passes registered": false,
+    "passes reversed": true
+   },
+   "clocks only: server +3 h": {
+    "registered slope": 1.04,
+    "reversed slope": 1.346,
+    "median gap": 0.0768,
+    "passes registered": false,
+    "passes reversed": false
+   },
+   "clocks only: server -2 h": {
+    "registered slope": 1.146,
+    "reversed slope": 1.543,
+    "median gap": 0.0644,
+    "passes registered": false,
+    "passes reversed": false
+   }
+  },
+  "7786 exact reader": {
+   "light only: daylight +2 h": {
+    "registered slope": 1.0,
+    "reversed slope": 1.0,
+    "median gap": 0.0001,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight -1 h": {
+    "registered slope": 0.999,
+    "reversed slope": 0.999,
+    "median gap": 0.0001,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight +3 h": {
+    "registered slope": 1.0,
+    "reversed slope": 1.0,
+    "median gap": 0.0001,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight -2 h": {
+    "registered slope": 1.0,
+    "reversed slope": 1.0,
+    "median gap": 0.0001,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body +2 h": {
+    "registered slope": 1.0,
+    "reversed slope": 1.0,
+    "median gap": 0.0001,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body -1 h": {
+    "registered slope": 1.0,
+    "reversed slope": 1.0,
+    "median gap": 0.0001,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body +3 h": {
+    "registered slope": 0.999,
+    "reversed slope": 0.999,
+    "median gap": 0.0001,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body -2 h": {
+    "registered slope": 1.0,
+    "reversed slope": 1.0,
+    "median gap": 0.0001,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "clocks only: server +3 h": {
+    "registered slope": 1.0,
+    "reversed slope": 1.0,
+    "median gap": 0.0,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "clocks only: server -2 h": {
+    "registered slope": 1.0,
+    "reversed slope": 1.0,
+    "median gap": 0.0,
+    "passes registered": true,
+    "passes reversed": true
+   }
+  },
+  "7786 tempered x0.9": {
+   "light only: daylight +2 h": {
+    "registered slope": 0.936,
+    "reversed slope": 0.941,
+    "median gap": 0.0194,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight -1 h": {
+    "registered slope": 1.002,
+    "reversed slope": 1.003,
+    "median gap": 0.0008,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight +3 h": {
+    "registered slope": 0.926,
+    "reversed slope": 0.932,
+    "median gap": 0.0228,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight -2 h": {
+    "registered slope": 0.949,
+    "reversed slope": 0.953,
+    "median gap": 0.0188,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body +2 h": {
+    "registered slope": 1.036,
+    "reversed slope": 1.039,
+    "median gap": 0.0086,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body -1 h": {
+    "registered slope": 1.004,
+    "reversed slope": 1.005,
+    "median gap": 0.0046,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body +3 h": {
+    "registered slope": 1.026,
+    "reversed slope": 1.031,
+    "median gap": 0.0226,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body -2 h": {
+    "registered slope": 1.034,
+    "reversed slope": 1.037,
+    "median gap": 0.0071,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "clocks only: server +3 h": {
+    "registered slope": 0.9,
+    "reversed slope": 0.901,
+    "median gap": 0.0227,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "clocks only: server -2 h": {
+    "registered slope": 0.902,
+    "reversed slope": 0.903,
+    "median gap": 0.0227,
+    "passes registered": true,
+    "passes reversed": true
+   }
+  },
+  "7786 tempered x0.8": {
+   "light only: daylight +2 h": {
+    "registered slope": 0.873,
+    "reversed slope": 0.891,
+    "median gap": 0.0395,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight -1 h": {
+    "registered slope": 1.005,
+    "reversed slope": 1.01,
+    "median gap": 0.0015,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight +3 h": {
+    "registered slope": 0.851,
+    "reversed slope": 0.878,
+    "median gap": 0.0471,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight -2 h": {
+    "registered slope": 0.897,
+    "reversed slope": 0.915,
+    "median gap": 0.0381,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body +2 h": {
+    "registered slope": 1.072,
+    "reversed slope": 1.084,
+    "median gap": 0.0169,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body -1 h": {
+    "registered slope": 1.008,
+    "reversed slope": 1.01,
+    "median gap": 0.0093,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body +3 h": {
+    "registered slope": 1.051,
+    "reversed slope": 1.07,
+    "median gap": 0.0444,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body -2 h": {
+    "registered slope": 1.068,
+    "reversed slope": 1.08,
+    "median gap": 0.0141,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "clocks only: server +3 h": {
+    "registered slope": 0.801,
+    "reversed slope": 0.802,
+    "median gap": 0.0471,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "clocks only: server -2 h": {
+    "registered slope": 0.805,
+    "reversed slope": 0.806,
+    "median gap": 0.0471,
+    "passes registered": true,
+    "passes reversed": true
+   }
+  },
+  "7787 H100 agent": {
+   "light only: daylight +2 h": {
+    "registered slope": 0.946,
+    "reversed slope": 1.072,
+    "median gap": 0.0191,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight -1 h": {
+    "registered slope": 0.82,
+    "reversed slope": 1.137,
+    "median gap": 0.0211,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight +3 h": {
+    "registered slope": 0.855,
+    "reversed slope": 1.006,
+    "median gap": 0.0197,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight -2 h": {
+    "registered slope": 0.994,
+    "reversed slope": 1.068,
+    "median gap": 0.0159,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body +2 h": {
+    "registered slope": 0.837,
+    "reversed slope": 1.078,
+    "median gap": 0.0207,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body -1 h": {
+    "registered slope": 0.98,
+    "reversed slope": 1.128,
+    "median gap": 0.0605,
+    "passes registered": false,
+    "passes reversed": false
+   },
+   "body only: body +3 h": {
+    "registered slope": 0.839,
+    "reversed slope": 1.011,
+    "median gap": 0.0229,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body -2 h": {
+    "registered slope": 0.836,
+    "reversed slope": 1.112,
+    "median gap": 0.0289,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "clocks only: server +3 h": {
+    "registered slope": 0.9,
+    "reversed slope": 0.942,
+    "median gap": 0.0271,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "clocks only: server -2 h": {
+    "registered slope": 0.979,
+    "reversed slope": 1.079,
+    "median gap": 0.0266,
+    "passes registered": true,
+    "passes reversed": true
+   }
+  },
+  "7787 CPU fine-tune": {
+   "light only: daylight +2 h": {
+    "registered slope": 1.005,
+    "reversed slope": 1.186,
+    "median gap": 0.038,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight -1 h": {
+    "registered slope": 0.761,
+    "reversed slope": 1.262,
+    "median gap": 0.0489,
+    "passes registered": false,
+    "passes reversed": false
+   },
+   "light only: daylight +3 h": {
+    "registered slope": 0.868,
+    "reversed slope": 1.036,
+    "median gap": 0.0316,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight -2 h": {
+    "registered slope": 1.039,
+    "reversed slope": 1.106,
+    "median gap": 0.0295,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body +2 h": {
+    "registered slope": 0.753,
+    "reversed slope": 1.38,
+    "median gap": 0.0411,
+    "passes registered": false,
+    "passes reversed": false
+   },
+   "body only: body -1 h": {
+    "registered slope": 0.838,
+    "reversed slope": 0.943,
+    "median gap": 0.0439,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body +3 h": {
+    "registered slope": 0.639,
+    "reversed slope": 0.782,
+    "median gap": 0.0279,
+    "passes registered": false,
+    "passes reversed": false
+   },
+   "body only: body -2 h": {
+    "registered slope": 0.709,
+    "reversed slope": 0.907,
+    "median gap": 0.0368,
+    "passes registered": false,
+    "passes reversed": true
+   },
+   "clocks only: server +3 h": {
+    "registered slope": 1.044,
+    "reversed slope": 1.34,
+    "median gap": 0.0838,
+    "passes registered": false,
+    "passes reversed": false
+   },
+   "clocks only: server -2 h": {
+    "registered slope": 1.169,
+    "reversed slope": 1.598,
+    "median gap": 0.0673,
+    "passes registered": false,
+    "passes reversed": false
+   }
+  },
+  "7787 exact reader": {
+   "light only: daylight +2 h": {
+    "registered slope": 1.0,
+    "reversed slope": 1.0,
+    "median gap": 0.0001,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight -1 h": {
+    "registered slope": 1.0,
+    "reversed slope": 1.0,
+    "median gap": 0.0001,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight +3 h": {
+    "registered slope": 1.0,
+    "reversed slope": 1.0,
+    "median gap": 0.0001,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight -2 h": {
+    "registered slope": 1.0,
+    "reversed slope": 1.0,
+    "median gap": 0.0001,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body +2 h": {
+    "registered slope": 1.0,
+    "reversed slope": 1.0,
+    "median gap": 0.0001,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body -1 h": {
+    "registered slope": 1.0,
+    "reversed slope": 1.0,
+    "median gap": 0.0001,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body +3 h": {
+    "registered slope": 1.0,
+    "reversed slope": 1.0,
+    "median gap": 0.0001,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body -2 h": {
+    "registered slope": 1.0,
+    "reversed slope": 1.0,
+    "median gap": 0.0001,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "clocks only: server +3 h": {
+    "registered slope": 1.0,
+    "reversed slope": 1.0,
+    "median gap": 0.0,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "clocks only: server -2 h": {
+    "registered slope": 1.0,
+    "reversed slope": 1.0,
+    "median gap": 0.0,
+    "passes registered": true,
+    "passes reversed": true
+   }
+  },
+  "7787 tempered x0.9": {
+   "light only: daylight +2 h": {
+    "registered slope": 0.953,
+    "reversed slope": 0.957,
+    "median gap": 0.0167,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight -1 h": {
+    "registered slope": 1.005,
+    "reversed slope": 1.007,
+    "median gap": 0.001,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight +3 h": {
+    "registered slope": 0.932,
+    "reversed slope": 0.939,
+    "median gap": 0.0228,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight -2 h": {
+    "registered slope": 0.921,
+    "reversed slope": 0.925,
+    "median gap": 0.0202,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body +2 h": {
+    "registered slope": 1.037,
+    "reversed slope": 1.042,
+    "median gap": 0.007,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body -1 h": {
+    "registered slope": 1.002,
+    "reversed slope": 1.003,
+    "median gap": 0.0045,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body +3 h": {
+    "registered slope": 1.025,
+    "reversed slope": 1.03,
+    "median gap": 0.0227,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body -2 h": {
+    "registered slope": 1.035,
+    "reversed slope": 1.038,
+    "median gap": 0.0074,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "clocks only: server +3 h": {
+    "registered slope": 0.901,
+    "reversed slope": 0.902,
+    "median gap": 0.0227,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "clocks only: server -2 h": {
+    "registered slope": 0.903,
+    "reversed slope": 0.903,
+    "median gap": 0.0227,
+    "passes registered": true,
+    "passes reversed": true
+   }
+  },
+  "7787 tempered x0.8": {
+   "light only: daylight +2 h": {
+    "registered slope": 0.906,
+    "reversed slope": 0.924,
+    "median gap": 0.0338,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight -1 h": {
+    "registered slope": 1.01,
+    "reversed slope": 1.019,
+    "median gap": 0.0018,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight +3 h": {
+    "registered slope": 0.865,
+    "reversed slope": 0.893,
+    "median gap": 0.0471,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight -2 h": {
+    "registered slope": 0.842,
+    "reversed slope": 0.858,
+    "median gap": 0.0414,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body +2 h": {
+    "registered slope": 1.075,
+    "reversed slope": 1.091,
+    "median gap": 0.0141,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body -1 h": {
+    "registered slope": 1.005,
+    "reversed slope": 1.006,
+    "median gap": 0.009,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body +3 h": {
+    "registered slope": 1.051,
+    "reversed slope": 1.068,
+    "median gap": 0.0446,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body -2 h": {
+    "registered slope": 1.07,
+    "reversed slope": 1.082,
+    "median gap": 0.0148,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "clocks only: server +3 h": {
+    "registered slope": 0.802,
+    "reversed slope": 0.804,
+    "median gap": 0.0471,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "clocks only: server -2 h": {
+    "registered slope": 0.805,
+    "reversed slope": 0.806,
+    "median gap": 0.0471,
+    "passes registered": true,
+    "passes reversed": true
+   }
+  },
+  "7788 H100 agent": {
+   "light only: daylight +2 h": {
+    "registered slope": 0.955,
+    "reversed slope": 1.143,
+    "median gap": 0.02,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight -1 h": {
+    "registered slope": 0.775,
+    "reversed slope": 1.114,
+    "median gap": 0.0247,
+    "passes registered": false,
+    "passes reversed": true
+   },
+   "light only: daylight +3 h": {
+    "registered slope": 0.866,
+    "reversed slope": 1.02,
+    "median gap": 0.0176,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight -2 h": {
+    "registered slope": 0.972,
+    "reversed slope": 1.103,
+    "median gap": 0.017,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body +2 h": {
+    "registered slope": 0.56,
+    "reversed slope": 0.759,
+    "median gap": 0.023,
+    "passes registered": false,
+    "passes reversed": false
+   },
+   "body only: body -1 h": {
+    "registered slope": 1.011,
+    "reversed slope": 1.121,
+    "median gap": 0.0663,
+    "passes registered": false,
+    "passes reversed": false
+   },
+   "body only: body +3 h": {
+    "registered slope": 0.907,
+    "reversed slope": 1.051,
+    "median gap": 0.022,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body -2 h": {
+    "registered slope": 0.661,
+    "reversed slope": 0.919,
+    "median gap": 0.0302,
+    "passes registered": false,
+    "passes reversed": true
+   },
+   "clocks only: server +3 h": {
+    "registered slope": 0.87,
+    "reversed slope": 0.989,
+    "median gap": 0.0263,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "clocks only: server -2 h": {
+    "registered slope": 0.94,
+    "reversed slope": 1.057,
+    "median gap": 0.0266,
+    "passes registered": true,
+    "passes reversed": true
+   }
+  },
+  "7788 CPU fine-tune": {
+   "light only: daylight +2 h": {
+    "registered slope": 0.97,
+    "reversed slope": 1.093,
+    "median gap": 0.0364,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight -1 h": {
+    "registered slope": 0.77,
+    "reversed slope": 1.125,
+    "median gap": 0.0539,
+    "passes registered": false,
+    "passes reversed": false
+   },
+   "light only: daylight +3 h": {
+    "registered slope": 0.867,
+    "reversed slope": 1.057,
+    "median gap": 0.03,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight -2 h": {
+    "registered slope": 1.01,
+    "reversed slope": 1.09,
+    "median gap": 0.0324,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body +2 h": {
+    "registered slope": 0.439,
+    "reversed slope": 0.971,
+    "median gap": 0.0379,
+    "passes registered": false,
+    "passes reversed": true
+   },
+   "body only: body -1 h": {
+    "registered slope": 0.858,
+    "reversed slope": 0.989,
+    "median gap": 0.0395,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body +3 h": {
+    "registered slope": 0.78,
+    "reversed slope": 0.908,
+    "median gap": 0.0262,
+    "passes registered": false,
+    "passes reversed": true
+   },
+   "body only: body -2 h": {
+    "registered slope": 0.527,
+    "reversed slope": 0.77,
+    "median gap": 0.0376,
+    "passes registered": false,
+    "passes reversed": false
+   },
+   "clocks only: server +3 h": {
+    "registered slope": 0.986,
+    "reversed slope": 1.302,
+    "median gap": 0.08,
+    "passes registered": false,
+    "passes reversed": false
+   },
+   "clocks only: server -2 h": {
+    "registered slope": 1.166,
+    "reversed slope": 1.6,
+    "median gap": 0.0751,
+    "passes registered": false,
+    "passes reversed": false
+   }
+  },
+  "7788 exact reader": {
+   "light only: daylight +2 h": {
+    "registered slope": 1.0,
+    "reversed slope": 1.0,
+    "median gap": 0.0001,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight -1 h": {
+    "registered slope": 1.0,
+    "reversed slope": 1.0,
+    "median gap": 0.0001,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight +3 h": {
+    "registered slope": 1.0,
+    "reversed slope": 1.0,
+    "median gap": 0.0001,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight -2 h": {
+    "registered slope": 1.0,
+    "reversed slope": 1.0,
+    "median gap": 0.0001,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body +2 h": {
+    "registered slope": 1.0,
+    "reversed slope": 1.0,
+    "median gap": 0.0001,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body -1 h": {
+    "registered slope": 0.999,
+    "reversed slope": 0.999,
+    "median gap": 0.0001,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body +3 h": {
+    "registered slope": 1.0,
+    "reversed slope": 1.0,
+    "median gap": 0.0001,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body -2 h": {
+    "registered slope": 1.0,
+    "reversed slope": 1.0,
+    "median gap": 0.0001,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "clocks only: server +3 h": {
+    "registered slope": 1.0,
+    "reversed slope": 1.0,
+    "median gap": 0.0,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "clocks only: server -2 h": {
+    "registered slope": 1.0,
+    "reversed slope": 1.0,
+    "median gap": 0.0,
+    "passes registered": true,
+    "passes reversed": true
+   }
+  },
+  "7788 tempered x0.9": {
+   "light only: daylight +2 h": {
+    "registered slope": 0.94,
+    "reversed slope": 0.945,
+    "median gap": 0.0188,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight -1 h": {
+    "registered slope": 1.005,
+    "reversed slope": 1.007,
+    "median gap": 0.0017,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight +3 h": {
+    "registered slope": 0.947,
+    "reversed slope": 0.952,
+    "median gap": 0.0227,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight -2 h": {
+    "registered slope": 0.934,
+    "reversed slope": 0.939,
+    "median gap": 0.0204,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body +2 h": {
+    "registered slope": 1.022,
+    "reversed slope": 1.024,
+    "median gap": 0.007,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body -1 h": {
+    "registered slope": 1.002,
+    "reversed slope": 1.003,
+    "median gap": 0.0046,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body +3 h": {
+    "registered slope": 1.024,
+    "reversed slope": 1.029,
+    "median gap": 0.0223,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body -2 h": {
+    "registered slope": 1.027,
+    "reversed slope": 1.03,
+    "median gap": 0.0072,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "clocks only: server +3 h": {
+    "registered slope": 0.9,
+    "reversed slope": 0.9,
+    "median gap": 0.0227,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "clocks only: server -2 h": {
+    "registered slope": 0.906,
+    "reversed slope": 0.906,
+    "median gap": 0.0227,
+    "passes registered": true,
+    "passes reversed": true
+   }
+  },
+  "7788 tempered x0.8": {
+   "light only: daylight +2 h": {
+    "registered slope": 0.881,
+    "reversed slope": 0.898,
+    "median gap": 0.0383,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight -1 h": {
+    "registered slope": 1.01,
+    "reversed slope": 1.018,
+    "median gap": 0.0034,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight +3 h": {
+    "registered slope": 0.894,
+    "reversed slope": 0.918,
+    "median gap": 0.0471,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "light only: daylight -2 h": {
+    "registered slope": 0.869,
+    "reversed slope": 0.887,
+    "median gap": 0.0417,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body +2 h": {
+    "registered slope": 1.044,
+    "reversed slope": 1.054,
+    "median gap": 0.0139,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body -1 h": {
+    "registered slope": 1.006,
+    "reversed slope": 1.007,
+    "median gap": 0.0093,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body +3 h": {
+    "registered slope": 1.048,
+    "reversed slope": 1.066,
+    "median gap": 0.044,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "body only: body -2 h": {
+    "registered slope": 1.055,
+    "reversed slope": 1.066,
+    "median gap": 0.0145,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "clocks only: server +3 h": {
+    "registered slope": 0.8,
+    "reversed slope": 0.801,
+    "median gap": 0.0471,
+    "passes registered": true,
+    "passes reversed": true
+   },
+   "clocks only: server -2 h": {
+    "registered slope": 0.811,
+    "reversed slope": 0.814,
+    "median gap": 0.0471,
+    "passes registered": true,
+    "passes reversed": true
+   }
+  }
+ },
+ "planted networks (seed 7785)": {
+  "light noise x1.25": {
+   "fails registered": [],
+   "fails reversed": [],
+   "by domain": {
+    "light only: daylight +2 h": {
+     "registered slope": 1.012,
+     "reversed slope": 1.066,
+     "median gap": 0.0211,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "light only: daylight -1 h": {
+     "registered slope": 1.07,
+     "reversed slope": 1.173,
+     "median gap": 0.0255,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "light only: daylight +3 h": {
+     "registered slope": 0.965,
+     "reversed slope": 0.989,
+     "median gap": 0.0186,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "light only: daylight -2 h": {
+     "registered slope": 0.943,
+     "reversed slope": 0.978,
+     "median gap": 0.0203,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "body only: body +2 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "body only: body -1 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "body only: body +3 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "body only: body -2 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "clocks only: server +3 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "clocks only: server -2 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    }
+   }
+  },
+  "light noise x0.8": {
+   "fails registered": [],
+   "fails reversed": [],
+   "by domain": {
+    "light only: daylight +2 h": {
+     "registered slope": 0.956,
+     "reversed slope": 0.98,
+     "median gap": 0.0178,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "light only: daylight -1 h": {
+     "registered slope": 0.903,
+     "reversed slope": 1.099,
+     "median gap": 0.0203,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "light only: daylight +3 h": {
+     "registered slope": 1.016,
+     "reversed slope": 1.04,
+     "median gap": 0.0118,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "light only: daylight -2 h": {
+     "registered slope": 1.001,
+     "reversed slope": 1.016,
+     "median gap": 0.016,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "body only: body +2 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "body only: body -1 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "body only: body +3 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "body only: body -2 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "clocks only: server +3 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "clocks only: server -2 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    }
+   }
+  },
+  "cortisol 0.25 h late": {
+   "fails registered": [
+    "body only: body +2 h",
+    "body only: body -1 h",
+    "body only: body +3 h",
+    "body only: body -2 h"
+   ],
+   "fails reversed": [
+    "body only: body +2 h",
+    "body only: body -1 h",
+    "body only: body +3 h",
+    "body only: body -2 h"
+   ],
+   "by domain": {
+    "light only: daylight +2 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "light only: daylight -1 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "light only: daylight +3 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "light only: daylight -2 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "body only: body +2 h": {
+     "registered slope": 0.627,
+     "reversed slope": 1.269,
+     "median gap": 0.025,
+     "passes registered": false,
+     "passes reversed": false
+    },
+    "body only: body -1 h": {
+     "registered slope": 0.873,
+     "reversed slope": 1.101,
+     "median gap": 0.1155,
+     "passes registered": false,
+     "passes reversed": false
+    },
+    "body only: body +3 h": {
+     "registered slope": 0.813,
+     "reversed slope": 1.383,
+     "median gap": 0.0651,
+     "passes registered": false,
+     "passes reversed": false
+    },
+    "body only: body -2 h": {
+     "registered slope": 0.56,
+     "reversed slope": 1.631,
+     "median gap": 0.0295,
+     "passes registered": false,
+     "passes reversed": false
+    },
+    "clocks only: server +3 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "clocks only: server -2 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    }
+   }
+  },
+  "temperature 0.25 h late": {
+   "fails registered": [
+    "body only: body +2 h",
+    "body only: body -1 h",
+    "body only: body +3 h",
+    "body only: body -2 h"
+   ],
+   "fails reversed": [
+    "body only: body +2 h",
+    "body only: body -1 h",
+    "body only: body +3 h",
+    "body only: body -2 h"
+   ],
+   "by domain": {
+    "light only: daylight +2 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "light only: daylight -1 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "light only: daylight +3 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "light only: daylight -2 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "body only: body +2 h": {
+     "registered slope": 0.665,
+     "reversed slope": 1.577,
+     "median gap": 0.0309,
+     "passes registered": false,
+     "passes reversed": false
+    },
+    "body only: body -1 h": {
+     "registered slope": 0.913,
+     "reversed slope": 1.126,
+     "median gap": 0.1025,
+     "passes registered": false,
+     "passes reversed": false
+    },
+    "body only: body +3 h": {
+     "registered slope": 0.757,
+     "reversed slope": 1.354,
+     "median gap": 0.0739,
+     "passes registered": false,
+     "passes reversed": false
+    },
+    "body only: body -2 h": {
+     "registered slope": 0.63,
+     "reversed slope": 1.338,
+     "median gap": 0.0279,
+     "passes registered": false,
+     "passes reversed": false
+    },
+    "clocks only: server +3 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "clocks only: server -2 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    }
+   }
+  },
+  "body as two sources": {
+   "fails registered": [
+    "body only: body +3 h",
+    "body only: body -2 h"
+   ],
+   "fails reversed": [
+    "body only: body +2 h",
+    "body only: body +3 h",
+    "body only: body -2 h"
+   ],
+   "by domain": {
+    "light only: daylight +2 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "light only: daylight -1 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "light only: daylight +3 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "light only: daylight -2 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "body only: body +2 h": {
+     "registered slope": 1.028,
+     "reversed slope": 1.532,
+     "median gap": 0.0468,
+     "passes registered": true,
+     "passes reversed": false
+    },
+    "body only: body -1 h": {
+     "registered slope": 0.875,
+     "reversed slope": 1.053,
+     "median gap": 0.0368,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "body only: body +3 h": {
+     "registered slope": 0.878,
+     "reversed slope": 1.116,
+     "median gap": 0.0833,
+     "passes registered": false,
+     "passes reversed": false
+    },
+    "body only: body -2 h": {
+     "registered slope": 0.878,
+     "reversed slope": 1.309,
+     "median gap": 0.0503,
+     "passes registered": false,
+     "passes reversed": false
+    },
+    "clocks only: server +3 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "clocks only: server -2 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    }
+   }
+  },
+  "prior weight 0.4 near doses": {
+   "fails registered": [
+    "light only: daylight +3 h",
+    "body only: body +2 h",
+    "body only: body -1 h",
+    "body only: body +3 h",
+    "body only: body -2 h",
+    "clocks only: server +3 h",
+    "clocks only: server -2 h"
+   ],
+   "fails reversed": [
+    "light only: daylight +3 h",
+    "body only: body +2 h",
+    "body only: body -1 h",
+    "body only: body +3 h",
+    "body only: body -2 h",
+    "clocks only: server +3 h",
+    "clocks only: server -2 h"
+   ],
+   "by domain": {
+    "light only: daylight +2 h": {
+     "registered slope": 0.89,
+     "reversed slope": 0.908,
+     "median gap": 0.0375,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "light only: daylight -1 h": {
+     "registered slope": 1.031,
+     "reversed slope": 1.045,
+     "median gap": 0.0011,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "light only: daylight +3 h": {
+     "registered slope": 0.84,
+     "reversed slope": 0.868,
+     "median gap": 0.0505,
+     "passes registered": false,
+     "passes reversed": false
+    },
+    "light only: daylight -2 h": {
+     "registered slope": 0.88,
+     "reversed slope": 0.898,
+     "median gap": 0.0356,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "body only: body +2 h": {
+     "registered slope": 1.682,
+     "reversed slope": 1.805,
+     "median gap": 0.0515,
+     "passes registered": false,
+     "passes reversed": false
+    },
+    "body only: body -1 h": {
+     "registered slope": 0.863,
+     "reversed slope": 1.045,
+     "median gap": 0.0527,
+     "passes registered": false,
+     "passes reversed": false
+    },
+    "body only: body +3 h": {
+     "registered slope": 1.161,
+     "reversed slope": 1.336,
+     "median gap": 0.0623,
+     "passes registered": false,
+     "passes reversed": false
+    },
+    "body only: body -2 h": {
+     "registered slope": 1.648,
+     "reversed slope": 1.755,
+     "median gap": 0.0514,
+     "passes registered": false,
+     "passes reversed": false
+    },
+    "clocks only: server +3 h": {
+     "registered slope": 0.792,
+     "reversed slope": 0.795,
+     "median gap": 0.0504,
+     "passes registered": false,
+     "passes reversed": false
+    },
+    "clocks only: server -2 h": {
+     "registered slope": 0.794,
+     "reversed slope": 0.797,
+     "median gap": 0.0504,
+     "passes registered": false,
+     "passes reversed": false
+    }
+   }
+  },
+  "prior weight 0.6 near doses": {
+   "fails registered": [
+    "body only: body +2 h",
+    "body only: body +3 h",
+    "body only: body -2 h"
+   ],
+   "fails reversed": [
+    "body only: body +2 h",
+    "body only: body +3 h",
+    "body only: body -2 h"
+   ],
+   "by domain": {
+    "light only: daylight +2 h": {
+     "registered slope": 1.12,
+     "reversed slope": 1.137,
+     "median gap": 0.0349,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "light only: daylight -1 h": {
+     "registered slope": 0.97,
+     "reversed slope": 0.977,
+     "median gap": 0.0009,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "light only: daylight +3 h": {
+     "registered slope": 1.179,
+     "reversed slope": 1.204,
+     "median gap": 0.0477,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "light only: daylight -2 h": {
+     "registered slope": 1.131,
+     "reversed slope": 1.148,
+     "median gap": 0.0334,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "body only: body +2 h": {
+     "registered slope": 0.525,
+     "reversed slope": 0.594,
+     "median gap": 0.0501,
+     "passes registered": false,
+     "passes reversed": false
+    },
+    "body only: body -1 h": {
+     "registered slope": 1.068,
+     "reversed slope": 1.223,
+     "median gap": 0.0481,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "body only: body +3 h": {
+     "registered slope": 0.722,
+     "reversed slope": 0.829,
+     "median gap": 0.0646,
+     "passes registered": false,
+     "passes reversed": false
+    },
+    "body only: body -2 h": {
+     "registered slope": 0.513,
+     "reversed slope": 0.604,
+     "median gap": 0.0507,
+     "passes registered": false,
+     "passes reversed": false
+    },
+    "clocks only: server +3 h": {
+     "registered slope": 1.232,
+     "reversed slope": 1.235,
+     "median gap": 0.0476,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "clocks only: server -2 h": {
+     "registered slope": 1.229,
+     "reversed slope": 1.231,
+     "median gap": 0.0476,
+     "passes registered": true,
+     "passes reversed": true
+    }
+   }
+  },
+  "daylight 0.25 h late": {
+   "fails registered": [
+    "light only: daylight +2 h",
+    "light only: daylight -1 h",
+    "light only: daylight +3 h",
+    "light only: daylight -2 h"
+   ],
+   "fails reversed": [
+    "light only: daylight +2 h",
+    "light only: daylight -1 h",
+    "light only: daylight +3 h",
+    "light only: daylight -2 h"
+   ],
+   "by domain": {
+    "light only: daylight +2 h": {
+     "registered slope": 0.453,
+     "reversed slope": 1.91,
+     "median gap": 0.1818,
+     "passes registered": false,
+     "passes reversed": false
+    },
+    "light only: daylight -1 h": {
+     "registered slope": 0.309,
+     "reversed slope": 4.426,
+     "median gap": 0.1425,
+     "passes registered": false,
+     "passes reversed": false
+    },
+    "light only: daylight +3 h": {
+     "registered slope": 0.733,
+     "reversed slope": 1.492,
+     "median gap": 0.0913,
+     "passes registered": false,
+     "passes reversed": false
+    },
+    "light only: daylight -2 h": {
+     "registered slope": 0.587,
+     "reversed slope": 1.947,
+     "median gap": 0.1876,
+     "passes registered": false,
+     "passes reversed": false
+    },
+    "body only: body +2 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "body only: body -1 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "body only: body +3 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "body only: body -2 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "clocks only: server +3 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "clocks only: server -2 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    }
+   }
+  },
+  "day 1 h longer": {
+   "fails registered": [
+    "light only: daylight +2 h",
+    "light only: daylight -1 h",
+    "light only: daylight +3 h",
+    "light only: daylight -2 h"
+   ],
+   "fails reversed": [
+    "light only: daylight +2 h",
+    "light only: daylight -1 h",
+    "light only: daylight +3 h",
+    "light only: daylight -2 h"
+   ],
+   "by domain": {
+    "light only: daylight +2 h": {
+     "registered slope": 0.519,
+     "reversed slope": 1.65,
+     "median gap": 0.1593,
+     "passes registered": false,
+     "passes reversed": false
+    },
+    "light only: daylight -1 h": {
+     "registered slope": 0.223,
+     "reversed slope": 4.201,
+     "median gap": 0.1202,
+     "passes registered": false,
+     "passes reversed": false
+    },
+    "light only: daylight +3 h": {
+     "registered slope": 0.721,
+     "reversed slope": 1.375,
+     "median gap": 0.0864,
+     "passes registered": false,
+     "passes reversed": false
+    },
+    "light only: daylight -2 h": {
+     "registered slope": 0.59,
+     "reversed slope": 1.332,
+     "median gap": 0.1192,
+     "passes registered": false,
+     "passes reversed": false
+    },
+    "body only: body +2 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "body only: body -1 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "body only: body +3 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "body only: body -2 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "clocks only: server +3 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "clocks only: server -2 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    }
+   }
+  },
+  "chronotype spread x1.5": {
+   "fails registered": [
+    "body only: body +2 h",
+    "body only: body -1 h",
+    "body only: body +3 h",
+    "body only: body -2 h"
+   ],
+   "fails reversed": [
+    "body only: body +2 h",
+    "body only: body -1 h",
+    "body only: body +3 h",
+    "body only: body -2 h"
+   ],
+   "by domain": {
+    "light only: daylight +2 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "light only: daylight -1 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "light only: daylight +3 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "light only: daylight -2 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "body only: body +2 h": {
+     "registered slope": 1.415,
+     "reversed slope": 1.854,
+     "median gap": 0.0955,
+     "passes registered": false,
+     "passes reversed": false
+    },
+    "body only: body -1 h": {
+     "registered slope": 0.898,
+     "reversed slope": 1.112,
+     "median gap": 0.0506,
+     "passes registered": false,
+     "passes reversed": false
+    },
+    "body only: body +3 h": {
+     "registered slope": 0.968,
+     "reversed slope": 1.507,
+     "median gap": 0.1497,
+     "passes registered": false,
+     "passes reversed": false
+    },
+    "body only: body -2 h": {
+     "registered slope": 1.249,
+     "reversed slope": 1.686,
+     "median gap": 0.1013,
+     "passes registered": false,
+     "passes reversed": false
+    },
+    "clocks only: server +3 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "clocks only: server -2 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    }
+   }
+  },
+  "chronotype spread x0.67": {
+   "fails registered": [
+    "body only: body +2 h",
+    "body only: body +3 h",
+    "body only: body -2 h"
+   ],
+   "fails reversed": [
+    "body only: body +2 h",
+    "body only: body +3 h",
+    "body only: body -2 h"
+   ],
+   "by domain": {
+    "light only: daylight +2 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "light only: daylight -1 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "light only: daylight +3 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "light only: daylight -2 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "body only: body +2 h": {
+     "registered slope": 1.148,
+     "reversed slope": 1.431,
+     "median gap": 0.0511,
+     "passes registered": false,
+     "passes reversed": false
+    },
+    "body only: body -1 h": {
+     "registered slope": 0.851,
+     "reversed slope": 0.99,
+     "median gap": 0.0201,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "body only: body +3 h": {
+     "registered slope": 0.99,
+     "reversed slope": 1.255,
+     "median gap": 0.0903,
+     "passes registered": false,
+     "passes reversed": false
+    },
+    "body only: body -2 h": {
+     "registered slope": 1.196,
+     "reversed slope": 1.609,
+     "median gap": 0.0548,
+     "passes registered": false,
+     "passes reversed": false
+    },
+    "clocks only: server +3 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "clocks only: server -2 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    }
+   }
+  },
+  "body noise x1.5": {
+   "fails registered": [
+    "body only: body +3 h"
+   ],
+   "fails reversed": [
+    "body only: body +2 h",
+    "body only: body +3 h"
+   ],
+   "by domain": {
+    "light only: daylight +2 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "light only: daylight -1 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "light only: daylight +3 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "light only: daylight -2 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "body only: body +2 h": {
+     "registered slope": 1.164,
+     "reversed slope": 1.291,
+     "median gap": 0.0395,
+     "passes registered": true,
+     "passes reversed": false
+    },
+    "body only: body -1 h": {
+     "registered slope": 0.969,
+     "reversed slope": 1.076,
+     "median gap": 0.0197,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "body only: body +3 h": {
+     "registered slope": 0.97,
+     "reversed slope": 1.133,
+     "median gap": 0.0639,
+     "passes registered": false,
+     "passes reversed": false
+    },
+    "body only: body -2 h": {
+     "registered slope": 1.046,
+     "reversed slope": 1.166,
+     "median gap": 0.0401,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "clocks only: server +3 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "clocks only: server -2 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    }
+   }
+  },
+  "daylight moves the body": {
+   "fails registered": [],
+   "fails reversed": [],
+   "by domain": {
+    "light only: daylight +2 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "light only: daylight -1 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "light only: daylight +3 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "light only: daylight -2 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "body only: body +2 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "body only: body -1 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "body only: body +3 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "body only: body -2 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "clocks only: server +3 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    },
+    "clocks only: server -2 h": {
+     "registered slope": 1.0,
+     "reversed slope": 1.0,
+     "median gap": 0.0,
+     "passes registered": true,
+     "passes reversed": true
+    }
+   }
+  }
+ }
+}

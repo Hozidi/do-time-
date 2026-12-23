@@ -1,0 +1,33 @@
+model,schedule,eligible,both_correct_start,both_correct_midpoint
+sources,"doses 08:00, 17:00, 21:00 (45 min)",2157,2079,2091
+sources,"doses 06:00, 14:00, 22:00 (30 min)",916,872,853
+sources,night shift (22:00 to 06:00),1314,1303,1309
+sources,"meals 07:30, 12:30, 18:30 (1 h)",2561,2493,2491
+sources_seed1,"doses 08:00, 17:00, 21:00 (45 min)",2157,2093,2105
+sources_seed1,"doses 06:00, 14:00, 22:00 (30 min)",916,900,880
+sources_seed1,night shift (22:00 to 06:00),1314,1300,1306
+sources_seed1,"meals 07:30, 12:30, 18:30 (1 h)",2561,2517,2498
+sources_seed2,"doses 08:00, 17:00, 21:00 (45 min)",2157,1999,2034
+sources_seed2,"doses 06:00, 14:00, 22:00 (30 min)",916,852,844
+sources_seed2,night shift (22:00 to 06:00),1314,1303,1309
+sources_seed2,"meals 07:30, 12:30, 18:30 (1 h)",2561,2430,2443
+breaks_from_1_hour,"doses 08:00, 17:00, 21:00 (45 min)",2157,2061,2076
+breaks_from_1_hour,"doses 06:00, 14:00, 22:00 (30 min)",916,870,848
+breaks_from_1_hour,night shift (22:00 to 06:00),1314,1293,1300
+breaks_from_1_hour,"meals 07:30, 12:30, 18:30 (1 h)",2561,2472,2478
+breaks_from_1_hour_seed1,"doses 08:00, 17:00, 21:00 (45 min)",2157,2100,2110
+breaks_from_1_hour_seed1,"doses 06:00, 14:00, 22:00 (30 min)",916,885,866
+breaks_from_1_hour_seed1,night shift (22:00 to 06:00),1314,1299,1305
+breaks_from_1_hour_seed1,"meals 07:30, 12:30, 18:30 (1 h)",2561,2517,2494
+breaks_from_1_hour_seed2,"doses 08:00, 17:00, 21:00 (45 min)",2157,2045,2072
+breaks_from_1_hour_seed2,"doses 06:00, 14:00, 22:00 (30 min)",916,874,855
+breaks_from_1_hour_seed2,night shift (22:00 to 06:00),1314,1304,1308
+breaks_from_1_hour_seed2,"meals 07:30, 12:30, 18:30 (1 h)",2561,2480,2487
+independent_faults,"doses 08:00, 17:00, 21:00 (45 min)",2157,25,23
+independent_faults,"doses 06:00, 14:00, 22:00 (30 min)",916,29,33
+independent_faults,night shift (22:00 to 06:00),1314,87,84
+independent_faults,"meals 07:30, 12:30, 18:30 (1 h)",2561,64,63
+present_round_only,"doses 08:00, 17:00, 21:00 (45 min)",2157,2064,2037
+present_round_only,"doses 06:00, 14:00, 22:00 (30 min)",916,862,828
+present_round_only,night shift (22:00 to 06:00),1314,1263,1266
+present_round_only,"meals 07:30, 12:30, 18:30 (1 h)",2561,2478,2452

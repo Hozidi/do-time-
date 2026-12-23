@@ -1,0 +1,42 @@
+{
+  "ward": {
+    "gate_verified": true,
+    "matched_uniform_switches": 648,
+    "pairs": {
+      "questions_within_tolerance": 4,
+      "n_questions": 28,
+      "smallest_worst_excess_pp": 12.408497329500005,
+      "smallest_mean_excess_pp": 5.736073985592571,
+      "mean_before_noon_excess_pp": 11.456618528999499,
+      "before_noon_within_tolerance": 1
+    },
+    "novel": {
+      "questions_within_tolerance": 9,
+      "n_questions": 189,
+      "smallest_worst_excess_pp": 7.481206604411998,
+      "smallest_mean_excess_pp": 4.544912765851428,
+      "mean_before_noon_excess_pp": 31.596284725559098,
+      "before_noon_within_tolerance": 0
+    }
+  },
+  "qwen": {
+    "gate_verified": true,
+    "matched_uniform_switches": 648,
+    "pairs": {
+      "questions_within_tolerance": 2,
+      "n_questions": 28,
+      "smallest_worst_excess_pp": 18.603532877107998,
+      "smallest_mean_excess_pp": 8.523970204349713,
+      "mean_before_noon_excess_pp": 14.002094624885999,
+      "before_noon_within_tolerance": 1
+    },
+    "novel": {
+      "questions_within_tolerance": 13,
+      "n_questions": 189,
+      "smallest_worst_excess_pp": 13.866889636791626,
+      "smallest_mean_excess_pp": 7.848732717588672,
+      "mean_before_noon_excess_pp": 29.002288639140577,
+      "before_noon_within_tolerance": 1
+    }
+  }
+}

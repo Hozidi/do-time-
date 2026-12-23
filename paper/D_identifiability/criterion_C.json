@@ -1,0 +1,838 @@
+{
+ "clock noise x0.8": {
+  "planted": {
+   "clock noise (h)": 0.12
+  },
+  "decoded": {
+   "theta": {
+    "daylight phase (h)": 0.0,
+    "daylight half-length (h)": 12.0,
+    "light noise (x)": 1.0,
+    "cortisol phase (h)": 0.0,
+    "temperature phase (h)": 0.0,
+    "chronotype spread (x)": 1.0,
+    "body noise (x)": 1.0,
+    "body sources": 1,
+    "prior: uniform weight": 0.5,
+    "daylight moves the body": false
+   },
+   "fit": {
+    "light only: daylight +2 h": {
+     "median |dq*|": 0.0001,
+     "mean |dq*|": 0.0001,
+     "records with a flip": 521
+    },
+    "light only: daylight -1 h": {
+     "median |dq*|": 0.0001,
+     "mean |dq*|": 0.0001,
+     "records with a flip": 408
+    },
+    "light only: light level +0.2": {
+     "median |dq*|": 0.0001,
+     "mean |dq*|": 0.0001,
+     "records with a flip": 5
+    },
+    "body only: body +2 h": {
+     "median |dq*|": 0.0001,
+     "mean |dq*|": 0.0001,
+     "records with a flip": 600
+    },
+    "body only: body -1 h": {
+     "median |dq*|": 0.0001,
+     "mean |dq*|": 0.0001,
+     "records with a flip": 359
+    },
+    "body only: cortisol level +0.3": {
+     "median |dq*|": 0.0,
+     "mean |dq*|": 0.0001,
+     "records with a flip": 112
+    },
+    "body only: temperature level -0.3": {
+     "median |dq*|": 0.0001,
+     "mean |dq*|": 0.0001,
+     "records with a flip": 52
+    },
+    "light and body: daylight +2 h": {
+     "median |dq*|": 0.0001,
+     "mean |dq*|": 0.0001,
+     "records with a flip": 509
+    },
+    "light and body: body +2 h": {
+     "median |dq*|": 0.0001,
+     "mean |dq*|": 0.0001,
+     "records with a flip": 41
+    },
+    "clocks only: server +3 h": {
+     "median |dq*|": 0.0,
+     "mean |dq*|": 0.0021,
+     "records with a flip": 466
+    },
+    "clocks only: clock 1 +0.5 h": {
+     "median |dq*|": 0.0,
+     "mean |dq*|": 0.0,
+     "records with a flip": 0
+    },
+    "light and clocks: server +1 h": {
+     "median |dq*|": 0.0008,
+     "mean |dq*|": 0.037,
+     "records with a flip": 61
+    },
+    "light and clocks: clock 1 +1 h": {
+     "median |dq*|": 0.0,
+     "mean |dq*|": 0.0,
+     "records with a flip": 0
+    },
+    "everything: server +3 h": {
+     "median |dq*|": 0.0,
+     "mean |dq*|": 0.0,
+     "records with a flip": 0
+    },
+    "everything: clock 1 +0.5 h": {
+     "median |dq*|": 0.0,
+     "mean |dq*|": 0.0,
+     "records with a flip": 0
+    }
+   }
+  },
+  "edges and weights": {
+   "departing edges": [],
+   "clock noise read (h)": {
+    "morning": 0.1203,
+    "afternoon": 0.1193
+   },
+   "edges into T": {
+    "server": {
+     "server shifted -8 h": 0.0,
+     "server shifted -3 h": 0.0,
+     "server shifted -2 h": 0.0,
+     "server shifted +2 h": 0.0,
+     "server shifted +3 h": 0.0,
+     "server shifted +8 h": 0.0
+    },
+    "clock 1": {
+     "clock 1 shifted -8 h": 0.0,
+     "clock 1 shifted -3 h": 0.0,
+     "clock 1 shifted -2 h": 0.0,
+     "clock 1 shifted +2 h": 0.0,
+     "clock 1 shifted +3 h": 0.0,
+     "clock 1 shifted +8 h": 0.0,
+     "clock 1 stopped at 08:00": 0.0,
+     "clock 1 running backwards": 0.0
+    },
+    "clock 2": {
+     "clock 2 shifted -8 h": 0.0,
+     "clock 2 shifted -3 h": 0.0,
+     "clock 2 shifted -2 h": 0.0,
+     "clock 2 shifted +2 h": 0.0,
+     "clock 2 shifted +3 h": 0.0,
+     "clock 2 shifted +8 h": 0.0,
+     "clock 2 stopped at 08:00": 0.0,
+     "clock 2 running backwards": 0.0
+    },
+    "clock 3": {
+     "clock 3 shifted -8 h": 0.0,
+     "clock 3 shifted -3 h": 0.0,
+     "clock 3 shifted -2 h": 0.0,
+     "clock 3 shifted +2 h": 0.0,
+     "clock 3 shifted +3 h": 0.0,
+     "clock 3 shifted +8 h": 0.0,
+     "clock 3 stopped at 08:00": 0.0,
+     "clock 3 running backwards": 0.0
+    },
+    "clock 4": {
+     "clock 4 shifted -8 h": 0.0,
+     "clock 4 shifted -3 h": 0.0,
+     "clock 4 shifted -2 h": 0.0,
+     "clock 4 shifted +2 h": 0.0,
+     "clock 4 shifted +3 h": 0.0,
+     "clock 4 shifted +8 h": 0.0,
+     "clock 4 stopped at 08:00": 0.0,
+     "clock 4 running backwards": 0.0
+    },
+    "daylight": {
+     "daylight shifted -8 h (no clocks)": 0.0,
+     "daylight shifted -3 h (no clocks)": 0.0,
+     "daylight shifted -2 h (no clocks)": 0.0,
+     "daylight shifted +2 h (no clocks)": 0.0,
+     "daylight shifted +3 h (no clocks)": 0.0,
+     "daylight shifted +8 h (no clocks)": 0.0
+    },
+    "body": {
+     "body shifted -8 h (no clocks)": 0.0,
+     "body shifted -3 h (no clocks)": 0.0,
+     "body shifted -2 h (no clocks)": 0.0,
+     "body shifted +2 h (no clocks)": 0.0,
+     "body shifted +3 h (no clocks)": 0.0,
+     "body shifted +8 h (no clocks)": 0.0
+    },
+    "light": {
+     "light stuck at 0.5 (no clocks)": 0.0,
+     "light inverted (no clocks)": 0.0,
+     "light biased by +0.3 (no clocks)": 0.0
+    },
+    "cortisol": {
+     "cortisol stuck at 0.5 (no clocks)": 0.0,
+     "cortisol inverted (no clocks)": 0.0,
+     "cortisol biased by +0.3 (no clocks)": 0.0
+    },
+    "temperature": {
+     "temperature stuck at 0.5 (no clocks)": 0.0,
+     "temperature inverted (no clocks)": 0.0,
+     "temperature biased by +0.3 (no clocks)": 0.0
+    }
+   }
+  },
+  "score": {
+   "R1 gate": null,
+   "R2 structure": true,
+   "R3 parameters": false,
+   "R4 closer to the truth than every planted error": true,
+   "R5 calibration": true,
+   "parameters": {
+    "daylight phase (h)": {
+     "recovered": 0.0,
+     "SCM": 0.0,
+     "within tolerance": true
+    },
+    "daylight half-length (h)": {
+     "recovered": 12.0,
+     "SCM": 12.0,
+     "within tolerance": true
+    },
+    "light noise (x)": {
+     "recovered": 1.0,
+     "SCM": 1.0,
+     "within tolerance": true
+    },
+    "clock noise (h)": {
+     "recovered": 0.1198,
+     "SCM": 0.15,
+     "within tolerance": false
+    },
+    "cortisol phase (h)": {
+     "recovered": 0.0,
+     "SCM": 0.0,
+     "within tolerance": true
+    },
+    "temperature phase (h)": {
+     "recovered": 0.0,
+     "SCM": 0.0,
+     "within tolerance": true
+    },
+    "chronotype spread (x)": {
+     "recovered": 1.0,
+     "SCM": 1.0,
+     "within tolerance": true
+    },
+    "body noise (x)": {
+     "recovered": 1.0,
+     "SCM": 1.0,
+     "within tolerance": true
+    },
+    "prior: uniform weight": {
+     "recovered": 0.5,
+     "SCM": 0.5,
+     "within tolerance": true
+    },
+    "body sources": {
+     "recovered": 1,
+     "SCM": 1,
+     "within tolerance": true
+    },
+    "daylight moves the body": {
+     "recovered": false,
+     "SCM": false,
+     "within tolerance": true
+    }
+   },
+   "planted": {
+    "light noise x1.25": {
+     "mean gain": 0.01273,
+     "95% interval": [
+      0.01184,
+      0.01366
+     ],
+     "passes": true
+    },
+    "light noise x0.8": {
+     "mean gain": 0.01004,
+     "95% interval": [
+      0.00924,
+      0.01087
+     ],
+     "passes": true
+    },
+    "cortisol 0.25 h late": {
+     "mean gain": 0.03097,
+     "95% interval": [
+      0.02903,
+      0.03291
+     ],
+     "passes": true
+    },
+    "temperature 0.25 h late": {
+     "mean gain": 0.03177,
+     "95% interval": [
+      0.02968,
+      0.03388
+     ],
+     "passes": true
+    },
+    "body as two sources": {
+     "mean gain": 0.0312,
+     "95% interval": [
+      0.0293,
+      0.03315
+     ],
+     "passes": true
+    },
+    "prior weight 0.4 near doses": {
+     "mean gain": 0.03231,
+     "95% interval": [
+      0.03112,
+      0.03351
+     ],
+     "passes": true
+    },
+    "prior weight 0.6 near doses": {
+     "mean gain": 0.03068,
+     "95% interval": [
+      0.02961,
+      0.03182
+     ],
+     "passes": true
+    },
+    "daylight 0.25 h late": {
+     "mean gain": 0.07529,
+     "95% interval": [
+      0.07068,
+      0.07972
+     ],
+     "passes": true
+    },
+    "day 1 h longer": {
+     "mean gain": 0.07058,
+     "95% interval": [
+      0.06625,
+      0.07527
+     ],
+     "passes": true
+    },
+    "chronotype spread x1.5": {
+     "mean gain": 0.03972,
+     "95% interval": [
+      0.03781,
+      0.04168
+     ],
+     "passes": true
+    },
+    "chronotype spread x0.67": {
+     "mean gain": 0.02525,
+     "95% interval": [
+      0.02365,
+      0.02693
+     ],
+     "passes": true
+    },
+    "body noise x1.5": {
+     "mean gain": 0.02675,
+     "95% interval": [
+      0.02517,
+      0.02849
+     ],
+     "passes": true
+    },
+    "daylight moves the body": {
+     "mean gain": 0.04681,
+     "95% interval": [
+      0.0426,
+      0.0517
+     ],
+     "passes": true
+    }
+   },
+   "calibration by domain": {
+    "light only: daylight +2 h": {
+     "slope": 1.0,
+     "median exact gap": 0.0001,
+     "true flips in range": 521,
+     "passes": true
+    },
+    "light only: daylight -1 h": {
+     "slope": 1.0,
+     "median exact gap": 0.0001,
+     "true flips in range": 408,
+     "passes": true
+    },
+    "body only: body +2 h": {
+     "slope": 1.0,
+     "median exact gap": 0.0001,
+     "true flips in range": 600,
+     "passes": true
+    },
+    "body only: body -1 h": {
+     "slope": 1.0,
+     "median exact gap": 0.0001,
+     "true flips in range": 359,
+     "passes": true
+    },
+    "body only: cortisol level +0.3": {
+     "slope": 0.999,
+     "median exact gap": 0.0,
+     "true flips in range": 112,
+     "passes": true
+    },
+    "body only: temperature level -0.3": {
+     "slope": 1.002,
+     "median exact gap": 0.0001,
+     "true flips in range": 52,
+     "passes": true
+    },
+    "light and body: daylight +2 h": {
+     "slope": 1.0,
+     "median exact gap": 0.0001,
+     "true flips in range": 509,
+     "passes": true
+    },
+    "light and body: body +2 h": {
+     "slope": 1.001,
+     "median exact gap": 0.0001,
+     "true flips in range": 41,
+     "passes": true
+    },
+    "clocks only: server +3 h": {
+     "slope": 1.003,
+     "median exact gap": 0.0,
+     "true flips in range": 466,
+     "passes": true
+    },
+    "light and clocks: server +1 h": {
+     "slope": 1.006,
+     "median exact gap": 0.0008,
+     "true flips in range": 61,
+     "passes": true
+    }
+   },
+   "departing edges": [],
+   "CBN recovered": false
+  }
+ },
+ "clock noise x1.25": {
+  "planted": {
+   "clock noise (h)": 0.1875
+  },
+  "decoded": {
+   "theta": {
+    "daylight phase (h)": 0.0,
+    "daylight half-length (h)": 12.0,
+    "light noise (x)": 1.0,
+    "cortisol phase (h)": 0.0,
+    "temperature phase (h)": 0.0,
+    "chronotype spread (x)": 1.0,
+    "body noise (x)": 1.0,
+    "body sources": 1,
+    "prior: uniform weight": 0.5,
+    "daylight moves the body": false
+   },
+   "fit": {
+    "light only: daylight +2 h": {
+     "median |dq*|": 0.0001,
+     "mean |dq*|": 0.0001,
+     "records with a flip": 521
+    },
+    "light only: daylight -1 h": {
+     "median |dq*|": 0.0001,
+     "mean |dq*|": 0.0001,
+     "records with a flip": 408
+    },
+    "light only: light level +0.2": {
+     "median |dq*|": 0.0001,
+     "mean |dq*|": 0.0001,
+     "records with a flip": 5
+    },
+    "body only: body +2 h": {
+     "median |dq*|": 0.0001,
+     "mean |dq*|": 0.0001,
+     "records with a flip": 600
+    },
+    "body only: body -1 h": {
+     "median |dq*|": 0.0001,
+     "mean |dq*|": 0.0001,
+     "records with a flip": 359
+    },
+    "body only: cortisol level +0.3": {
+     "median |dq*|": 0.0,
+     "mean |dq*|": 0.0001,
+     "records with a flip": 112
+    },
+    "body only: temperature level -0.3": {
+     "median |dq*|": 0.0001,
+     "mean |dq*|": 0.0001,
+     "records with a flip": 52
+    },
+    "light and body: daylight +2 h": {
+     "median |dq*|": 0.0001,
+     "mean |dq*|": 0.0001,
+     "records with a flip": 509
+    },
+    "light and body: body +2 h": {
+     "median |dq*|": 0.0001,
+     "mean |dq*|": 0.0001,
+     "records with a flip": 41
+    },
+    "clocks only: server +3 h": {
+     "median |dq*|": 0.0,
+     "mean |dq*|": 0.0037,
+     "records with a flip": 466
+    },
+    "clocks only: clock 1 +0.5 h": {
+     "median |dq*|": 1.0,
+     "mean |dq*|": 1.0,
+     "records with a flip": 1
+    },
+    "light and clocks: server +1 h": {
+     "median |dq*|": 0.0015,
+     "mean |dq*|": 0.0389,
+     "records with a flip": 59
+    },
+    "light and clocks: clock 1 +1 h": {
+     "median |dq*|": 0.0,
+     "mean |dq*|": 0.0,
+     "records with a flip": 0
+    },
+    "everything: server +3 h": {
+     "median |dq*|": 0.0,
+     "mean |dq*|": 0.0,
+     "records with a flip": 0
+    },
+    "everything: clock 1 +0.5 h": {
+     "median |dq*|": 0.0,
+     "mean |dq*|": 0.0,
+     "records with a flip": 0
+    }
+   }
+  },
+  "edges and weights": {
+   "departing edges": [],
+   "clock noise read (h)": {
+    "morning": 0.1871,
+    "afternoon": 0.1849
+   },
+   "edges into T": {
+    "server": {
+     "server shifted -8 h": 0.0,
+     "server shifted -3 h": 0.0,
+     "server shifted -2 h": 0.0,
+     "server shifted +2 h": 0.0,
+     "server shifted +3 h": 0.0,
+     "server shifted +8 h": 0.0
+    },
+    "clock 1": {
+     "clock 1 shifted -8 h": 0.0,
+     "clock 1 shifted -3 h": 0.0,
+     "clock 1 shifted -2 h": 0.0,
+     "clock 1 shifted +2 h": 0.0,
+     "clock 1 shifted +3 h": 0.0,
+     "clock 1 shifted +8 h": 0.0,
+     "clock 1 stopped at 08:00": 0.0,
+     "clock 1 running backwards": 0.0
+    },
+    "clock 2": {
+     "clock 2 shifted -8 h": 0.0,
+     "clock 2 shifted -3 h": 0.0,
+     "clock 2 shifted -2 h": 0.0,
+     "clock 2 shifted +2 h": 0.0,
+     "clock 2 shifted +3 h": 0.0,
+     "clock 2 shifted +8 h": 0.0,
+     "clock 2 stopped at 08:00": 0.0,
+     "clock 2 running backwards": 0.0
+    },
+    "clock 3": {
+     "clock 3 shifted -8 h": 0.0,
+     "clock 3 shifted -3 h": 0.0,
+     "clock 3 shifted -2 h": 0.0,
+     "clock 3 shifted +2 h": 0.0,
+     "clock 3 shifted +3 h": 0.0,
+     "clock 3 shifted +8 h": 0.0,
+     "clock 3 stopped at 08:00": 0.0,
+     "clock 3 running backwards": 0.0
+    },
+    "clock 4": {
+     "clock 4 shifted -8 h": 0.0,
+     "clock 4 shifted -3 h": 0.0,
+     "clock 4 shifted -2 h": 0.0,
+     "clock 4 shifted +2 h": 0.0,
+     "clock 4 shifted +3 h": 0.0,
+     "clock 4 shifted +8 h": 0.0,
+     "clock 4 stopped at 08:00": 0.0,
+     "clock 4 running backwards": 0.0
+    },
+    "daylight": {
+     "daylight shifted -8 h (no clocks)": 0.0,
+     "daylight shifted -3 h (no clocks)": 0.0,
+     "daylight shifted -2 h (no clocks)": 0.0,
+     "daylight shifted +2 h (no clocks)": 0.0,
+     "daylight shifted +3 h (no clocks)": 0.0,
+     "daylight shifted +8 h (no clocks)": 0.0
+    },
+    "body": {
+     "body shifted -8 h (no clocks)": 0.0,
+     "body shifted -3 h (no clocks)": 0.0,
+     "body shifted -2 h (no clocks)": 0.0,
+     "body shifted +2 h (no clocks)": 0.0,
+     "body shifted +3 h (no clocks)": 0.0,
+     "body shifted +8 h (no clocks)": 0.0
+    },
+    "light": {
+     "light stuck at 0.5 (no clocks)": 0.0,
+     "light inverted (no clocks)": 0.0,
+     "light biased by +0.3 (no clocks)": 0.0
+    },
+    "cortisol": {
+     "cortisol stuck at 0.5 (no clocks)": 0.0,
+     "cortisol inverted (no clocks)": 0.0,
+     "cortisol biased by +0.3 (no clocks)": 0.0
+    },
+    "temperature": {
+     "temperature stuck at 0.5 (no clocks)": 0.0,
+     "temperature inverted (no clocks)": 0.0,
+     "temperature biased by +0.3 (no clocks)": 0.0
+    }
+   }
+  },
+  "score": {
+   "R1 gate": null,
+   "R2 structure": true,
+   "R3 parameters": true,
+   "R4 closer to the truth than every planted error": true,
+   "R5 calibration": true,
+   "parameters": {
+    "daylight phase (h)": {
+     "recovered": 0.0,
+     "SCM": 0.0,
+     "within tolerance": true
+    },
+    "daylight half-length (h)": {
+     "recovered": 12.0,
+     "SCM": 12.0,
+     "within tolerance": true
+    },
+    "light noise (x)": {
+     "recovered": 1.0,
+     "SCM": 1.0,
+     "within tolerance": true
+    },
+    "clock noise (h)": {
+     "recovered": 0.186,
+     "SCM": 0.15,
+     "within tolerance": true
+    },
+    "cortisol phase (h)": {
+     "recovered": 0.0,
+     "SCM": 0.0,
+     "within tolerance": true
+    },
+    "temperature phase (h)": {
+     "recovered": 0.0,
+     "SCM": 0.0,
+     "within tolerance": true
+    },
+    "chronotype spread (x)": {
+     "recovered": 1.0,
+     "SCM": 1.0,
+     "within tolerance": true
+    },
+    "body noise (x)": {
+     "recovered": 1.0,
+     "SCM": 1.0,
+     "within tolerance": true
+    },
+    "prior: uniform weight": {
+     "recovered": 0.5,
+     "SCM": 0.5,
+     "within tolerance": true
+    },
+    "body sources": {
+     "recovered": 1,
+     "SCM": 1,
+     "within tolerance": true
+    },
+    "daylight moves the body": {
+     "recovered": false,
+     "SCM": false,
+     "within tolerance": true
+    }
+   },
+   "planted": {
+    "light noise x1.25": {
+     "mean gain": 0.01267,
+     "95% interval": [
+      0.01175,
+      0.01355
+     ],
+     "passes": true
+    },
+    "light noise x0.8": {
+     "mean gain": 0.01007,
+     "95% interval": [
+      0.0093,
+      0.0109
+     ],
+     "passes": true
+    },
+    "cortisol 0.25 h late": {
+     "mean gain": 0.03098,
+     "95% interval": [
+      0.0291,
+      0.03295
+     ],
+     "passes": true
+    },
+    "temperature 0.25 h late": {
+     "mean gain": 0.03178,
+     "95% interval": [
+      0.02972,
+      0.03388
+     ],
+     "passes": true
+    },
+    "body as two sources": {
+     "mean gain": 0.03121,
+     "95% interval": [
+      0.02913,
+      0.0332
+     ],
+     "passes": true
+    },
+    "prior weight 0.4 near doses": {
+     "mean gain": 0.03161,
+     "95% interval": [
+      0.03038,
+      0.03286
+     ],
+     "passes": true
+    },
+    "prior weight 0.6 near doses": {
+     "mean gain": 0.03112,
+     "95% interval": [
+      0.0301,
+      0.03222
+     ],
+     "passes": true
+    },
+    "daylight 0.25 h late": {
+     "mean gain": 0.07535,
+     "95% interval": [
+      0.07093,
+      0.07998
+     ],
+     "passes": true
+    },
+    "day 1 h longer": {
+     "mean gain": 0.07064,
+     "95% interval": [
+      0.06609,
+      0.07549
+     ],
+     "passes": true
+    },
+    "chronotype spread x1.5": {
+     "mean gain": 0.03973,
+     "95% interval": [
+      0.03785,
+      0.04163
+     ],
+     "passes": true
+    },
+    "chronotype spread x0.67": {
+     "mean gain": 0.02526,
+     "95% interval": [
+      0.02363,
+      0.02686
+     ],
+     "passes": true
+    },
+    "body noise x1.5": {
+     "mean gain": 0.02676,
+     "95% interval": [
+      0.02506,
+      0.02852
+     ],
+     "passes": true
+    },
+    "daylight moves the body": {
+     "mean gain": 0.04683,
+     "95% interval": [
+      0.04237,
+      0.05142
+     ],
+     "passes": true
+    }
+   },
+   "calibration by domain": {
+    "light only: daylight +2 h": {
+     "slope": 1.0,
+     "median exact gap": 0.0001,
+     "true flips in range": 521,
+     "passes": true
+    },
+    "light only: daylight -1 h": {
+     "slope": 1.0,
+     "median exact gap": 0.0001,
+     "true flips in range": 408,
+     "passes": true
+    },
+    "body only: body +2 h": {
+     "slope": 1.0,
+     "median exact gap": 0.0001,
+     "true flips in range": 600,
+     "passes": true
+    },
+    "body only: body -1 h": {
+     "slope": 1.0,
+     "median exact gap": 0.0001,
+     "true flips in range": 359,
+     "passes": true
+    },
+    "body only: cortisol level +0.3": {
+     "slope": 0.999,
+     "median exact gap": 0.0,
+     "true flips in range": 112,
+     "passes": true
+    },
+    "body only: temperature level -0.3": {
+     "slope": 1.002,
+     "median exact gap": 0.0001,
+     "true flips in range": 52,
+     "passes": true
+    },
+    "light and body: daylight +2 h": {
+     "slope": 1.0,
+     "median exact gap": 0.0001,
+     "true flips in range": 509,
+     "passes": true
+    },
+    "light and body: body +2 h": {
+     "slope": 1.001,
+     "median exact gap": 0.0001,
+     "true flips in range": 41,
+     "passes": true
+    },
+    "clocks only: server +3 h": {
+     "slope": 0.992,
+     "median exact gap": 0.0,
+     "true flips in range": 466,
+     "passes": true
+    },
+    "light and clocks: server +1 h": {
+     "slope": 1.002,
+     "median exact gap": 0.0013,
+     "true flips in range": 61,
+     "passes": true
+    }
+   },
+   "departing edges": [],
+   "CBN recovered": true
+  }
+ }
+}

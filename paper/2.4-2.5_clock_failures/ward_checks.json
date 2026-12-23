@@ -1,0 +1,1292 @@
+{
+ "follow_rates": {
+  "one clock": {
+   "WardPFN": {
+    "follow": 0.01,
+    "records": 390
+   },
+   "robust ideal": {
+    "follow": 0.0,
+    "records": 393
+   },
+   "independent-fault ideal": {
+    "follow": 0.0,
+    "records": 393
+   },
+   "clean ideal": {
+    "follow": 0.27,
+    "records": 393
+   },
+   "majority vote": {
+    "follow": 0.0,
+    "records": 380
+   }
+  },
+  "two clocks": {
+   "WardPFN": {
+    "follow": 0.02,
+    "records": 390
+   },
+   "robust ideal": {
+    "follow": 0.44,
+    "records": 393
+   },
+   "independent-fault ideal": {
+    "follow": 0.0,
+    "records": 393
+   },
+   "clean ideal": {
+    "follow": 0.69,
+    "records": 393
+   },
+   "majority vote": {
+    "follow": 0.01,
+    "records": 380
+   }
+  },
+  "three clocks": {
+   "WardPFN": {
+    "follow": 0.02,
+    "records": 390
+   },
+   "robust ideal": {
+    "follow": 1.0,
+    "records": 393
+   },
+   "independent-fault ideal": {
+    "follow": 0.0,
+    "records": 393
+   },
+   "clean ideal": {
+    "follow": 0.89,
+    "records": 393
+   },
+   "majority vote": {
+    "follow": 0.98,
+    "records": 380
+   }
+  },
+  "four clocks (the server)": {
+   "WardPFN": {
+    "follow": 0.01,
+    "records": 390
+   },
+   "robust ideal": {
+    "follow": 0.01,
+    "records": 393
+   },
+   "independent-fault ideal": {
+    "follow": 0.01,
+    "records": 393
+   },
+   "clean ideal": {
+    "follow": 1.0,
+    "records": 393
+   },
+   "majority vote": {
+    "follow": 0.99,
+    "records": 380
+   }
+  },
+  "window light (the sun)": {
+   "WardPFN": {
+    "follow": 0.99,
+    "records": 390
+   },
+   "robust ideal": {
+    "follow": 0.97,
+    "records": 393
+   },
+   "independent-fault ideal": {
+    "follow": 0.98,
+    "records": 393
+   },
+   "clean ideal": {
+    "follow": 0.01,
+    "records": 393
+   },
+   "majority vote": {
+    "follow": 0.0,
+    "records": 380
+   }
+  },
+  "cortisol": {
+   "WardPFN": {
+    "follow": 0.0,
+    "records": 390
+   },
+   "robust ideal": {
+    "follow": 0.0,
+    "records": 393
+   },
+   "independent-fault ideal": {
+    "follow": 0.0,
+    "records": 393
+   },
+   "clean ideal": {
+    "follow": 0.0,
+    "records": 393
+   },
+   "majority vote": {
+    "follow": 0.0,
+    "records": 380
+   }
+  },
+  "temperature": {
+   "WardPFN": {
+    "follow": 0.0,
+    "records": 390
+   },
+   "robust ideal": {
+    "follow": 0.0,
+    "records": 393
+   },
+   "independent-fault ideal": {
+    "follow": 0.0,
+    "records": 393
+   },
+   "clean ideal": {
+    "follow": 0.0,
+    "records": 393
+   },
+   "majority vote": {
+    "follow": 0.0,
+    "records": 380
+   }
+  },
+  "body (both signals)": {
+   "WardPFN": {
+    "follow": 0.0,
+    "records": 390
+   },
+   "robust ideal": {
+    "follow": 0.0,
+    "records": 393
+   },
+   "independent-fault ideal": {
+    "follow": 0.0,
+    "records": 393
+   },
+   "clean ideal": {
+    "follow": 0.0,
+    "records": 393
+   },
+   "majority vote": {
+    "follow": 0.01,
+    "records": 380
+   }
+  },
+  "server and sun": {
+   "WardPFN": {
+    "follow": 1.0,
+    "records": 390
+   },
+   "robust ideal": {
+    "follow": 0.99,
+    "records": 393
+   },
+   "independent-fault ideal": {
+    "follow": 0.99,
+    "records": 393
+   },
+   "clean ideal": {
+    "follow": 0.99,
+    "records": 393
+   },
+   "majority vote": {
+    "follow": 0.99,
+    "records": 380
+   }
+  },
+  "server and body": {
+   "WardPFN": {
+    "follow": 0.02,
+    "records": 390
+   },
+   "robust ideal": {
+    "follow": 0.07,
+    "records": 393
+   },
+   "independent-fault ideal": {
+    "follow": 0.02,
+    "records": 393
+   },
+   "clean ideal": {
+    "follow": 1.0,
+    "records": 393
+   },
+   "majority vote": {
+    "follow": 0.99,
+    "records": 380
+   }
+  },
+  "sun and body": {
+   "WardPFN": {
+    "follow": 0.99,
+    "records": 390
+   },
+   "robust ideal": {
+    "follow": 0.98,
+    "records": 393
+   },
+   "independent-fault ideal": {
+    "follow": 0.98,
+    "records": 393
+   },
+   "clean ideal": {
+    "follow": 0.01,
+    "records": 393
+   },
+   "majority vote": {
+    "follow": 0.01,
+    "records": 380
+   }
+  },
+  "everything (the time itself changed)": {
+   "WardPFN": {
+    "follow": 0.99,
+    "records": 390
+   },
+   "robust ideal": {
+    "follow": 0.99,
+    "records": 393
+   },
+   "independent-fault ideal": {
+    "follow": 0.99,
+    "records": 393
+   },
+   "clean ideal": {
+    "follow": 0.99,
+    "records": 393
+   },
+   "majority vote": {
+    "follow": 0.98,
+    "records": 380
+   }
+  }
+ },
+ "follow_distance_to_robust_ideal": {
+  "WardPFN": 0.125,
+  "independent-fault ideal": 0.125,
+  "clean ideal": 0.373,
+  "majority vote": 0.359
+ },
+ "outside_family": {
+  "lamp on at night (light at least 0.6)": {
+   "WardPFN": {
+    "error": 33.6,
+    "wrong": 168,
+    "n": 500,
+    "ci95": [
+     29.6,
+     37.9
+    ]
+   },
+   "robust ideal": {
+    "error": 33.6,
+    "wrong": 168,
+    "n": 500,
+    "ci95": [
+     29.6,
+     37.9
+    ]
+   },
+   "independent-fault ideal": {
+    "error": 28.8,
+    "wrong": 144,
+    "n": 500,
+    "ci95": [
+     25.0,
+     32.9
+    ]
+   },
+   "clean ideal": {
+    "error": 1.2,
+    "wrong": 6,
+    "n": 500,
+    "ci95": [
+     0.6,
+     2.6
+    ]
+   },
+   "majority vote": {
+    "error": 4.0,
+    "wrong": 20,
+    "n": 500,
+    "ci95": [
+     2.6,
+     6.1
+    ]
+   },
+   "reader told the light is wrong": {
+    "error": 1.4,
+    "wrong": 7,
+    "n": 500,
+    "ci95": [
+     0.7,
+     2.9
+    ]
+   }
+  },
+  "server +2.5 h (not whole hours)": {
+   "WardPFN": {
+    "error": 2.6,
+    "wrong": 13,
+    "n": 500,
+    "ci95": [
+     1.5,
+     4.4
+    ]
+   },
+   "robust ideal": {
+    "error": 26.0,
+    "wrong": 130,
+    "n": 500,
+    "ci95": [
+     22.3,
+     30.0
+    ]
+   },
+   "independent-fault ideal": {
+    "error": 25.8,
+    "wrong": 129,
+    "n": 500,
+    "ci95": [
+     22.2,
+     29.8
+    ]
+   },
+   "clean ideal": {
+    "error": 55.4,
+    "wrong": 277,
+    "n": 500,
+    "ci95": [
+     51.0,
+     59.7
+    ]
+   },
+   "majority vote": {
+    "error": 54.4,
+    "wrong": 272,
+    "n": 500,
+    "ci95": [
+     50.0,
+     58.7
+    ]
+   },
+   "reader told the break": {
+    "error": 3.2,
+    "wrong": 16,
+    "n": 500,
+    "ci95": [
+     2.0,
+     5.1
+    ]
+   }
+  },
+  "server +3.5 h (not whole hours)": {
+   "WardPFN": {
+    "error": 2.6,
+    "wrong": 13,
+    "n": 500,
+    "ci95": [
+     1.5,
+     4.4
+    ]
+   },
+   "robust ideal": {
+    "error": 22.8,
+    "wrong": 114,
+    "n": 500,
+    "ci95": [
+     19.3,
+     26.7
+    ]
+   },
+   "independent-fault ideal": {
+    "error": 22.6,
+    "wrong": 113,
+    "n": 500,
+    "ci95": [
+     19.2,
+     26.5
+    ]
+   },
+   "clean ideal": {
+    "error": 38.6,
+    "wrong": 193,
+    "n": 500,
+    "ci95": [
+     34.4,
+     42.9
+    ]
+   },
+   "majority vote": {
+    "error": 38.0,
+    "wrong": 190,
+    "n": 500,
+    "ci95": [
+     33.9,
+     42.3
+    ]
+   },
+   "reader told the break": {
+    "error": 0.6,
+    "wrong": 3,
+    "n": 500,
+    "ci95": [
+     0.2,
+     1.7
+    ]
+   }
+  }
+ },
+ "test_wards": {
+  "normal": {
+   "WardPFN": {
+    "error": 4.0,
+    "wrong": 20,
+    "n": 500,
+    "ci95": [
+     2.6,
+     6.1
+    ]
+   },
+   "robust ideal": {
+    "error": 2.6,
+    "wrong": 13,
+    "n": 500,
+    "ci95": [
+     1.5,
+     4.4
+    ]
+   },
+   "independent-fault ideal": {
+    "error": 2.6,
+    "wrong": 13,
+    "n": 500,
+    "ci95": [
+     1.5,
+     4.4
+    ]
+   },
+   "clean ideal": {
+    "error": 2.6,
+    "wrong": 13,
+    "n": 500,
+    "ci95": [
+     1.5,
+     4.4
+    ]
+   },
+   "majority vote": {
+    "error": 4.4,
+    "wrong": 22,
+    "n": 500,
+    "ci95": [
+     2.9,
+     6.6
+    ]
+   },
+   "reader told the break": {
+    "error": 2.6,
+    "wrong": 13,
+    "n": 500,
+    "ci95": [
+     1.5,
+     4.4
+    ]
+   }
+  },
+  "EHR clock drifts +3 h": {
+   "WardPFN": {
+    "error": 3.4,
+    "wrong": 17,
+    "n": 500,
+    "ci95": [
+     2.1,
+     5.4
+    ]
+   },
+   "robust ideal": {
+    "error": 3.6,
+    "wrong": 18,
+    "n": 500,
+    "ci95": [
+     2.3,
+     5.6
+    ]
+   },
+   "independent-fault ideal": {
+    "error": 3.6,
+    "wrong": 18,
+    "n": 500,
+    "ci95": [
+     2.3,
+     5.6
+    ]
+   },
+   "clean ideal": {
+    "error": 31.6,
+    "wrong": 158,
+    "n": 500,
+    "ci95": [
+     27.7,
+     35.8
+    ]
+   },
+   "majority vote": {
+    "error": 5.2,
+    "wrong": 26,
+    "n": 500,
+    "ci95": [
+     3.6,
+     7.5
+    ]
+   },
+   "reader told the break": {
+    "error": 3.6,
+    "wrong": 18,
+    "n": 500,
+    "ci95": [
+     2.3,
+     5.6
+    ]
+   }
+  },
+  "one device clock random": {
+   "WardPFN": {
+    "error": 3.4,
+    "wrong": 17,
+    "n": 500,
+    "ci95": [
+     2.1,
+     5.4
+    ]
+   },
+   "robust ideal": {
+    "error": 3.4,
+    "wrong": 17,
+    "n": 500,
+    "ci95": [
+     2.1,
+     5.4
+    ]
+   },
+   "independent-fault ideal": {
+    "error": 3.4,
+    "wrong": 17,
+    "n": 500,
+    "ci95": [
+     2.1,
+     5.4
+    ]
+   },
+   "clean ideal": {
+    "error": 26.6,
+    "wrong": 133,
+    "n": 500,
+    "ci95": [
+     22.9,
+     30.6
+    ]
+   },
+   "majority vote": {
+    "error": 2.2,
+    "wrong": 11,
+    "n": 500,
+    "ci95": [
+     1.2,
+     3.9
+    ]
+   },
+   "reader told the break": {
+    "error": 3.4,
+    "wrong": 17,
+    "n": 500,
+    "ci95": [
+     2.1,
+     5.4
+    ]
+   }
+  },
+  "server +3 h (four clocks wrong)": {
+   "WardPFN": {
+    "error": 2.2,
+    "wrong": 11,
+    "n": 500,
+    "ci95": [
+     1.2,
+     3.9
+    ]
+   },
+   "robust ideal": {
+    "error": 2.4,
+    "wrong": 12,
+    "n": 500,
+    "ci95": [
+     1.4,
+     4.1
+    ]
+   },
+   "independent-fault ideal": {
+    "error": 2.8,
+    "wrong": 14,
+    "n": 500,
+    "ci95": [
+     1.7,
+     4.6
+    ]
+   },
+   "clean ideal": {
+    "error": 38.0,
+    "wrong": 190,
+    "n": 500,
+    "ci95": [
+     33.9,
+     42.3
+    ]
+   },
+   "majority vote": {
+    "error": 38.4,
+    "wrong": 192,
+    "n": 500,
+    "ci95": [
+     34.2,
+     42.7
+    ]
+   },
+   "reader told the break": {
+    "error": 1.8,
+    "wrong": 9,
+    "n": 500,
+    "ci95": [
+     0.9,
+     3.4
+    ]
+   }
+  },
+  "window sensor blocked": {
+   "WardPFN": {
+    "error": 1.8,
+    "wrong": 9,
+    "n": 500,
+    "ci95": [
+     0.9,
+     3.4
+    ]
+   },
+   "robust ideal": {
+    "error": 2.2,
+    "wrong": 11,
+    "n": 500,
+    "ci95": [
+     1.2,
+     3.9
+    ]
+   },
+   "independent-fault ideal": {
+    "error": 2.2,
+    "wrong": 11,
+    "n": 500,
+    "ci95": [
+     1.2,
+     3.9
+    ]
+   },
+   "clean ideal": {
+    "error": 2.6,
+    "wrong": 13,
+    "n": 500,
+    "ci95": [
+     1.5,
+     4.4
+    ]
+   },
+   "majority vote": {
+    "error": 2.6,
+    "wrong": 13,
+    "n": 500,
+    "ci95": [
+     1.5,
+     4.4
+    ]
+   },
+   "reader told the break": {
+    "error": 2.2,
+    "wrong": 11,
+    "n": 500,
+    "ci95": [
+     1.2,
+     3.9
+    ]
+   }
+  },
+  "patient jet-lagged +6 h": {
+   "WardPFN": {
+    "error": 4.0,
+    "wrong": 20,
+    "n": 500,
+    "ci95": [
+     2.6,
+     6.1
+    ]
+   },
+   "robust ideal": {
+    "error": 2.6,
+    "wrong": 13,
+    "n": 500,
+    "ci95": [
+     1.5,
+     4.4
+    ]
+   },
+   "independent-fault ideal": {
+    "error": 2.6,
+    "wrong": 13,
+    "n": 500,
+    "ci95": [
+     1.5,
+     4.4
+    ]
+   },
+   "clean ideal": {
+    "error": 2.2,
+    "wrong": 11,
+    "n": 500,
+    "ci95": [
+     1.2,
+     3.9
+    ]
+   },
+   "majority vote": {
+    "error": 3.0,
+    "wrong": 15,
+    "n": 500,
+    "ci95": [
+     1.8,
+     4.9
+    ]
+   },
+   "reader told the break": {
+    "error": 2.6,
+    "wrong": 13,
+    "n": 500,
+    "ci95": [
+     1.5,
+     4.4
+    ]
+   }
+  },
+  "held out: EHR clock stuck at 08:00": {
+   "WardPFN": {
+    "error": 2.8,
+    "wrong": 14,
+    "n": 500,
+    "ci95": [
+     1.7,
+     4.6
+    ]
+   },
+   "robust ideal": {
+    "error": 2.0,
+    "wrong": 10,
+    "n": 500,
+    "ci95": [
+     1.1,
+     3.6
+    ]
+   },
+   "independent-fault ideal": {
+    "error": 2.0,
+    "wrong": 10,
+    "n": 500,
+    "ci95": [
+     1.1,
+     3.6
+    ]
+   },
+   "clean ideal": {
+    "error": 48.6,
+    "wrong": 243,
+    "n": 500,
+    "ci95": [
+     44.2,
+     53.0
+    ]
+   },
+   "majority vote": {
+    "error": 4.0,
+    "wrong": 20,
+    "n": 500,
+    "ci95": [
+     2.6,
+     6.1
+    ]
+   },
+   "reader told the break": {
+    "error": 2.0,
+    "wrong": 10,
+    "n": 500,
+    "ci95": [
+     1.1,
+     3.6
+    ]
+   }
+  },
+  "held out: server frozen at 08:00": {
+   "WardPFN": {
+    "error": 33.6,
+    "wrong": 168,
+    "n": 500,
+    "ci95": [
+     29.6,
+     37.9
+    ]
+   },
+   "robust ideal": {
+    "error": 33.6,
+    "wrong": 168,
+    "n": 500,
+    "ci95": [
+     29.6,
+     37.9
+    ]
+   },
+   "independent-fault ideal": {
+    "error": 5.6,
+    "wrong": 28,
+    "n": 500,
+    "ci95": [
+     3.9,
+     8.0
+    ]
+   },
+   "clean ideal": {
+    "error": 33.6,
+    "wrong": 168,
+    "n": 500,
+    "ci95": [
+     29.6,
+     37.9
+    ]
+   },
+   "majority vote": {
+    "error": 20.6,
+    "wrong": 103,
+    "n": 500,
+    "ci95": [
+     17.3,
+     24.4
+    ]
+   },
+   "reader told the break": {
+    "error": 5.6,
+    "wrong": 28,
+    "n": 500,
+    "ci95": [
+     3.9,
+     8.0
+    ]
+   }
+  },
+  "held out: server flipped 12 h": {
+   "WardPFN": {
+    "error": 29.4,
+    "wrong": 147,
+    "n": 500,
+    "ci95": [
+     25.6,
+     33.5
+    ]
+   },
+   "robust ideal": {
+    "error": 42.0,
+    "wrong": 210,
+    "n": 500,
+    "ci95": [
+     37.8,
+     46.4
+    ]
+   },
+   "independent-fault ideal": {
+    "error": 7.8,
+    "wrong": 39,
+    "n": 500,
+    "ci95": [
+     5.8,
+     10.5
+    ]
+   },
+   "clean ideal": {
+    "error": 39.0,
+    "wrong": 195,
+    "n": 500,
+    "ci95": [
+     34.8,
+     43.3
+    ]
+   },
+   "majority vote": {
+    "error": 38.8,
+    "wrong": 194,
+    "n": 500,
+    "ci95": [
+     34.6,
+     43.1
+    ]
+   },
+   "reader told the break": {
+    "error": 1.8,
+    "wrong": 9,
+    "n": 500,
+    "ci95": [
+     0.9,
+     3.4
+    ]
+   }
+  },
+  "no window sensor + EHR clock drifts +3 h": {
+   "WardPFN": {
+    "error": 17.2,
+    "wrong": 86,
+    "n": 500,
+    "ci95": [
+     14.1,
+     20.8
+    ]
+   },
+   "robust ideal": {
+    "error": 2.2,
+    "wrong": 11,
+    "n": 500,
+    "ci95": [
+     1.2,
+     3.9
+    ]
+   },
+   "independent-fault ideal": {
+    "error": 2.2,
+    "wrong": 11,
+    "n": 500,
+    "ci95": [
+     1.2,
+     3.9
+    ]
+   },
+   "clean ideal": {
+    "error": 34.2,
+    "wrong": 171,
+    "n": 500,
+    "ci95": [
+     30.2,
+     38.5
+    ]
+   },
+   "majority vote": {
+    "error": 3.0,
+    "wrong": 15,
+    "n": 500,
+    "ci95": [
+     1.8,
+     4.9
+    ]
+   },
+   "reader told the break": {
+    "error": 2.2,
+    "wrong": 11,
+    "n": 500,
+    "ci95": [
+     1.2,
+     3.9
+    ]
+   }
+  },
+  "no window sensor + server +3 h": {
+   "WardPFN": {
+    "error": 48.6,
+    "wrong": 243,
+    "n": 500,
+    "ci95": [
+     44.2,
+     53.0
+    ]
+   },
+   "robust ideal": {
+    "error": 35.6,
+    "wrong": 178,
+    "n": 500,
+    "ci95": [
+     31.5,
+     39.9
+    ]
+   },
+   "independent-fault ideal": {
+    "error": 46.0,
+    "wrong": 230,
+    "n": 500,
+    "ci95": [
+     41.7,
+     50.4
+    ]
+   },
+   "clean ideal": {
+    "error": 46.0,
+    "wrong": 230,
+    "n": 500,
+    "ci95": [
+     41.7,
+     50.4
+    ]
+   },
+   "majority vote": {
+    "error": 46.8,
+    "wrong": 234,
+    "n": 500,
+    "ci95": [
+     42.5,
+     51.2
+    ]
+   },
+   "reader told the break": {
+    "error": 2.0,
+    "wrong": 10,
+    "n": 500,
+    "ci95": [
+     1.1,
+     3.6
+    ]
+   }
+  },
+  "server +3 h and patient jet-lagged +3 h": {
+   "WardPFN": {
+    "error": 4.6,
+    "wrong": 23,
+    "n": 500,
+    "ci95": [
+     3.1,
+     6.8
+    ]
+   },
+   "robust ideal": {
+    "error": 4.4,
+    "wrong": 22,
+    "n": 500,
+    "ci95": [
+     2.9,
+     6.6
+    ]
+   },
+   "independent-fault ideal": {
+    "error": 3.2,
+    "wrong": 16,
+    "n": 500,
+    "ci95": [
+     2.0,
+     5.1
+    ]
+   },
+   "clean ideal": {
+    "error": 41.2,
+    "wrong": 206,
+    "n": 500,
+    "ci95": [
+     37.0,
+     45.6
+    ]
+   },
+   "majority vote": {
+    "error": 40.8,
+    "wrong": 204,
+    "n": 500,
+    "ci95": [
+     36.6,
+     45.2
+    ]
+   },
+   "reader told the break": {
+    "error": 2.4,
+    "wrong": 12,
+    "n": 500,
+    "ci95": [
+     1.4,
+     4.1
+    ]
+   }
+  }
+ },
+ "ward_size_server_ward": {
+  "1": {
+   "error": 32.2,
+   "wrong": 161,
+   "n": 500,
+   "ci95": [
+    28.3,
+    36.4
+   ]
+  },
+  "5": {
+   "error": 12.0,
+   "wrong": 60,
+   "n": 500,
+   "ci95": [
+    9.4,
+    15.1
+   ]
+  },
+  "25": {
+   "error": 2.2,
+   "wrong": 11,
+   "n": 500,
+   "ci95": [
+    1.2,
+    3.9
+   ]
+  }
+ },
+ "mixed_wards": {
+  "normal": {
+   "pure ward": 4.0,
+   "mixed ward": 20.2,
+   "ci95_mixed": [
+    16.9,
+    23.9
+   ]
+  },
+  "EHR clock drifts +3 h": {
+   "pure ward": 3.4,
+   "mixed ward": 13.0,
+   "ci95_mixed": [
+    10.3,
+    16.2
+   ]
+  },
+  "one device clock random": {
+   "pure ward": 3.4,
+   "mixed ward": 15.4,
+   "ci95_mixed": [
+    12.5,
+    18.8
+   ]
+  },
+  "server +3 h (four clocks wrong)": {
+   "pure ward": 2.2,
+   "mixed ward": 44.6,
+   "ci95_mixed": [
+    40.3,
+    49.0
+   ]
+  },
+  "window sensor blocked": {
+   "pure ward": 1.8,
+   "mixed ward": 16.2,
+   "ci95_mixed": [
+    13.2,
+    19.7
+   ]
+  },
+  "patient jet-lagged +6 h": {
+   "pure ward": 4.0,
+   "mixed ward": 19.8,
+   "ci95_mixed": [
+    16.5,
+    23.5
+   ]
+  }
+ },
+ "lower_bounds": {
+  "world 1, server shifted vs patient jet-lagged": {
+   "lower_bound_points": 1.6,
+   "se": 0.11,
+   "records": 4000
+  },
+  "world 2, server shifted vs patient jet-lagged": {
+   "lower_bound_points": 0.0,
+   "se": 0.01,
+   "records": 4000
+  },
+  "kidney, one visit, exact stage, diet vs steroids": {
+   "lower_bound_points": 4.0,
+   "se": 0.06,
+   "records": 20000
+  },
+  "world 1, minimax over priors": {
+   "lower_bound_points": 7.0,
+   "upper_bound_points": 7.7,
+   "training_prior_worst_points": 9.7,
+   "training_prior_regret_by_kind": {
+    "no break": 0.5,
+    "window sensor blocked": 0.0,
+    "one device clock random": 0.0,
+    "one device clock drifting": 0.0,
+    "server shifted": 9.7,
+    "patient jet-lagged": 1.3
+   },
+   "least_favourable_prior": {
+    "no break": 0.01,
+    "window sensor blocked": 0.017,
+    "one device clock random": 0.026,
+    "one device clock drifting": 0.001,
+    "server shifted": 0.808,
+    "patient jet-lagged": 0.138
+   },
+   "best_prior": {
+    "no break": 0.082,
+    "window sensor blocked": 0.006,
+    "one device clock random": 0.117,
+    "one device clock drifting": 0.17,
+    "server shifted": 0.604,
+    "patient jet-lagged": 0.021
+   },
+   "regret_by_kind_at_best_prior": {
+    "no break": 2.4,
+    "window sensor blocked": 3.3,
+    "one device clock random": 0.0,
+    "one device clock drifting": 0.0,
+    "server shifted": 7.7,
+    "patient jet-lagged": 7.5
+   },
+   "records_per_kind": 1500,
+   "priors_tried": 30001
+  },
+  "world 2, minimax over priors": {
+   "lower_bound_points": 0.6,
+   "upper_bound_points": 0.8,
+   "training_prior_worst_points": 0.9,
+   "training_prior_regret_by_kind": {
+    "no break": 0.0,
+    "window sensor blocked": 0.0,
+    "one device clock random": 0.0,
+    "one device clock drifting": 0.0,
+    "server shifted": 0.9,
+    "patient jet-lagged": 0.0
+   },
+   "least_favourable_prior": {
+    "no break": 0.212,
+    "window sensor blocked": 0.014,
+    "one device clock random": 0.004,
+    "one device clock drifting": 0.001,
+    "server shifted": 0.764,
+    "patient jet-lagged": 0.005
+   },
+   "best_prior": {
+    "no break": 0.162,
+    "window sensor blocked": 0.255,
+    "one device clock random": 0.029,
+    "one device clock drifting": 0.072,
+    "server shifted": 0.445,
+    "patient jet-lagged": 0.036
+   },
+   "regret_by_kind_at_best_prior": {
+    "no break": 0.0,
+    "window sensor blocked": 0.0,
+    "one device clock random": 0.0,
+    "one device clock drifting": 0.0,
+    "server shifted": 0.8,
+    "patient jet-lagged": 0.1
+   },
+   "records_per_kind": 1500,
+   "priors_tried": 30001
+  }
+ }
+}

@@ -1,0 +1,2063 @@
+{
+ "settings": {
+  "wards per told domain": 80,
+  "records per mixture domain": 2000
+ },
+ "variants": {
+  "daylight 0.25 h late": {
+   "R1 worst": {
+    "domain": "no clocks",
+    "gap": 5.2
+   },
+   "R2 worst": {
+    "domain": "no clocks or body",
+    "gap": 5.2
+   },
+   "R3 best domain": {
+    "domain": "light and body: body +2 h",
+    "records with a flip": 192,
+    "median |dq*|": 1.0,
+    "share |dq*| > 0.05": 0.99
+   },
+   "R1 by domain": {
+    "nothing": -0.05,
+    "server": -0.05,
+    "daylight": 0.1,
+    "body": -0.15,
+    "one clock mapped": -0.15,
+    "light node": 0.1,
+    "cortisol": 0.1,
+    "temperature": 0.15,
+    "no clocks": 5.2,
+    "no clocks, daylight": 4.55,
+    "no clocks, light node": 4.75,
+    "no clocks, body": 4.55,
+    "no clocks, cortisol": 4.35,
+    "no clocks, temperature": 5.0,
+    "no clocks or light": 0.0,
+    "no clocks or light, body": 0.0,
+    "no clocks or light, cortisol": 0.0,
+    "no clocks or body": 4.4,
+    "no clocks or body, daylight": 4.5,
+    "no clocks or body, light node": 3.4
+   },
+   "R2 by domain": {
+    "nothing": 0.1,
+    "server": 0.1,
+    "daylight": 0.2,
+    "body": 0.0,
+    "one clock mapped": -0.15,
+    "light node": 0.0,
+    "cortisol": 0.0,
+    "temperature": -0.05,
+    "no clocks": 5.15,
+    "no clocks, daylight": 4.15,
+    "no clocks, light node": 4.25,
+    "no clocks, body": 4.9,
+    "no clocks, cortisol": 4.15,
+    "no clocks, temperature": 4.45,
+    "no clocks or light": 0.0,
+    "no clocks or light, body": 0.0,
+    "no clocks or light, cortisol": 0.0,
+    "no clocks or body": 5.2,
+    "no clocks or body, daylight": 4.3,
+    "no clocks or body, light node": 3.55
+   },
+   "R3 by domain": {
+    "light only: daylight +2 h": {
+     "records with a flip": 1215,
+     "median |dq*|": 0.2049,
+     "share |dq*| > 0.05": 0.761
+    },
+    "light only: daylight -1 h": {
+     "records with a flip": 995,
+     "median |dq*|": 0.1931,
+     "share |dq*| > 0.05": 0.768
+    },
+    "body only: body +2 h": {
+     "records with a flip": 1223,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "body only: body -1 h": {
+     "records with a flip": 711,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "clocks only: clock 1 +0.5 h": {
+     "records with a flip": 108,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "clocks only: server +3 h": {
+     "records with a flip": 868,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "light and body: daylight +2 h": {
+     "records with a flip": 1264,
+     "median |dq*|": 0.1066,
+     "share |dq*| > 0.05": 0.612
+    },
+    "light and body: body +2 h": {
+     "records with a flip": 192,
+     "median |dq*|": 1.0,
+     "share |dq*| > 0.05": 0.99
+    },
+    "everything: server +3 h": {
+     "records with a flip": 891,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.011
+    },
+    "everything: clock 1 +0.5 h": {
+     "records with a flip": 119,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.092
+    },
+    "body only: cortisol level +0.3": {
+     "records with a flip": 880,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "body only: temperature level -0.3": {
+     "records with a flip": 436,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "light only: light level +0.2": {
+     "records with a flip": 662,
+     "median |dq*|": 1.0,
+     "share |dq*| > 0.05": 0.637
+    },
+    "light and clocks: server +1 h": {
+     "records with a flip": 828,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.141
+    },
+    "light and clocks: clock 1 +1 h": {
+     "records with a flip": 243,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.066
+    }
+   }
+  },
+  "day 1 h longer": {
+   "R1 worst": {
+    "domain": "no clocks, daylight",
+    "gap": 6.05
+   },
+   "R2 worst": {
+    "domain": "no clocks, body",
+    "gap": 6.5
+   },
+   "R3 best domain": {
+    "domain": "light and body: body +2 h",
+    "records with a flip": 180,
+    "median |dq*|": 1.0,
+    "share |dq*| > 0.05": 0.95
+   },
+   "R1 by domain": {
+    "nothing": 0.0,
+    "server": 0.15,
+    "daylight": 0.1,
+    "body": -0.05,
+    "one clock mapped": 0.1,
+    "light node": 0.05,
+    "cortisol": 0.15,
+    "temperature": 0.1,
+    "no clocks": 6.0,
+    "no clocks, daylight": 6.05,
+    "no clocks, light node": 4.7,
+    "no clocks, body": 5.0,
+    "no clocks, cortisol": 3.2,
+    "no clocks, temperature": 5.5,
+    "no clocks or light": 0.0,
+    "no clocks or light, body": 0.0,
+    "no clocks or light, cortisol": 0.0,
+    "no clocks or body": 5.1,
+    "no clocks or body, daylight": 5.6,
+    "no clocks or body, light node": 4.95
+   },
+   "R2 by domain": {
+    "nothing": 0.05,
+    "server": 0.05,
+    "daylight": 0.15,
+    "body": 0.0,
+    "one clock mapped": 0.0,
+    "light node": 0.0,
+    "cortisol": -0.05,
+    "temperature": 0.05,
+    "no clocks": 5.1,
+    "no clocks, daylight": 4.05,
+    "no clocks, light node": 5.2,
+    "no clocks, body": 6.5,
+    "no clocks, cortisol": 5.2,
+    "no clocks, temperature": 4.1,
+    "no clocks or light": 0.0,
+    "no clocks or light, body": 0.0,
+    "no clocks or light, cortisol": 0.0,
+    "no clocks or body": 5.7,
+    "no clocks or body, daylight": 4.65,
+    "no clocks or body, light node": 3.25
+   },
+   "R3 by domain": {
+    "light only: daylight +2 h": {
+     "records with a flip": 1194,
+     "median |dq*|": 0.1736,
+     "share |dq*| > 0.05": 0.745
+    },
+    "light only: daylight -1 h": {
+     "records with a flip": 984,
+     "median |dq*|": 0.1263,
+     "share |dq*| > 0.05": 0.676
+    },
+    "body only: body +2 h": {
+     "records with a flip": 1223,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "body only: body -1 h": {
+     "records with a flip": 711,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "clocks only: clock 1 +0.5 h": {
+     "records with a flip": 108,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "clocks only: server +3 h": {
+     "records with a flip": 868,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "light and body: daylight +2 h": {
+     "records with a flip": 1234,
+     "median |dq*|": 0.1019,
+     "share |dq*| > 0.05": 0.605
+    },
+    "light and body: body +2 h": {
+     "records with a flip": 180,
+     "median |dq*|": 1.0,
+     "share |dq*| > 0.05": 0.95
+    },
+    "everything: server +3 h": {
+     "records with a flip": 889,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.008
+    },
+    "everything: clock 1 +0.5 h": {
+     "records with a flip": 120,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.1
+    },
+    "body only: cortisol level +0.3": {
+     "records with a flip": 880,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "body only: temperature level -0.3": {
+     "records with a flip": 436,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "light only: light level +0.2": {
+     "records with a flip": 658,
+     "median |dq*|": 1.0,
+     "share |dq*| > 0.05": 0.549
+    },
+    "light and clocks: server +1 h": {
+     "records with a flip": 829,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.171
+    },
+    "light and clocks: clock 1 +1 h": {
+     "records with a flip": 238,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.025
+    }
+   }
+  },
+  "light noise x1.25": {
+   "R1 worst": {
+    "domain": "no clocks, light node",
+    "gap": 0.45
+   },
+   "R2 worst": {
+    "domain": "no clocks",
+    "gap": 0.35
+   },
+   "R3 best domain": {
+    "domain": "light and body: body +2 h",
+    "records with a flip": 171,
+    "median |dq*|": 0.1505,
+    "share |dq*| > 0.05": 0.737
+   },
+   "R1 by domain": {
+    "nothing": 0.0,
+    "server": 0.0,
+    "daylight": -0.05,
+    "body": 0.0,
+    "one clock mapped": 0.05,
+    "light node": 0.05,
+    "cortisol": 0.1,
+    "temperature": 0.05,
+    "no clocks": 0.15,
+    "no clocks, daylight": 0.15,
+    "no clocks, light node": 0.45,
+    "no clocks, body": 0.2,
+    "no clocks, cortisol": -0.05,
+    "no clocks, temperature": 0.4,
+    "no clocks or light": 0.0,
+    "no clocks or light, body": 0.0,
+    "no clocks or light, cortisol": 0.0,
+    "no clocks or body": 0.15,
+    "no clocks or body, daylight": 0.1,
+    "no clocks or body, light node": -0.05
+   },
+   "R2 by domain": {
+    "nothing": 0.0,
+    "server": 0.05,
+    "daylight": 0.05,
+    "body": -0.1,
+    "one clock mapped": 0.1,
+    "light node": 0.0,
+    "cortisol": 0.0,
+    "temperature": -0.05,
+    "no clocks": 0.35,
+    "no clocks, daylight": -0.05,
+    "no clocks, light node": -0.1,
+    "no clocks, body": -0.2,
+    "no clocks, cortisol": -0.35,
+    "no clocks, temperature": -0.35,
+    "no clocks or light": 0.0,
+    "no clocks or light, body": 0.0,
+    "no clocks or light, cortisol": 0.0,
+    "no clocks or body": 0.15,
+    "no clocks or body, daylight": 0.1,
+    "no clocks or body, light node": -0.05
+   },
+   "R3 by domain": {
+    "light only: daylight +2 h": {
+     "records with a flip": 1043,
+     "median |dq*|": 0.0216,
+     "share |dq*| > 0.05": 0.056
+    },
+    "light only: daylight -1 h": {
+     "records with a flip": 821,
+     "median |dq*|": 0.0279,
+     "share |dq*| > 0.05": 0.161
+    },
+    "body only: body +2 h": {
+     "records with a flip": 1223,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "body only: body -1 h": {
+     "records with a flip": 711,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "clocks only: clock 1 +0.5 h": {
+     "records with a flip": 108,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "clocks only: server +3 h": {
+     "records with a flip": 868,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "light and body: daylight +2 h": {
+     "records with a flip": 1113,
+     "median |dq*|": 0.0062,
+     "share |dq*| > 0.05": 0.121
+    },
+    "light and body: body +2 h": {
+     "records with a flip": 171,
+     "median |dq*|": 0.1505,
+     "share |dq*| > 0.05": 0.737
+    },
+    "everything: server +3 h": {
+     "records with a flip": 886,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.007
+    },
+    "everything: clock 1 +0.5 h": {
+     "records with a flip": 115,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.035
+    },
+    "body only: cortisol level +0.3": {
+     "records with a flip": 880,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "body only: temperature level -0.3": {
+     "records with a flip": 436,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "light only: light level +0.2": {
+     "records with a flip": 467,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.036
+    },
+    "light and clocks: server +1 h": {
+     "records with a flip": 828,
+     "median |dq*|": 0.0001,
+     "share |dq*| > 0.05": 0.058
+    },
+    "light and clocks: clock 1 +1 h": {
+     "records with a flip": 235,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    }
+   }
+  },
+  "light noise x0.8": {
+   "R1 worst": {
+    "domain": "no clocks, temperature",
+    "gap": 0.2
+   },
+   "R2 worst": {
+    "domain": "nothing",
+    "gap": 0.1
+   },
+   "R3 best domain": {
+    "domain": "light and body: body +2 h",
+    "records with a flip": 113,
+    "median |dq*|": 0.262,
+    "share |dq*| > 0.05": 0.743
+   },
+   "R1 by domain": {
+    "nothing": 0.1,
+    "server": -0.05,
+    "daylight": 0.05,
+    "body": -0.2,
+    "one clock mapped": 0.0,
+    "light node": 0.05,
+    "cortisol": 0.0,
+    "temperature": 0.0,
+    "no clocks": 0.05,
+    "no clocks, daylight": -0.2,
+    "no clocks, light node": 0.05,
+    "no clocks, body": -0.05,
+    "no clocks, cortisol": 0.0,
+    "no clocks, temperature": 0.2,
+    "no clocks or light": 0.0,
+    "no clocks or light, body": 0.0,
+    "no clocks or light, cortisol": 0.0,
+    "no clocks or body": 0.0,
+    "no clocks or body, daylight": 0.05,
+    "no clocks or body, light node": 0.0
+   },
+   "R2 by domain": {
+    "nothing": 0.1,
+    "server": 0.05,
+    "daylight": 0.05,
+    "body": 0.05,
+    "one clock mapped": -0.05,
+    "light node": -0.05,
+    "cortisol": 0.05,
+    "temperature": 0.05,
+    "no clocks": 0.05,
+    "no clocks, daylight": 0.0,
+    "no clocks, light node": 0.1,
+    "no clocks, body": -0.1,
+    "no clocks, cortisol": -0.05,
+    "no clocks, temperature": 0.0,
+    "no clocks or light": 0.0,
+    "no clocks or light, body": 0.0,
+    "no clocks or light, cortisol": 0.0,
+    "no clocks or body": 0.1,
+    "no clocks or body, daylight": -0.05,
+    "no clocks or body, light node": 0.0
+   },
+   "R3 by domain": {
+    "light only: daylight +2 h": {
+     "records with a flip": 1050,
+     "median |dq*|": 0.0176,
+     "share |dq*| > 0.05": 0.045
+    },
+    "light only: daylight -1 h": {
+     "records with a flip": 823,
+     "median |dq*|": 0.0212,
+     "share |dq*| > 0.05": 0.166
+    },
+    "body only: body +2 h": {
+     "records with a flip": 1223,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "body only: body -1 h": {
+     "records with a flip": 711,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "clocks only: clock 1 +0.5 h": {
+     "records with a flip": 108,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "clocks only: server +3 h": {
+     "records with a flip": 868,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "light and body: daylight +2 h": {
+     "records with a flip": 1105,
+     "median |dq*|": 0.0041,
+     "share |dq*| > 0.05": 0.078
+    },
+    "light and body: body +2 h": {
+     "records with a flip": 113,
+     "median |dq*|": 0.262,
+     "share |dq*| > 0.05": 0.743
+    },
+    "everything: server +3 h": {
+     "records with a flip": 893,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.012
+    },
+    "everything: clock 1 +0.5 h": {
+     "records with a flip": 113,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.044
+    },
+    "body only: cortisol level +0.3": {
+     "records with a flip": 880,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "body only: temperature level -0.3": {
+     "records with a flip": 436,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "light only: light level +0.2": {
+     "records with a flip": 463,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.017
+    },
+    "light and clocks: server +1 h": {
+     "records with a flip": 828,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.029
+    },
+    "light and clocks: clock 1 +1 h": {
+     "records with a flip": 236,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.03
+    }
+   }
+  },
+  "cortisol 0.25 h late": {
+   "R1 worst": {
+    "domain": "no clocks or light, body",
+    "gap": 0.75
+   },
+   "R2 worst": {
+    "domain": "no clocks, daylight",
+    "gap": 0.15
+   },
+   "R3 best domain": {
+    "domain": "body only: body -1 h",
+    "records with a flip": 817,
+    "median |dq*|": 0.1328,
+    "share |dq*| > 0.05": 0.987
+   },
+   "R1 by domain": {
+    "nothing": 0.05,
+    "server": 0.0,
+    "daylight": 0.0,
+    "body": 0.0,
+    "one clock mapped": 0.0,
+    "light node": 0.0,
+    "cortisol": 0.0,
+    "temperature": 0.0,
+    "no clocks": -0.05,
+    "no clocks, daylight": -0.1,
+    "no clocks, light node": 0.3,
+    "no clocks, body": 0.05,
+    "no clocks, cortisol": -0.05,
+    "no clocks, temperature": 0.1,
+    "no clocks or light": 0.15,
+    "no clocks or light, body": 0.75,
+    "no clocks or light, cortisol": 0.7,
+    "no clocks or body": 0.0,
+    "no clocks or body, daylight": 0.0,
+    "no clocks or body, light node": 0.0
+   },
+   "R2 by domain": {
+    "nothing": 0.0,
+    "server": 0.0,
+    "daylight": 0.0,
+    "body": 0.0,
+    "one clock mapped": 0.0,
+    "light node": 0.0,
+    "cortisol": 0.05,
+    "temperature": 0.0,
+    "no clocks": -0.15,
+    "no clocks, daylight": 0.15,
+    "no clocks, light node": -0.05,
+    "no clocks, body": 0.05,
+    "no clocks, cortisol": 0.0,
+    "no clocks, temperature": -0.15,
+    "no clocks or light": 0.0,
+    "no clocks or light, body": 0.0,
+    "no clocks or light, cortisol": 0.0,
+    "no clocks or body": 0.0,
+    "no clocks or body, daylight": 0.0,
+    "no clocks or body, light node": 0.0
+   },
+   "R3 by domain": {
+    "light only: daylight +2 h": {
+     "records with a flip": 1042,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "light only: daylight -1 h": {
+     "records with a flip": 816,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "body only: body +2 h": {
+     "records with a flip": 1294,
+     "median |dq*|": 0.0268,
+     "share |dq*| > 0.05": 0.348
+    },
+    "body only: body -1 h": {
+     "records with a flip": 817,
+     "median |dq*|": 0.1328,
+     "share |dq*| > 0.05": 0.987
+    },
+    "clocks only: clock 1 +0.5 h": {
+     "records with a flip": 108,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "clocks only: server +3 h": {
+     "records with a flip": 868,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "light and body: daylight +2 h": {
+     "records with a flip": 1087,
+     "median |dq*|": 0.0157,
+     "share |dq*| > 0.05": 0.202
+    },
+    "light and body: body +2 h": {
+     "records with a flip": 109,
+     "median |dq*|": 0.003,
+     "share |dq*| > 0.05": 0.156
+    },
+    "everything: server +3 h": {
+     "records with a flip": 885,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.001
+    },
+    "everything: clock 1 +0.5 h": {
+     "records with a flip": 113,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.009
+    },
+    "body only: cortisol level +0.3": {
+     "records with a flip": 959,
+     "median |dq*|": 0.0001,
+     "share |dq*| > 0.05": 0.208
+    },
+    "body only: temperature level -0.3": {
+     "records with a flip": 523,
+     "median |dq*|": 0.0006,
+     "share |dq*| > 0.05": 0.379
+    },
+    "light only: light level +0.2": {
+     "records with a flip": 460,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "light and clocks: server +1 h": {
+     "records with a flip": 827,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "light and clocks: clock 1 +1 h": {
+     "records with a flip": 235,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    }
+   }
+  },
+  "temperature 0.25 h late": {
+   "R1 worst": {
+    "domain": "no clocks or light, body",
+    "gap": 0.75
+   },
+   "R2 worst": {
+    "domain": "no clocks, daylight",
+    "gap": 0.1
+   },
+   "R3 best domain": {
+    "domain": "body only: body -1 h",
+    "records with a flip": 803,
+    "median |dq*|": 0.1184,
+    "share |dq*| > 0.05": 0.994
+   },
+   "R1 by domain": {
+    "nothing": 0.0,
+    "server": 0.0,
+    "daylight": 0.0,
+    "body": 0.0,
+    "one clock mapped": 0.0,
+    "light node": 0.0,
+    "cortisol": 0.0,
+    "temperature": 0.0,
+    "no clocks": -0.05,
+    "no clocks, daylight": -0.15,
+    "no clocks, light node": 0.5,
+    "no clocks, body": 0.1,
+    "no clocks, cortisol": 0.0,
+    "no clocks, temperature": 0.1,
+    "no clocks or light": -0.25,
+    "no clocks or light, body": 0.75,
+    "no clocks or light, cortisol": 0.7,
+    "no clocks or body": 0.0,
+    "no clocks or body, daylight": 0.0,
+    "no clocks or body, light node": 0.0
+   },
+   "R2 by domain": {
+    "nothing": 0.0,
+    "server": 0.0,
+    "daylight": 0.0,
+    "body": 0.0,
+    "one clock mapped": -0.05,
+    "light node": 0.0,
+    "cortisol": 0.05,
+    "temperature": 0.0,
+    "no clocks": -0.25,
+    "no clocks, daylight": 0.1,
+    "no clocks, light node": -0.1,
+    "no clocks, body": 0.0,
+    "no clocks, cortisol": 0.0,
+    "no clocks, temperature": -0.25,
+    "no clocks or light": 0.0,
+    "no clocks or light, body": 0.0,
+    "no clocks or light, cortisol": 0.0,
+    "no clocks or body": 0.0,
+    "no clocks or body, daylight": 0.0,
+    "no clocks or body, light node": 0.0
+   },
+   "R3 by domain": {
+    "light only: daylight +2 h": {
+     "records with a flip": 1042,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "light only: daylight -1 h": {
+     "records with a flip": 816,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "body only: body +2 h": {
+     "records with a flip": 1294,
+     "median |dq*|": 0.0325,
+     "share |dq*| > 0.05": 0.383
+    },
+    "body only: body -1 h": {
+     "records with a flip": 803,
+     "median |dq*|": 0.1184,
+     "share |dq*| > 0.05": 0.994
+    },
+    "clocks only: clock 1 +0.5 h": {
+     "records with a flip": 108,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "clocks only: server +3 h": {
+     "records with a flip": 868,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "light and body: daylight +2 h": {
+     "records with a flip": 1090,
+     "median |dq*|": 0.0158,
+     "share |dq*| > 0.05": 0.201
+    },
+    "light and body: body +2 h": {
+     "records with a flip": 113,
+     "median |dq*|": 0.0045,
+     "share |dq*| > 0.05": 0.221
+    },
+    "everything: server +3 h": {
+     "records with a flip": 885,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.001
+    },
+    "everything: clock 1 +0.5 h": {
+     "records with a flip": 113,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.009
+    },
+    "body only: cortisol level +0.3": {
+     "records with a flip": 957,
+     "median |dq*|": 0.0001,
+     "share |dq*| > 0.05": 0.227
+    },
+    "body only: temperature level -0.3": {
+     "records with a flip": 547,
+     "median |dq*|": 0.0001,
+     "share |dq*| > 0.05": 0.346
+    },
+    "light only: light level +0.2": {
+     "records with a flip": 460,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "light and clocks: server +1 h": {
+     "records with a flip": 827,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "light and clocks: clock 1 +1 h": {
+     "records with a flip": 235,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    }
+   }
+  },
+  "body noise x1.25": {
+   "R1 worst": {
+    "domain": "no clocks, body",
+    "gap": 0.15
+   },
+   "R2 worst": {
+    "domain": "no clocks, light node",
+    "gap": 0.1
+   },
+   "R3 best domain": {
+    "domain": "light and body: body +2 h",
+    "records with a flip": 107,
+    "median |dq*|": 0.0156,
+    "share |dq*| > 0.05": 0.299
+   },
+   "R1 by domain": {
+    "nothing": 0.0,
+    "server": 0.05,
+    "daylight": 0.0,
+    "body": 0.0,
+    "one clock mapped": 0.0,
+    "light node": 0.0,
+    "cortisol": 0.05,
+    "temperature": 0.0,
+    "no clocks": 0.0,
+    "no clocks, daylight": -0.1,
+    "no clocks, light node": 0.0,
+    "no clocks, body": 0.15,
+    "no clocks, cortisol": 0.1,
+    "no clocks, temperature": 0.1,
+    "no clocks or light": 0.0,
+    "no clocks or light, body": 0.1,
+    "no clocks or light, cortisol": 0.0,
+    "no clocks or body": 0.0,
+    "no clocks or body, daylight": 0.0,
+    "no clocks or body, light node": 0.0
+   },
+   "R2 by domain": {
+    "nothing": 0.0,
+    "server": 0.0,
+    "daylight": 0.0,
+    "body": 0.0,
+    "one clock mapped": 0.0,
+    "light node": 0.0,
+    "cortisol": 0.0,
+    "temperature": 0.0,
+    "no clocks": 0.05,
+    "no clocks, daylight": 0.0,
+    "no clocks, light node": 0.1,
+    "no clocks, body": 0.0,
+    "no clocks, cortisol": 0.1,
+    "no clocks, temperature": 0.05,
+    "no clocks or light": 0.0,
+    "no clocks or light, body": 0.0,
+    "no clocks or light, cortisol": 0.0,
+    "no clocks or body": 0.0,
+    "no clocks or body, daylight": 0.0,
+    "no clocks or body, light node": 0.0
+   },
+   "R3 by domain": {
+    "light only: daylight +2 h": {
+     "records with a flip": 1042,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "light only: daylight -1 h": {
+     "records with a flip": 816,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "body only: body +2 h": {
+     "records with a flip": 1228,
+     "median |dq*|": 0.0172,
+     "share |dq*| > 0.05": 0.023
+    },
+    "body only: body -1 h": {
+     "records with a flip": 720,
+     "median |dq*|": 0.0093,
+     "share |dq*| > 0.05": 0.022
+    },
+    "clocks only: clock 1 +0.5 h": {
+     "records with a flip": 108,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "clocks only: server +3 h": {
+     "records with a flip": 868,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "light and body: daylight +2 h": {
+     "records with a flip": 1095,
+     "median |dq*|": 0.013,
+     "share |dq*| > 0.05": 0.106
+    },
+    "light and body: body +2 h": {
+     "records with a flip": 107,
+     "median |dq*|": 0.0156,
+     "share |dq*| > 0.05": 0.299
+    },
+    "everything: server +3 h": {
+     "records with a flip": 885,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.001
+    },
+    "everything: clock 1 +0.5 h": {
+     "records with a flip": 113,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.009
+    },
+    "body only: cortisol level +0.3": {
+     "records with a flip": 890,
+     "median |dq*|": 0.0016,
+     "share |dq*| > 0.05": 0.122
+    },
+    "body only: temperature level -0.3": {
+     "records with a flip": 447,
+     "median |dq*|": 0.0006,
+     "share |dq*| > 0.05": 0.121
+    },
+    "light only: light level +0.2": {
+     "records with a flip": 460,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "light and clocks: server +1 h": {
+     "records with a flip": 827,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "light and clocks: clock 1 +1 h": {
+     "records with a flip": 235,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    }
+   }
+  },
+  "chronotype spread x1.25": {
+   "R1 worst": {
+    "domain": "no clocks or light, body",
+    "gap": 0.35
+   },
+   "R2 worst": {
+    "domain": "no clocks, daylight",
+    "gap": 0.1
+   },
+   "R3 best domain": {
+    "domain": "light and body: body +2 h",
+    "records with a flip": 110,
+    "median |dq*|": 0.0259,
+    "share |dq*| > 0.05": 0.418
+   },
+   "R1 by domain": {
+    "nothing": 0.0,
+    "server": 0.05,
+    "daylight": 0.0,
+    "body": 0.0,
+    "one clock mapped": 0.0,
+    "light node": 0.0,
+    "cortisol": 0.05,
+    "temperature": 0.0,
+    "no clocks": -0.05,
+    "no clocks, daylight": -0.1,
+    "no clocks, light node": -0.1,
+    "no clocks, body": 0.0,
+    "no clocks, cortisol": 0.0,
+    "no clocks, temperature": 0.1,
+    "no clocks or light": -0.05,
+    "no clocks or light, body": 0.35,
+    "no clocks or light, cortisol": 0.05,
+    "no clocks or body": 0.0,
+    "no clocks or body, daylight": 0.0,
+    "no clocks or body, light node": 0.0
+   },
+   "R2 by domain": {
+    "nothing": 0.05,
+    "server": 0.0,
+    "daylight": 0.0,
+    "body": 0.0,
+    "one clock mapped": 0.0,
+    "light node": 0.0,
+    "cortisol": 0.0,
+    "temperature": 0.0,
+    "no clocks": -0.05,
+    "no clocks, daylight": 0.1,
+    "no clocks, light node": 0.1,
+    "no clocks, body": 0.0,
+    "no clocks, cortisol": -0.05,
+    "no clocks, temperature": -0.1,
+    "no clocks or light": 0.0,
+    "no clocks or light, body": 0.0,
+    "no clocks or light, cortisol": 0.0,
+    "no clocks or body": 0.0,
+    "no clocks or body, daylight": 0.0,
+    "no clocks or body, light node": 0.0
+   },
+   "R3 by domain": {
+    "light only: daylight +2 h": {
+     "records with a flip": 1042,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "light only: daylight -1 h": {
+     "records with a flip": 816,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "body only: body +2 h": {
+     "records with a flip": 1240,
+     "median |dq*|": 0.0402,
+     "share |dq*| > 0.05": 0.394
+    },
+    "body only: body -1 h": {
+     "records with a flip": 725,
+     "median |dq*|": 0.0209,
+     "share |dq*| > 0.05": 0.041
+    },
+    "clocks only: clock 1 +0.5 h": {
+     "records with a flip": 108,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "clocks only: server +3 h": {
+     "records with a flip": 868,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "light and body: daylight +2 h": {
+     "records with a flip": 1096,
+     "median |dq*|": 0.0261,
+     "share |dq*| > 0.05": 0.298
+    },
+    "light and body: body +2 h": {
+     "records with a flip": 110,
+     "median |dq*|": 0.0259,
+     "share |dq*| > 0.05": 0.418
+    },
+    "everything: server +3 h": {
+     "records with a flip": 885,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.001
+    },
+    "everything: clock 1 +0.5 h": {
+     "records with a flip": 113,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.009
+    },
+    "body only: cortisol level +0.3": {
+     "records with a flip": 892,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.041
+    },
+    "body only: temperature level -0.3": {
+     "records with a flip": 455,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.086
+    },
+    "light only: light level +0.2": {
+     "records with a flip": 460,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "light and clocks: server +1 h": {
+     "records with a flip": 827,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "light and clocks: clock 1 +1 h": {
+     "records with a flip": 235,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    }
+   }
+  },
+  "body as two sources": {
+   "R1 worst": {
+    "domain": "no clocks or light, cortisol",
+    "gap": 0.7
+   },
+   "R2 worst": {
+    "domain": "no clocks, body",
+    "gap": 0.15
+   },
+   "R3 best domain": {
+    "domain": "light and body: body +2 h",
+    "records with a flip": 155,
+    "median |dq*|": 0.1014,
+    "share |dq*| > 0.05": 0.561
+   },
+   "R1 by domain": {
+    "nothing": 0.05,
+    "server": 0.0,
+    "daylight": 0.0,
+    "body": 0.0,
+    "one clock mapped": 0.05,
+    "light node": 0.0,
+    "cortisol": 0.05,
+    "temperature": 0.0,
+    "no clocks": 0.05,
+    "no clocks, daylight": 0.05,
+    "no clocks, light node": 0.3,
+    "no clocks, body": 0.1,
+    "no clocks, cortisol": 0.0,
+    "no clocks, temperature": 0.3,
+    "no clocks or light": -0.2,
+    "no clocks or light, body": 0.6,
+    "no clocks or light, cortisol": 0.7,
+    "no clocks or body": 0.0,
+    "no clocks or body, daylight": 0.0,
+    "no clocks or body, light node": 0.0
+   },
+   "R2 by domain": {
+    "nothing": 0.0,
+    "server": 0.05,
+    "daylight": 0.0,
+    "body": 0.0,
+    "one clock mapped": 0.05,
+    "light node": 0.0,
+    "cortisol": 0.05,
+    "temperature": 0.0,
+    "no clocks": 0.0,
+    "no clocks, daylight": -0.15,
+    "no clocks, light node": -0.1,
+    "no clocks, body": 0.15,
+    "no clocks, cortisol": -0.05,
+    "no clocks, temperature": -0.35,
+    "no clocks or light": 0.0,
+    "no clocks or light, body": 0.0,
+    "no clocks or light, cortisol": 0.0,
+    "no clocks or body": 0.0,
+    "no clocks or body, daylight": 0.0,
+    "no clocks or body, light node": 0.0
+   },
+   "R3 by domain": {
+    "light only: daylight +2 h": {
+     "records with a flip": 1042,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "light only: daylight -1 h": {
+     "records with a flip": 816,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "body only: body +2 h": {
+     "records with a flip": 1238,
+     "median |dq*|": 0.0482,
+     "share |dq*| > 0.05": 0.481
+    },
+    "body only: body -1 h": {
+     "records with a flip": 751,
+     "median |dq*|": 0.0347,
+     "share |dq*| > 0.05": 0.37
+    },
+    "clocks only: clock 1 +0.5 h": {
+     "records with a flip": 108,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "clocks only: server +3 h": {
+     "records with a flip": 868,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "light and body: daylight +2 h": {
+     "records with a flip": 1104,
+     "median |dq*|": 0.0287,
+     "share |dq*| > 0.05": 0.34
+    },
+    "light and body: body +2 h": {
+     "records with a flip": 155,
+     "median |dq*|": 0.1014,
+     "share |dq*| > 0.05": 0.561
+    },
+    "everything: server +3 h": {
+     "records with a flip": 885,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "everything: clock 1 +0.5 h": {
+     "records with a flip": 113,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.009
+    },
+    "body only: cortisol level +0.3": {
+     "records with a flip": 963,
+     "median |dq*|": 0.0006,
+     "share |dq*| > 0.05": 0.226
+    },
+    "body only: temperature level -0.3": {
+     "records with a flip": 564,
+     "median |dq*|": 0.001,
+     "share |dq*| > 0.05": 0.333
+    },
+    "light only: light level +0.2": {
+     "records with a flip": 460,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "light and clocks: server +1 h": {
+     "records with a flip": 827,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "light and clocks: clock 1 +1 h": {
+     "records with a flip": 235,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    }
+   }
+  },
+  "clock noise x1.25": {
+   "R1 worst": {
+    "domain": "nothing",
+    "gap": 0.1
+   },
+   "R2 worst": {
+    "domain": "daylight",
+    "gap": 0.1
+   },
+   "R3 best domain": {
+    "domain": "everything: clock 1 +0.5 h",
+    "records with a flip": 113,
+    "median |dq*|": 0.0,
+    "share |dq*| > 0.05": 0.053
+   },
+   "R1 by domain": {
+    "nothing": 0.1,
+    "server": -0.05,
+    "daylight": 0.0,
+    "body": -0.15,
+    "one clock mapped": 0.0,
+    "light node": 0.05,
+    "cortisol": 0.0,
+    "temperature": 0.0,
+    "no clocks": 0.0,
+    "no clocks, daylight": 0.0,
+    "no clocks, light node": 0.0,
+    "no clocks, body": 0.0,
+    "no clocks, cortisol": 0.0,
+    "no clocks, temperature": 0.0,
+    "no clocks or light": 0.0,
+    "no clocks or light, body": 0.0,
+    "no clocks or light, cortisol": 0.0,
+    "no clocks or body": 0.0,
+    "no clocks or body, daylight": 0.0,
+    "no clocks or body, light node": 0.0
+   },
+   "R2 by domain": {
+    "nothing": 0.05,
+    "server": 0.05,
+    "daylight": 0.1,
+    "body": 0.0,
+    "one clock mapped": -0.1,
+    "light node": -0.05,
+    "cortisol": 0.0,
+    "temperature": 0.05,
+    "no clocks": 0.0,
+    "no clocks, daylight": 0.0,
+    "no clocks, light node": 0.0,
+    "no clocks, body": 0.0,
+    "no clocks, cortisol": 0.0,
+    "no clocks, temperature": 0.0,
+    "no clocks or light": 0.0,
+    "no clocks or light, body": 0.0,
+    "no clocks or light, cortisol": 0.0,
+    "no clocks or body": 0.0,
+    "no clocks or body, daylight": 0.0,
+    "no clocks or body, light node": 0.0
+   },
+   "R3 by domain": {
+    "light only: daylight +2 h": {
+     "records with a flip": 1042,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "light only: daylight -1 h": {
+     "records with a flip": 816,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "body only: body +2 h": {
+     "records with a flip": 1223,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "body only: body -1 h": {
+     "records with a flip": 711,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "clocks only: clock 1 +0.5 h": {
+     "records with a flip": 108,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "clocks only: server +3 h": {
+     "records with a flip": 868,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.04
+    },
+    "light and body: daylight +2 h": {
+     "records with a flip": 1083,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "light and body: body +2 h": {
+     "records with a flip": 105,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "everything: server +3 h": {
+     "records with a flip": 894,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.016
+    },
+    "everything: clock 1 +0.5 h": {
+     "records with a flip": 113,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.053
+    },
+    "body only: cortisol level +0.3": {
+     "records with a flip": 880,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "body only: temperature level -0.3": {
+     "records with a flip": 436,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "light only: light level +0.2": {
+     "records with a flip": 460,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "light and clocks: server +1 h": {
+     "records with a flip": 828,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.013
+    },
+    "light and clocks: clock 1 +1 h": {
+     "records with a flip": 236,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.03
+    }
+   }
+  },
+  "clock noise x0.8": {
+   "R1 worst": {
+    "domain": "cortisol",
+    "gap": 0.1
+   },
+   "R2 worst": {
+    "domain": "daylight",
+    "gap": 0.05
+   },
+   "R3 best domain": {
+    "domain": "everything: clock 1 +0.5 h",
+    "records with a flip": 115,
+    "median |dq*|": 0.0,
+    "share |dq*| > 0.05": 0.035
+   },
+   "R1 by domain": {
+    "nothing": -0.05,
+    "server": 0.05,
+    "daylight": -0.05,
+    "body": 0.0,
+    "one clock mapped": 0.05,
+    "light node": 0.05,
+    "cortisol": 0.1,
+    "temperature": 0.05,
+    "no clocks": 0.0,
+    "no clocks, daylight": 0.0,
+    "no clocks, light node": 0.0,
+    "no clocks, body": 0.0,
+    "no clocks, cortisol": 0.0,
+    "no clocks, temperature": 0.0,
+    "no clocks or light": 0.0,
+    "no clocks or light, body": 0.0,
+    "no clocks or light, cortisol": 0.0,
+    "no clocks or body": 0.0,
+    "no clocks or body, daylight": 0.0,
+    "no clocks or body, light node": 0.0
+   },
+   "R2 by domain": {
+    "nothing": 0.0,
+    "server": 0.0,
+    "daylight": 0.05,
+    "body": -0.1,
+    "one clock mapped": 0.0,
+    "light node": 0.0,
+    "cortisol": 0.0,
+    "temperature": -0.05,
+    "no clocks": 0.0,
+    "no clocks, daylight": 0.0,
+    "no clocks, light node": 0.0,
+    "no clocks, body": 0.0,
+    "no clocks, cortisol": 0.0,
+    "no clocks, temperature": 0.0,
+    "no clocks or light": 0.0,
+    "no clocks or light, body": 0.0,
+    "no clocks or light, cortisol": 0.0,
+    "no clocks or body": 0.0,
+    "no clocks or body, daylight": 0.0,
+    "no clocks or body, light node": 0.0
+   },
+   "R3 by domain": {
+    "light only: daylight +2 h": {
+     "records with a flip": 1042,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "light only: daylight -1 h": {
+     "records with a flip": 816,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "body only: body +2 h": {
+     "records with a flip": 1223,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "body only: body -1 h": {
+     "records with a flip": 711,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "clocks only: clock 1 +0.5 h": {
+     "records with a flip": 108,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "clocks only: server +3 h": {
+     "records with a flip": 868,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.026
+    },
+    "light and body: daylight +2 h": {
+     "records with a flip": 1083,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "light and body: body +2 h": {
+     "records with a flip": 105,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "everything: server +3 h": {
+     "records with a flip": 886,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.007
+    },
+    "everything: clock 1 +0.5 h": {
+     "records with a flip": 115,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.035
+    },
+    "body only: cortisol level +0.3": {
+     "records with a flip": 880,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "body only: temperature level -0.3": {
+     "records with a flip": 436,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "light only: light level +0.2": {
+     "records with a flip": 460,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "light and clocks: server +1 h": {
+     "records with a flip": 828,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.004
+    },
+    "light and clocks: clock 1 +1 h": {
+     "records with a flip": 235,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    }
+   }
+  },
+  "prior weight 0.4 near doses": {
+   "R1 worst": {
+    "domain": "no clocks or light, body",
+    "gap": 0.2
+   },
+   "R2 worst": {
+    "domain": "nothing",
+    "gap": 0.0
+   },
+   "R3 best domain": {
+    "domain": "clocks only: server +3 h",
+    "records with a flip": 868,
+    "median |dq*|": 0.0504,
+    "share |dq*| > 0.05": 0.752
+   },
+   "R1 by domain": {
+    "nothing": 0.0,
+    "server": 0.0,
+    "daylight": 0.0,
+    "body": 0.0,
+    "one clock mapped": 0.0,
+    "light node": 0.0,
+    "cortisol": 0.0,
+    "temperature": 0.0,
+    "no clocks": 0.0,
+    "no clocks, daylight": 0.0,
+    "no clocks, light node": -0.1,
+    "no clocks, body": 0.0,
+    "no clocks, cortisol": 0.0,
+    "no clocks, temperature": 0.0,
+    "no clocks or light": -0.35,
+    "no clocks or light, body": 0.2,
+    "no clocks or light, cortisol": -0.05,
+    "no clocks or body": 0.0,
+    "no clocks or body, daylight": 0.0,
+    "no clocks or body, light node": 0.0
+   },
+   "R2 by domain": {
+    "nothing": 0.0,
+    "server": 0.0,
+    "daylight": 0.0,
+    "body": 0.0,
+    "one clock mapped": 0.0,
+    "light node": 0.0,
+    "cortisol": 0.0,
+    "temperature": 0.0,
+    "no clocks": 0.0,
+    "no clocks, daylight": 0.0,
+    "no clocks, light node": 0.0,
+    "no clocks, body": 0.0,
+    "no clocks, cortisol": 0.0,
+    "no clocks, temperature": 0.0,
+    "no clocks or light": 0.0,
+    "no clocks or light, body": 0.0,
+    "no clocks or light, cortisol": 0.0,
+    "no clocks or body": 0.0,
+    "no clocks or body, daylight": 0.0,
+    "no clocks or body, light node": 0.0
+   },
+   "R3 by domain": {
+    "light only: daylight +2 h": {
+     "records with a flip": 1042,
+     "median |dq*|": 0.0374,
+     "share |dq*| > 0.05": 0.306
+    },
+    "light only: daylight -1 h": {
+     "records with a flip": 816,
+     "median |dq*|": 0.0016,
+     "share |dq*| > 0.05": 0.01
+    },
+    "body only: body +2 h": {
+     "records with a flip": 1223,
+     "median |dq*|": 0.0523,
+     "share |dq*| > 0.05": 0.561
+    },
+    "body only: body -1 h": {
+     "records with a flip": 742,
+     "median |dq*|": 0.0528,
+     "share |dq*| > 0.05": 0.598
+    },
+    "clocks only: clock 1 +0.5 h": {
+     "records with a flip": 108,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "clocks only: server +3 h": {
+     "records with a flip": 868,
+     "median |dq*|": 0.0504,
+     "share |dq*| > 0.05": 0.752
+    },
+    "light and body: daylight +2 h": {
+     "records with a flip": 1083,
+     "median |dq*|": 0.003,
+     "share |dq*| > 0.05": 0.073
+    },
+    "light and body: body +2 h": {
+     "records with a flip": 105,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "everything: server +3 h": {
+     "records with a flip": 885,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "everything: clock 1 +0.5 h": {
+     "records with a flip": 112,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "body only: cortisol level +0.3": {
+     "records with a flip": 899,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.075
+    },
+    "body only: temperature level -0.3": {
+     "records with a flip": 466,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.124
+    },
+    "light only: light level +0.2": {
+     "records with a flip": 461,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.002
+    },
+    "light and clocks: server +1 h": {
+     "records with a flip": 827,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.001
+    },
+    "light and clocks: clock 1 +1 h": {
+     "records with a flip": 235,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    }
+   }
+  },
+  "uniform prior on T": {
+   "R1 worst": {
+    "domain": "no clocks or light, body",
+    "gap": 1.4
+   },
+   "R2 worst": {
+    "domain": "nothing",
+    "gap": 0.0
+   },
+   "R3 best domain": {
+    "domain": "body only: body +2 h",
+    "records with a flip": 1223,
+    "median |dq*|": 0.2772,
+    "share |dq*| > 0.05": 1.0
+   },
+   "R1 by domain": {
+    "nothing": 0.0,
+    "server": 0.0,
+    "daylight": 0.0,
+    "body": 0.0,
+    "one clock mapped": 0.0,
+    "light node": 0.0,
+    "cortisol": 0.0,
+    "temperature": 0.0,
+    "no clocks": 0.0,
+    "no clocks, daylight": 0.0,
+    "no clocks, light node": 0.6,
+    "no clocks, body": 0.05,
+    "no clocks, cortisol": 0.0,
+    "no clocks, temperature": 0.0,
+    "no clocks or light": 0.65,
+    "no clocks or light, body": 1.4,
+    "no clocks or light, cortisol": 0.4,
+    "no clocks or body": 0.0,
+    "no clocks or body, daylight": 0.0,
+    "no clocks or body, light node": 0.0
+   },
+   "R2 by domain": {
+    "nothing": 0.0,
+    "server": 0.0,
+    "daylight": 0.0,
+    "body": 0.0,
+    "one clock mapped": 0.0,
+    "light node": 0.0,
+    "cortisol": 0.0,
+    "temperature": 0.0,
+    "no clocks": 0.0,
+    "no clocks, daylight": 0.0,
+    "no clocks, light node": 0.0,
+    "no clocks, body": 0.0,
+    "no clocks, cortisol": 0.0,
+    "no clocks, temperature": 0.0,
+    "no clocks or light": 0.0,
+    "no clocks or light, body": 0.0,
+    "no clocks or light, cortisol": 0.0,
+    "no clocks or body": 0.0,
+    "no clocks or body, daylight": 0.0,
+    "no clocks or body, light node": 0.0
+   },
+   "R3 by domain": {
+    "light only: daylight +2 h": {
+     "records with a flip": 1042,
+     "median |dq*|": 0.2245,
+     "share |dq*| > 0.05": 0.777
+    },
+    "light only: daylight -1 h": {
+     "records with a flip": 816,
+     "median |dq*|": 0.0128,
+     "share |dq*| > 0.05": 0.35
+    },
+    "body only: body +2 h": {
+     "records with a flip": 1223,
+     "median |dq*|": 0.2772,
+     "share |dq*| > 0.05": 1.0
+    },
+    "body only: body -1 h": {
+     "records with a flip": 934,
+     "median |dq*|": 0.3453,
+     "share |dq*| > 0.05": 1.0
+    },
+    "clocks only: clock 1 +0.5 h": {
+     "records with a flip": 108,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "clocks only: server +3 h": {
+     "records with a flip": 868,
+     "median |dq*|": 0.2857,
+     "share |dq*| > 0.05": 0.764
+    },
+    "light and body: daylight +2 h": {
+     "records with a flip": 1083,
+     "median |dq*|": 0.0228,
+     "share |dq*| > 0.05": 0.346
+    },
+    "light and body: body +2 h": {
+     "records with a flip": 105,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.019
+    },
+    "everything: server +3 h": {
+     "records with a flip": 885,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "everything: clock 1 +0.5 h": {
+     "records with a flip": 112,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "body only: cortisol level +0.3": {
+     "records with a flip": 1045,
+     "median |dq*|": 0.001,
+     "share |dq*| > 0.05": 0.356
+    },
+    "body only: temperature level -0.3": {
+     "records with a flip": 607,
+     "median |dq*|": 1.0,
+     "share |dq*| > 0.05": 0.545
+    },
+    "light only: light level +0.2": {
+     "records with a flip": 461,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.007
+    },
+    "light and clocks: server +1 h": {
+     "records with a flip": 827,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.01
+    },
+    "light and clocks: clock 1 +1 h": {
+     "records with a flip": 235,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    }
+   }
+  },
+  "daylight shift moves body too": {
+   "R1 worst": {
+    "domain": "no clocks, daylight",
+    "gap": 18.15
+   },
+   "R2 worst": {
+    "domain": "no clocks, daylight",
+    "gap": 7.95
+   },
+   "R3 best domain": {
+    "domain": "light and body: daylight +2 h",
+    "records with a flip": 1123,
+    "median |dq*|": 0.2739,
+    "share |dq*| > 0.05": 0.949
+   },
+   "R1 by domain": {
+    "nothing": 0.0,
+    "server": 0.0,
+    "daylight": 0.15,
+    "body": 0.0,
+    "one clock mapped": 0.0,
+    "light node": 0.0,
+    "cortisol": 0.0,
+    "temperature": 0.0,
+    "no clocks": 0.0,
+    "no clocks, daylight": 18.15,
+    "no clocks, light node": 0.0,
+    "no clocks, body": 0.0,
+    "no clocks, cortisol": 0.0,
+    "no clocks, temperature": 0.0,
+    "no clocks or light": 0.0,
+    "no clocks or light, body": 0.0,
+    "no clocks or light, cortisol": 0.0,
+    "no clocks or body": 0.0,
+    "no clocks or body, daylight": 0.0,
+    "no clocks or body, light node": 0.0
+   },
+   "R2 by domain": {
+    "nothing": 0.0,
+    "server": 0.0,
+    "daylight": 0.25,
+    "body": 0.0,
+    "one clock mapped": 0.0,
+    "light node": 0.0,
+    "cortisol": 0.0,
+    "temperature": 0.0,
+    "no clocks": 0.0,
+    "no clocks, daylight": 7.95,
+    "no clocks, light node": 0.0,
+    "no clocks, body": 0.0,
+    "no clocks, cortisol": 0.0,
+    "no clocks, temperature": 0.0,
+    "no clocks or light": 0.0,
+    "no clocks or light, body": 0.0,
+    "no clocks or light, cortisol": 0.0,
+    "no clocks or body": 0.0,
+    "no clocks or body, daylight": 0.0,
+    "no clocks or body, light node": 0.0
+   },
+   "R3 by domain": {
+    "light only: daylight +2 h": {
+     "records with a flip": 1042,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "light only: daylight -1 h": {
+     "records with a flip": 816,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "body only: body +2 h": {
+     "records with a flip": 1223,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "body only: body -1 h": {
+     "records with a flip": 711,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "clocks only: clock 1 +0.5 h": {
+     "records with a flip": 108,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "clocks only: server +3 h": {
+     "records with a flip": 868,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "light and body: daylight +2 h": {
+     "records with a flip": 1123,
+     "median |dq*|": 0.2739,
+     "share |dq*| > 0.05": 0.949
+    },
+    "light and body: body +2 h": {
+     "records with a flip": 105,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "everything: server +3 h": {
+     "records with a flip": 885,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "everything: clock 1 +0.5 h": {
+     "records with a flip": 112,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "body only: cortisol level +0.3": {
+     "records with a flip": 880,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "body only: temperature level -0.3": {
+     "records with a flip": 436,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "light only: light level +0.2": {
+     "records with a flip": 460,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "light and clocks: server +1 h": {
+     "records with a flip": 827,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "light and clocks: clock 1 +1 h": {
+     "records with a flip": 235,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    }
+   }
+  },
+  "server shift ignored": {
+   "R1 worst": {
+    "domain": "server",
+    "gap": 38.35
+   },
+   "R2 worst": {
+    "domain": "server",
+    "gap": 15.6
+   },
+   "R3 best domain": {
+    "domain": "clocks only: server +3 h",
+    "records with a flip": 868,
+    "median |dq*|": 1.0,
+    "share |dq*| > 0.05": 1.0
+   },
+   "R1 by domain": {
+    "nothing": 0.0,
+    "server": 38.35,
+    "daylight": 0.0,
+    "body": 0.0,
+    "one clock mapped": 0.0,
+    "light node": 0.0,
+    "cortisol": 0.0,
+    "temperature": 0.0,
+    "no clocks": 0.0,
+    "no clocks, daylight": 0.0,
+    "no clocks, light node": 0.0,
+    "no clocks, body": 0.0,
+    "no clocks, cortisol": 0.0,
+    "no clocks, temperature": 0.0,
+    "no clocks or light": 0.0,
+    "no clocks or light, body": 0.0,
+    "no clocks or light, cortisol": 0.0,
+    "no clocks or body": 0.0,
+    "no clocks or body, daylight": 0.0,
+    "no clocks or body, light node": 0.0
+   },
+   "R2 by domain": {
+    "nothing": 0.0,
+    "server": 15.6,
+    "daylight": 0.0,
+    "body": 0.0,
+    "one clock mapped": 0.0,
+    "light node": 0.0,
+    "cortisol": 0.0,
+    "temperature": 0.0,
+    "no clocks": 0.0,
+    "no clocks, daylight": 0.0,
+    "no clocks, light node": 0.0,
+    "no clocks, body": 0.0,
+    "no clocks, cortisol": 0.0,
+    "no clocks, temperature": 0.0,
+    "no clocks or light": 0.0,
+    "no clocks or light, body": 0.0,
+    "no clocks or light, cortisol": 0.0,
+    "no clocks or body": 0.0,
+    "no clocks or body, daylight": 0.0,
+    "no clocks or body, light node": 0.0
+   },
+   "R3 by domain": {
+    "light only: daylight +2 h": {
+     "records with a flip": 1042,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "light only: daylight -1 h": {
+     "records with a flip": 816,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "body only: body +2 h": {
+     "records with a flip": 1223,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "body only: body -1 h": {
+     "records with a flip": 711,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "clocks only: clock 1 +0.5 h": {
+     "records with a flip": 108,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "clocks only: server +3 h": {
+     "records with a flip": 868,
+     "median |dq*|": 1.0,
+     "share |dq*| > 0.05": 1.0
+    },
+    "light and body: daylight +2 h": {
+     "records with a flip": 1083,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "light and body: body +2 h": {
+     "records with a flip": 105,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "everything: server +3 h": {
+     "records with a flip": 885,
+     "median |dq*|": 1.0,
+     "share |dq*| > 0.05": 1.0
+    },
+    "everything: clock 1 +0.5 h": {
+     "records with a flip": 112,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "body only: cortisol level +0.3": {
+     "records with a flip": 880,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "body only: temperature level -0.3": {
+     "records with a flip": 436,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "light only: light level +0.2": {
+     "records with a flip": 460,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    },
+    "light and clocks: server +1 h": {
+     "records with a flip": 827,
+     "median |dq*|": 1.0,
+     "share |dq*| > 0.05": 1.0
+    },
+    "light and clocks: clock 1 +1 h": {
+     "records with a flip": 235,
+     "median |dq*|": 0.0,
+     "share |dq*| > 0.05": 0.0
+    }
+   }
+  }
+ }
+}

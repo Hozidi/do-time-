@@ -1,0 +1,862 @@
+{
+ "visits not aimed at the events": {
+  "params": {
+   "K": 0.9432115162735271,
+   "sd_cr": 0.12000000000000002,
+   "sd_cys": 0.19000000000000003,
+   "s_lo": 0.1,
+   "s_hi": 0.2,
+   "f_lo": 0.5,
+   "f_hi": 1.0,
+   "g_lo": 0.6,
+   "g_hi": 1.5,
+   "c_lo": 0.1,
+   "c_hi": 0.5
+  },
+  "within": [
+   0.06,
+   0.047
+  ],
+  "targeted": false,
+  "rows": {
+   "normal": {
+    "CKD-EPI creatinine": {
+     "progression_acc": 96.43809523809523,
+     "false_alarm": 3.109057657137357,
+     "missed": 45.94594594594595,
+     "stage": 65.97916666666667,
+     "p30": 87.225
+    },
+    "aware reader (knows the intervention)": {
+     "progression_acc": 99.03333333333333,
+     "false_alarm": 0.6930407161420733,
+     "missed": 26.576576576576578,
+     "stage": 80.675,
+     "p30": 99.57916666666667
+    },
+    "trained across interventions": {
+     "progression_acc": 99.05714285714285,
+     "false_alarm": 0.5486572336124748,
+     "missed": 37.83783783783784,
+     "stage": 80.25,
+     "p30": 99.5125
+    },
+    "trained without clock breaks": {
+     "progression_acc": 98.97619047619047,
+     "false_alarm": 0.7363557609009529,
+     "missed": 27.927927927927925,
+     "stage": 80.79583333333333,
+     "p30": 99.48333333333333
+    }
+   },
+   "injury": {
+    "CKD-EPI creatinine": {
+     "progression_acc": 87.9952380952381,
+     "false_alarm": 10.779745262503884,
+     "missed": 26.037959667852906,
+     "stage": 67.1125,
+     "p30": 87.8625
+    },
+    "aware reader (knows the intervention)": {
+     "progression_acc": 93.10952380952381,
+     "false_alarm": 2.9356943150046595,
+     "missed": 52.194543297746144,
+     "stage": 80.06666666666666,
+     "p30": 98.35416666666667
+    },
+    "trained across interventions": {
+     "progression_acc": 93.23333333333333,
+     "false_alarm": 1.548099823961893,
+     "missed": 66.54804270462633,
+     "stage": 79.00416666666666,
+     "p30": 97.41250000000001
+    },
+    "trained without clock breaks": {
+     "progression_acc": 93.67619047619048,
+     "false_alarm": 3.6139587863725793,
+     "missed": 37.36654804270463,
+     "stage": 80.73333333333333,
+     "p30": 98.81666666666666
+    }
+   },
+   "trimethoprim": {
+    "CKD-EPI creatinine": {
+     "progression_acc": 96.41428571428573,
+     "false_alarm": 3.2199154171472513,
+     "missed": 43.22916666666667,
+     "stage": 66.56666666666666,
+     "p30": 87.15833333333333
+    },
+    "aware reader (knows the intervention)": {
+     "progression_acc": 99.0,
+     "false_alarm": 0.8025759323337178,
+     "missed": 22.395833333333336,
+     "stage": 80.55,
+     "p30": 99.40833333333333
+    },
+    "trained across interventions": {
+     "progression_acc": 99.16190476190476,
+     "false_alarm": 0.5478662053056517,
+     "missed": 32.29166666666667,
+     "stage": 80.10833333333333,
+     "p30": 99.34583333333333
+    },
+    "trained without clock breaks": {
+     "progression_acc": 98.92380952380952,
+     "false_alarm": 0.8506343713956172,
+     "missed": 25.520833333333332,
+     "stage": 80.42916666666666,
+     "p30": 99.43333333333332
+    }
+   },
+   "steroids": {
+    "CKD-EPI creatinine": {
+     "progression_acc": 96.81428571428572,
+     "false_alarm": 2.883783523983466,
+     "missed": 35.56701030927835,
+     "stage": 66.34166666666667,
+     "p30": 88.0
+    },
+    "aware reader (knows the intervention)": {
+     "progression_acc": 98.98095238095237,
+     "false_alarm": 0.8122656925886764,
+     "missed": 23.195876288659793,
+     "stage": 81.5375,
+     "p30": 99.38749999999999
+    },
+    "trained across interventions": {
+     "progression_acc": 98.93809523809523,
+     "false_alarm": 0.7353647986157839,
+     "missed": 36.08247422680412,
+     "stage": 80.66250000000001,
+     "p30": 99.30833333333334
+    },
+    "trained without clock breaks": {
+     "progression_acc": 98.89523809523808,
+     "false_alarm": 0.8939728924348747,
+     "missed": 23.711340206185564,
+     "stage": 80.9375,
+     "p30": 99.45416666666667
+    }
+   },
+   "diet": {
+    "CKD-EPI creatinine": {
+     "progression_acc": 89.5,
+     "false_alarm": 10.122448979591837,
+     "missed": 55.42857142857143,
+     "stage": 56.99583333333334,
+     "p30": 72.34583333333333
+    },
+    "aware reader (knows the intervention)": {
+     "progression_acc": 98.83809523809524,
+     "false_alarm": 0.7154861944777912,
+     "missed": 54.285714285714285,
+     "stage": 77.825,
+     "p30": 97.57083333333333
+    },
+    "trained across interventions": {
+     "progression_acc": 98.02380952380952,
+     "false_alarm": 1.6134453781512605,
+     "missed": 45.14285714285714,
+     "stage": 75.85833333333333,
+     "p30": 95.95416666666667
+    },
+    "trained without clock breaks": {
+     "progression_acc": 95.38571428571429,
+     "false_alarm": 4.355342136854742,
+     "missed": 35.42857142857142,
+     "stage": 70.675,
+     "p30": 90.57083333333334
+    }
+   }
+  }
+ },
+ "narrower diet range (0.8 to 1.25)": {
+  "params": {
+   "K": 0.9432115162735271,
+   "sd_cr": 0.12000000000000002,
+   "sd_cys": 0.19000000000000003,
+   "s_lo": 0.1,
+   "s_hi": 0.2,
+   "f_lo": 0.5,
+   "f_hi": 1.0,
+   "g_lo": 0.8,
+   "g_hi": 1.25,
+   "c_lo": 0.1,
+   "c_hi": 0.5
+  },
+  "within": [
+   0.06,
+   0.047
+  ],
+  "targeted": true,
+  "rows": {
+   "normal": {
+    "CKD-EPI creatinine": {
+     "progression_acc": 96.43809523809523,
+     "false_alarm": 3.109057657137357,
+     "missed": 45.94594594594595,
+     "stage": 65.97916666666667,
+     "p30": 87.225
+    },
+    "aware reader (knows the intervention)": {
+     "progression_acc": 99.0142857142857,
+     "false_alarm": 0.6882279333910868,
+     "missed": 28.82882882882883,
+     "stage": 80.58333333333333,
+     "p30": 99.52916666666667
+    },
+    "trained across interventions": {
+     "progression_acc": 99.04761904761905,
+     "false_alarm": 0.6160361921262874,
+     "missed": 32.432432432432435,
+     "stage": 80.70833333333334,
+     "p30": 99.46666666666667
+    },
+    "trained without clock breaks": {
+     "progression_acc": 98.88095238095238,
+     "false_alarm": 0.8277986331696987,
+     "missed": 28.37837837837838,
+     "stage": 80.5875,
+     "p30": 99.42083333333333
+    }
+   },
+   "injury": {
+    "CKD-EPI creatinine": {
+     "progression_acc": 85.21428571428571,
+     "false_alarm": 14.041654089948688,
+     "missed": 17.564825253664036,
+     "stage": 68.82083333333333,
+     "p30": 87.98333333333333
+    },
+    "aware reader (knows the intervention)": {
+     "progression_acc": 88.42380952380952,
+     "false_alarm": 5.487473588892243,
+     "missed": 34.317925591882755,
+     "stage": 80.22083333333333,
+     "p30": 98.06666666666666
+    },
+    "trained across interventions": {
+     "progression_acc": 88.31428571428572,
+     "false_alarm": 4.539692121943858,
+     "missed": 38.37655016910936,
+     "stage": 79.86666666666666,
+     "p30": 97.7625
+    },
+    "trained without clock breaks": {
+     "progression_acc": 89.65238095238095,
+     "false_alarm": 7.226079082402656,
+     "missed": 22.00676437429538,
+     "stage": 80.85,
+     "p30": 98.79583333333333
+    }
+   },
+   "trimethoprim": {
+    "CKD-EPI creatinine": {
+     "progression_acc": 92.94285714285714,
+     "false_alarm": 6.804549162627765,
+     "missed": 39.75155279503105,
+     "stage": 65.9,
+     "p30": 87.11666666666666
+    },
+    "aware reader (knows the intervention)": {
+     "progression_acc": 99.21428571428571,
+     "false_alarm": 0.5902394548682758,
+     "missed": 26.08695652173913,
+     "stage": 80.54166666666667,
+     "p30": 99.42083333333333
+    },
+    "trained across interventions": {
+     "progression_acc": 98.76190476190476,
+     "false_alarm": 1.098901098901099,
+     "missed": 19.25465838509317,
+     "stage": 79.74583333333334,
+     "p30": 99.47916666666666
+    },
+    "trained without clock breaks": {
+     "progression_acc": 97.96190476190476,
+     "false_alarm": 1.9002831229905464,
+     "missed": 19.875776397515526,
+     "stage": 78.89583333333333,
+     "p30": 99.45
+    }
+   },
+   "steroids": {
+    "CKD-EPI creatinine": {
+     "progression_acc": 97.06190476190476,
+     "false_alarm": 2.677543186180422,
+     "missed": 36.875,
+     "stage": 66.04166666666667,
+     "p30": 88.14583333333333
+    },
+    "aware reader (knows the intervention)": {
+     "progression_acc": 99.22857142857143,
+     "false_alarm": 0.5758157389635317,
+     "missed": 26.25,
+     "stage": 81.10000000000001,
+     "p30": 99.225
+    },
+    "trained across interventions": {
+     "progression_acc": 99.13333333333333,
+     "false_alarm": 0.7149712092130518,
+     "missed": 20.625,
+     "stage": 80.68333333333332,
+     "p30": 99.4
+    },
+    "trained without clock breaks": {
+     "progression_acc": 98.6952380952381,
+     "false_alarm": 1.199616122840691,
+     "missed": 15.0,
+     "stage": 79.87083333333334,
+     "p30": 99.38333333333334
+    }
+   },
+   "diet": {
+    "CKD-EPI creatinine": {
+     "progression_acc": 92.25238095238095,
+     "false_alarm": 7.356752087532392,
+     "missed": 58.0246913580247,
+     "stage": 64.2,
+     "p30": 83.82916666666667
+    },
+    "aware reader (knows the intervention)": {
+     "progression_acc": 98.5047619047619,
+     "false_alarm": 1.1709377099529705,
+     "missed": 43.20987654320987,
+     "stage": 78.075,
+     "p30": 98.32916666666667
+    },
+    "trained across interventions": {
+     "progression_acc": 98.2,
+     "false_alarm": 1.5164603128899126,
+     "missed": 38.2716049382716,
+     "stage": 77.77916666666667,
+     "p30": 98.24583333333334
+    },
+    "trained without clock breaks": {
+     "progression_acc": 97.26666666666667,
+     "false_alarm": 2.476245321048085,
+     "missed": 35.80246913580247,
+     "stage": 76.64999999999999,
+     "p30": 97.85000000000001
+    }
+   }
+  }
+ },
+ "wider diet range (0.5 to 2.0)": {
+  "params": {
+   "K": 0.9432115162735271,
+   "sd_cr": 0.12000000000000002,
+   "sd_cys": 0.19000000000000003,
+   "s_lo": 0.1,
+   "s_hi": 0.2,
+   "f_lo": 0.5,
+   "f_hi": 1.0,
+   "g_lo": 0.5,
+   "g_hi": 2.0,
+   "c_lo": 0.1,
+   "c_hi": 0.5
+  },
+  "within": [
+   0.06,
+   0.047
+  ],
+  "targeted": true,
+  "rows": {
+   "normal": {
+    "CKD-EPI creatinine": {
+     "progression_acc": 96.43809523809523,
+     "false_alarm": 3.109057657137357,
+     "missed": 45.94594594594595,
+     "stage": 65.97916666666667,
+     "p30": 87.225
+    },
+    "aware reader (knows the intervention)": {
+     "progression_acc": 98.94285714285715,
+     "false_alarm": 0.7892963711618057,
+     "missed": 26.126126126126124,
+     "stage": 80.78333333333333,
+     "p30": 99.47916666666666
+    },
+    "trained across interventions": {
+     "progression_acc": 98.9904761904762,
+     "false_alarm": 0.6497256713831938,
+     "missed": 34.68468468468468,
+     "stage": 80.30416666666666,
+     "p30": 99.32916666666667
+    },
+    "trained without clock breaks": {
+     "progression_acc": 98.88095238095238,
+     "false_alarm": 0.8277986331696987,
+     "missed": 28.37837837837838,
+     "stage": 80.5875,
+     "p30": 99.42083333333333
+    }
+   },
+   "injury": {
+    "CKD-EPI creatinine": {
+     "progression_acc": 85.21428571428571,
+     "false_alarm": 14.041654089948688,
+     "missed": 17.564825253664036,
+     "stage": 68.82083333333333,
+     "p30": 87.98333333333333
+    },
+    "aware reader (knows the intervention)": {
+     "progression_acc": 89.45714285714286,
+     "false_alarm": 6.399034108059161,
+     "missed": 26.020293122886134,
+     "stage": 80.77083333333334,
+     "p30": 98.6375
+    },
+    "trained across interventions": {
+     "progression_acc": 84.99047619047619,
+     "false_alarm": 3.3926954421974043,
+     "missed": 58.39909808342728,
+     "stage": 77.91666666666667,
+     "p30": 95.8
+    },
+    "trained without clock breaks": {
+     "progression_acc": 89.65238095238095,
+     "false_alarm": 7.226079082402656,
+     "missed": 22.00676437429538,
+     "stage": 80.85,
+     "p30": 98.79583333333333
+    }
+   },
+   "trimethoprim": {
+    "CKD-EPI creatinine": {
+     "progression_acc": 92.94285714285714,
+     "false_alarm": 6.804549162627765,
+     "missed": 39.75155279503105,
+     "stage": 65.9,
+     "p30": 87.11666666666666
+    },
+    "aware reader (knows the intervention)": {
+     "progression_acc": 99.11904761904762,
+     "false_alarm": 0.7198042132539949,
+     "missed": 21.73913043478261,
+     "stage": 80.65,
+     "p30": 99.40833333333333
+    },
+    "trained across interventions": {
+     "progression_acc": 99.06190476190476,
+     "false_alarm": 0.7821872450693412,
+     "missed": 21.11801242236025,
+     "stage": 79.85416666666667,
+     "p30": 99.47500000000001
+    },
+    "trained without clock breaks": {
+     "progression_acc": 97.96190476190476,
+     "false_alarm": 1.9002831229905464,
+     "missed": 19.875776397515526,
+     "stage": 78.89583333333333,
+     "p30": 99.45
+    }
+   },
+   "steroids": {
+    "CKD-EPI creatinine": {
+     "progression_acc": 97.06190476190476,
+     "false_alarm": 2.677543186180422,
+     "missed": 36.875,
+     "stage": 66.04166666666667,
+     "p30": 88.14583333333333
+    },
+    "aware reader (knows the intervention)": {
+     "progression_acc": 99.12857142857143,
+     "false_alarm": 0.72936660268714,
+     "missed": 19.375,
+     "stage": 81.12083333333334,
+     "p30": 99.24583333333334
+    },
+    "trained across interventions": {
+     "progression_acc": 98.85238095238094,
+     "false_alarm": 0.9692898272552782,
+     "missed": 24.375,
+     "stage": 79.2875,
+     "p30": 99.29166666666667
+    },
+    "trained without clock breaks": {
+     "progression_acc": 98.6952380952381,
+     "false_alarm": 1.199616122840691,
+     "missed": 15.0,
+     "stage": 79.87083333333334,
+     "p30": 99.38333333333334
+    }
+   },
+   "diet": {
+    "CKD-EPI creatinine": {
+     "progression_acc": 81.23809523809524,
+     "false_alarm": 18.375083981188215,
+     "missed": 68.51851851851852,
+     "stage": 50.59583333333333,
+     "p30": 63.7
+    },
+    "aware reader (knows the intervention)": {
+     "progression_acc": 98.8,
+     "false_alarm": 0.7918226317304924,
+     "missed": 53.70370370370371,
+     "stage": 78.44166666666666,
+     "p30": 97.65416666666667
+    },
+    "trained across interventions": {
+     "progression_acc": 96.51904761904761,
+     "false_alarm": 3.11450235147327,
+     "missed": 50.617283950617285,
+     "stage": 74.9625,
+     "p30": 95.14583333333333
+    },
+    "trained without clock breaks": {
+     "progression_acc": 85.59523809523809,
+     "false_alarm": 14.161627795373835,
+     "missed": 45.67901234567901,
+     "stage": 62.84166666666666,
+     "p30": 78.8375
+    }
+   }
+  }
+ },
+ "larger secretion share (20 to 30 %), recalibrated": {
+  "params": {
+   "K": 1.012365625188695,
+   "sd_cr": 0.12000000000000002,
+   "sd_cys": 0.19000000000000003,
+   "s_lo": 0.2,
+   "s_hi": 0.3,
+   "f_lo": 0.5,
+   "f_hi": 1.0,
+   "g_lo": 0.6,
+   "g_hi": 1.5,
+   "c_lo": 0.1,
+   "c_hi": 0.5
+  },
+  "within": [
+   0.06,
+   0.047
+  ],
+  "targeted": true,
+  "rows": {
+   "normal": {
+    "CKD-EPI creatinine": {
+     "progression_acc": 96.41428571428573,
+     "false_alarm": 3.14755991914525,
+     "missed": 44.5945945945946,
+     "stage": 65.15833333333333,
+     "p30": 86.15416666666667
+    },
+    "aware reader (knows the intervention)": {
+     "progression_acc": 98.97142857142858,
+     "false_alarm": 0.7411685436519395,
+     "missed": 27.927927927927925,
+     "stage": 80.79166666666666,
+     "p30": 99.49583333333332
+    },
+    "trained across interventions": {
+     "progression_acc": 99.11904761904762,
+     "false_alarm": 0.5005294061026085,
+     "missed": 36.486486486486484,
+     "stage": 80.44166666666666,
+     "p30": 99.47083333333333
+    },
+    "trained without clock breaks": {
+     "progression_acc": 98.86666666666667,
+     "false_alarm": 0.8422369814226586,
+     "missed": 28.37837837837838,
+     "stage": 80.6125,
+     "p30": 99.42916666666667
+    }
+   },
+   "injury": {
+    "CKD-EPI creatinine": {
+     "progression_acc": 85.28571428571429,
+     "false_alarm": 14.077875037730154,
+     "missed": 17.0913190529876,
+     "stage": 68.08333333333333,
+     "p30": 86.99166666666667
+    },
+    "aware reader (knows the intervention)": {
+     "progression_acc": 89.54761904761904,
+     "false_alarm": 5.910051313009356,
+     "missed": 27.41826381059752,
+     "stage": 80.71666666666667,
+     "p30": 98.52083333333333
+    },
+    "trained across interventions": {
+     "progression_acc": 87.79047619047618,
+     "false_alarm": 3.187443404769091,
+     "missed": 45.9075535512965,
+     "stage": 79.225,
+     "p30": 97.14166666666667
+    },
+    "trained without clock breaks": {
+     "progression_acc": 89.65714285714286,
+     "false_alarm": 7.220042257772412,
+     "missed": 22.00676437429538,
+     "stage": 80.92916666666666,
+     "p30": 98.83333333333333
+    }
+   },
+   "trimethoprim": {
+    "CKD-EPI creatinine": {
+     "progression_acc": 88.02380952380953,
+     "false_alarm": 11.775996928835356,
+     "missed": 37.88819875776397,
+     "stage": 64.60416666666666,
+     "p30": 85.45
+    },
+    "aware reader (knows the intervention)": {
+     "progression_acc": 99.15714285714286,
+     "false_alarm": 0.6766159604587552,
+     "missed": 22.36024844720497,
+     "stage": 80.69166666666666,
+     "p30": 99.39583333333334
+    },
+    "trained across interventions": {
+     "progression_acc": 98.68095238095238,
+     "false_alarm": 1.161284130716445,
+     "missed": 21.73913043478261,
+     "stage": 79.00833333333334,
+     "p30": 99.44166666666666
+    },
+    "trained without clock breaks": {
+     "progression_acc": 96.42380952380952,
+     "false_alarm": 3.4454628341091227,
+     "missed": 20.496894409937887,
+     "stage": 76.84583333333333,
+     "p30": 99.13333333333333
+    }
+   },
+   "steroids": {
+    "CKD-EPI creatinine": {
+     "progression_acc": 97.01904761904761,
+     "false_alarm": 2.735124760076775,
+     "missed": 35.0,
+     "stage": 65.47500000000001,
+     "p30": 87.30416666666667
+    },
+    "aware reader (knows the intervention)": {
+     "progression_acc": 99.1952380952381,
+     "false_alarm": 0.6573896353166986,
+     "missed": 20.0,
+     "stage": 81.14583333333333,
+     "p30": 99.27083333333333
+    },
+    "trained across interventions": {
+     "progression_acc": 99.2,
+     "false_alarm": 0.5950095969289827,
+     "missed": 27.500000000000004,
+     "stage": 79.84583333333333,
+     "p30": 99.34583333333333
+    },
+    "trained without clock breaks": {
+     "progression_acc": 98.73333333333333,
+     "false_alarm": 1.161228406909789,
+     "missed": 15.0,
+     "stage": 79.92916666666666,
+     "p30": 99.4
+    }
+   },
+   "diet": {
+    "CKD-EPI creatinine": {
+     "progression_acc": 87.7,
+     "false_alarm": 11.915730876283712,
+     "missed": 61.72839506172839,
+     "stage": 56.3,
+     "p30": 71.30416666666667
+    },
+    "aware reader (knows the intervention)": {
+     "progression_acc": 98.86666666666667,
+     "false_alarm": 0.7294366062002112,
+     "missed": 53.086419753086425,
+     "stage": 78.62916666666668,
+     "p30": 97.79583333333333
+    },
+    "trained across interventions": {
+     "progression_acc": 96.72380952380952,
+     "false_alarm": 2.9081485747192626,
+     "missed": 50.617283950617285,
+     "stage": 75.84583333333333,
+     "p30": 95.70833333333333
+    },
+    "trained without clock breaks": {
+     "progression_acc": 93.28095238095237,
+     "false_alarm": 6.416162779537384,
+     "missed": 45.67901234567901,
+     "stage": 69.78750000000001,
+     "p30": 89.06666666666668
+    }
+   }
+  }
+ },
+ "visit-to-visit noise x1.5": {
+  "params": {
+   "K": 0.9432115162735271,
+   "sd_cr": 0.12000000000000002,
+   "sd_cys": 0.19000000000000003,
+   "s_lo": 0.1,
+   "s_hi": 0.2,
+   "f_lo": 0.5,
+   "f_hi": 1.0,
+   "g_lo": 0.6,
+   "g_hi": 1.5,
+   "c_lo": 0.1,
+   "c_hi": 0.5
+  },
+  "within": [
+   0.09,
+   0.07050000000000001
+  ],
+  "targeted": true,
+  "rows": {
+   "normal": {
+    "CKD-EPI creatinine": {
+     "progression_acc": 90.26666666666667,
+     "false_alarm": 9.365675233419964,
+     "missed": 44.14414414414414,
+     "stage": 66.22916666666666,
+     "p30": 87.35833333333333
+    },
+    "aware reader (knows the intervention)": {
+     "progression_acc": 98.55238095238094,
+     "false_alarm": 1.179131773991722,
+     "missed": 26.576576576576578,
+     "stage": 82.15416666666667,
+     "p30": 99.79166666666667
+    },
+    "trained across interventions": {
+     "progression_acc": 98.82857142857144,
+     "false_alarm": 0.7507941091539128,
+     "missed": 40.54054054054054,
+     "stage": 82.20833333333334,
+     "p30": 99.76666666666667
+    },
+    "trained without clock breaks": {
+     "progression_acc": 98.37619047619047,
+     "false_alarm": 1.318702473770334,
+     "missed": 30.180180180180184,
+     "stage": 82.0375,
+     "p30": 99.72916666666667
+    }
+   },
+   "injury": {
+    "CKD-EPI creatinine": {
+     "progression_acc": 81.24285714285713,
+     "false_alarm": 19.00392393600966,
+     "missed": 17.83540022547914,
+     "stage": 68.48333333333333,
+     "p30": 87.74583333333334
+    },
+    "aware reader (knows the intervention)": {
+     "progression_acc": 87.1952380952381,
+     "false_alarm": 7.18985813462119,
+     "missed": 33.77677564825254,
+     "stage": 81.16666666666667,
+     "p30": 98.3875
+    },
+    "trained across interventions": {
+     "progression_acc": 86.07619047619048,
+     "false_alarm": 4.63628131602777,
+     "missed": 48.61330326944758,
+     "stage": 80.12083333333334,
+     "p30": 97.55833333333334
+    },
+    "trained without clock breaks": {
+     "progression_acc": 87.47619047619047,
+     "false_alarm": 7.992755810443707,
+     "missed": 29.44757609921082,
+     "stage": 81.39166666666667,
+     "p30": 98.72083333333333
+    }
+   },
+   "trimethoprim": {
+    "CKD-EPI creatinine": {
+     "progression_acc": 86.1952380952381,
+     "false_alarm": 13.613897020010556,
+     "missed": 38.50931677018634,
+     "stage": 66.18333333333334,
+     "p30": 87.43333333333332
+    },
+    "aware reader (knows the intervention)": {
+     "progression_acc": 98.64761904761905,
+     "false_alarm": 1.1804789097365516,
+     "missed": 23.60248447204969,
+     "stage": 82.5125,
+     "p30": 99.75833333333334
+    },
+    "trained across interventions": {
+     "progression_acc": 98.70952380952382,
+     "false_alarm": 1.0941024041460723,
+     "missed": 26.70807453416149,
+     "stage": 81.92916666666666,
+     "p30": 99.79583333333333
+    },
+    "trained without clock breaks": {
+     "progression_acc": 97.11428571428571,
+     "false_alarm": 2.744853399875234,
+     "missed": 21.11801242236025,
+     "stage": 80.49583333333334,
+     "p30": 99.77916666666667
+    }
+   },
+   "steroids": {
+    "CKD-EPI creatinine": {
+     "progression_acc": 90.63333333333333,
+     "false_alarm": 9.136276391554702,
+     "missed": 39.375,
+     "stage": 66.30416666666666,
+     "p30": 88.01666666666667
+    },
+    "aware reader (knows the intervention)": {
+     "progression_acc": 98.76190476190476,
+     "false_alarm": 1.0508637236084453,
+     "missed": 25.624999999999996,
+     "stage": 82.75416666666666,
+     "p30": 99.6125
+    },
+    "trained across interventions": {
+     "progression_acc": 98.86190476190477,
+     "false_alarm": 0.8973128598848369,
+     "missed": 32.5,
+     "stage": 81.85833333333333,
+     "p30": 99.64583333333333
+    },
+    "trained without clock breaks": {
+     "progression_acc": 98.06190476190476,
+     "false_alarm": 1.7946257197696738,
+     "missed": 20.625,
+     "stage": 81.72083333333333,
+     "p30": 99.6625
+    }
+   },
+   "diet": {
+    "CKD-EPI creatinine": {
+     "progression_acc": 83.69047619047619,
+     "false_alarm": 15.95642576062962,
+     "missed": 61.72839506172839,
+     "stage": 56.51666666666667,
+     "p30": 72.1
+    },
+    "aware reader (knows the intervention)": {
+     "progression_acc": 98.72380952380952,
+     "false_alarm": 0.8878011325463095,
+     "missed": 51.23456790123457,
+     "stage": 80.39583333333333,
+     "p30": 98.275
+    },
+    "trained across interventions": {
+     "progression_acc": 96.16190476190476,
+     "false_alarm": 3.469622804491794,
+     "missed": 51.23456790123457,
+     "stage": 76.775,
+     "p30": 96.3625
+    },
+    "trained without clock breaks": {
+     "progression_acc": 93.37619047619047,
+     "false_alarm": 6.320184278721566,
+     "missed": 45.67901234567901,
+     "stage": 71.4125,
+     "p30": 91.22916666666666
+    }
+   }
+  }
+ }
+}

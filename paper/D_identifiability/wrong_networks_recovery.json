@@ -1,0 +1,744 @@
+{
+ "light noise x2": {
+  "recovery": {
+   "edges into T (share departing from the SCM)": {
+    "server": {
+     "server shifted -8 h": 0.0,
+     "server shifted -4 h": 0.0,
+     "server shifted -2 h": 0.0,
+     "server shifted +2 h": 0.0,
+     "server shifted +4 h": 0.0,
+     "server shifted +8 h": 0.0
+    },
+    "clock 1": {
+     "clock 1 shifted -8 h": 0.0,
+     "clock 1 shifted -4 h": 0.0,
+     "clock 1 shifted -2 h": 0.0,
+     "clock 1 shifted +2 h": 0.0,
+     "clock 1 shifted +4 h": 0.0,
+     "clock 1 shifted +8 h": 0.0,
+     "clock 1 stopped at 08:00": 0.0,
+     "clock 1 running backwards": 0.0
+    },
+    "clock 2": {
+     "clock 2 shifted -8 h": 0.0,
+     "clock 2 shifted -4 h": 0.0,
+     "clock 2 shifted -2 h": 0.0,
+     "clock 2 shifted +2 h": 0.0,
+     "clock 2 shifted +4 h": 0.0,
+     "clock 2 shifted +8 h": 0.0,
+     "clock 2 stopped at 08:00": 0.0,
+     "clock 2 running backwards": 0.0
+    },
+    "clock 3": {
+     "clock 3 shifted -8 h": 0.0,
+     "clock 3 shifted -4 h": 0.0,
+     "clock 3 shifted -2 h": 0.0,
+     "clock 3 shifted +2 h": 0.0,
+     "clock 3 shifted +4 h": 0.0,
+     "clock 3 shifted +8 h": 0.0,
+     "clock 3 stopped at 08:00": 0.0,
+     "clock 3 running backwards": 0.0
+    },
+    "clock 4": {
+     "clock 4 shifted -8 h": 0.0,
+     "clock 4 shifted -4 h": 0.0,
+     "clock 4 shifted -2 h": 0.0,
+     "clock 4 shifted +2 h": 0.0,
+     "clock 4 shifted +4 h": 0.0,
+     "clock 4 shifted +8 h": 0.0,
+     "clock 4 stopped at 08:00": 0.0,
+     "clock 4 running backwards": 0.0
+    },
+    "daylight": {
+     "daylight shifted -8 h (no clocks)": 0.282,
+     "daylight shifted -4 h (no clocks)": 0.296,
+     "daylight shifted -2 h (no clocks)": 0.256,
+     "daylight shifted +2 h (no clocks)": 0.208,
+     "daylight shifted +4 h (no clocks)": 0.303,
+     "daylight shifted +8 h (no clocks)": 0.317
+    },
+    "body": {
+     "body shifted -8 h (no clocks)": 0.144,
+     "body shifted -4 h (no clocks)": 0.128,
+     "body shifted -2 h (no clocks)": 0.168,
+     "body shifted +2 h (no clocks)": 0.192,
+     "body shifted +4 h (no clocks)": 0.2,
+     "body shifted +8 h (no clocks)": 0.184
+    },
+    "light": {
+     "light stuck at 0.5 (no clocks)": 0.0,
+     "light inverted (no clocks)": 0.192,
+     "light biased by +0.3 (no clocks)": 0.192
+    },
+    "cortisol": {
+     "cortisol stuck at 0.5 (no clocks)": 0.144,
+     "cortisol inverted (no clocks)": 0.192,
+     "cortisol biased by +0.3 (no clocks)": 0.192
+    },
+    "temperature": {
+     "temperature stuck at 0.5 (no clocks)": 0.152,
+     "temperature inverted (no clocks)": 0.192,
+     "temperature biased by +0.3 (no clocks)": 0.192
+    }
+   },
+   "score": {
+    "edges into T recovered": [],
+    "clock noise recovered (h)": {
+     "morning": 0.0793,
+     "afternoon": 0.0763
+    }
+   }
+  }
+ },
+ "light noise x0.5": {
+  "recovery": {
+   "edges into T (share departing from the SCM)": {
+    "server": {
+     "server shifted -8 h": 0.0,
+     "server shifted -4 h": 0.0,
+     "server shifted -2 h": 0.0,
+     "server shifted +2 h": 0.0,
+     "server shifted +4 h": 0.0,
+     "server shifted +8 h": 0.0
+    },
+    "clock 1": {
+     "clock 1 shifted -8 h": 0.0,
+     "clock 1 shifted -4 h": 0.0,
+     "clock 1 shifted -2 h": 0.0,
+     "clock 1 shifted +2 h": 0.0,
+     "clock 1 shifted +4 h": 0.0,
+     "clock 1 shifted +8 h": 0.0,
+     "clock 1 stopped at 08:00": 0.0,
+     "clock 1 running backwards": 0.0
+    },
+    "clock 2": {
+     "clock 2 shifted -8 h": 0.0,
+     "clock 2 shifted -4 h": 0.0,
+     "clock 2 shifted -2 h": 0.0,
+     "clock 2 shifted +2 h": 0.0,
+     "clock 2 shifted +4 h": 0.0,
+     "clock 2 shifted +8 h": 0.0,
+     "clock 2 stopped at 08:00": 0.0,
+     "clock 2 running backwards": 0.0
+    },
+    "clock 3": {
+     "clock 3 shifted -8 h": 0.0,
+     "clock 3 shifted -4 h": 0.0,
+     "clock 3 shifted -2 h": 0.0,
+     "clock 3 shifted +2 h": 0.0,
+     "clock 3 shifted +4 h": 0.0,
+     "clock 3 shifted +8 h": 0.0,
+     "clock 3 stopped at 08:00": 0.0,
+     "clock 3 running backwards": 0.0
+    },
+    "clock 4": {
+     "clock 4 shifted -8 h": 0.0,
+     "clock 4 shifted -4 h": 0.0,
+     "clock 4 shifted -2 h": 0.0,
+     "clock 4 shifted +2 h": 0.0,
+     "clock 4 shifted +4 h": 0.0,
+     "clock 4 shifted +8 h": 0.0,
+     "clock 4 stopped at 08:00": 0.0,
+     "clock 4 running backwards": 0.0
+    },
+    "daylight": {
+     "daylight shifted -8 h (no clocks)": 0.033,
+     "daylight shifted -4 h (no clocks)": 0.024,
+     "daylight shifted -2 h (no clocks)": 0.016,
+     "daylight shifted +2 h (no clocks)": 0.0,
+     "daylight shifted +4 h (no clocks)": 0.017,
+     "daylight shifted +8 h (no clocks)": 0.081
+    },
+    "body": {
+     "body shifted -8 h (no clocks)": 0.0,
+     "body shifted -4 h (no clocks)": 0.016,
+     "body shifted -2 h (no clocks)": 0.016,
+     "body shifted +2 h (no clocks)": 0.016,
+     "body shifted +4 h (no clocks)": 0.008,
+     "body shifted +8 h (no clocks)": 0.008
+    },
+    "light": {
+     "light stuck at 0.5 (no clocks)": 0.0,
+     "light inverted (no clocks)": 0.016,
+     "light biased by +0.3 (no clocks)": 0.016
+    },
+    "cortisol": {
+     "cortisol stuck at 0.5 (no clocks)": 0.0,
+     "cortisol inverted (no clocks)": 0.016,
+     "cortisol biased by +0.3 (no clocks)": 0.016
+    },
+    "temperature": {
+     "temperature stuck at 0.5 (no clocks)": 0.008,
+     "temperature inverted (no clocks)": 0.016,
+     "temperature biased by +0.3 (no clocks)": 0.016
+    }
+   },
+   "score": {
+    "edges into T recovered": [],
+    "clock noise recovered (h)": {
+     "morning": 0.2999,
+     "afternoon": 0.2958
+    }
+   }
+  }
+ },
+ "clock noise x2": {
+  "recovery": {
+   "edges into T (share departing from the SCM)": {
+    "server": {
+     "server shifted -8 h": 0.0,
+     "server shifted -4 h": 0.0,
+     "server shifted -2 h": 0.0,
+     "server shifted +2 h": 0.0,
+     "server shifted +4 h": 0.0,
+     "server shifted +8 h": 0.0
+    },
+    "clock 1": {
+     "clock 1 shifted -8 h": 0.0,
+     "clock 1 shifted -4 h": 0.0,
+     "clock 1 shifted -2 h": 0.0,
+     "clock 1 shifted +2 h": 0.0,
+     "clock 1 shifted +4 h": 0.0,
+     "clock 1 shifted +8 h": 0.0,
+     "clock 1 stopped at 08:00": 0.0,
+     "clock 1 running backwards": 0.0
+    },
+    "clock 2": {
+     "clock 2 shifted -8 h": 0.0,
+     "clock 2 shifted -4 h": 0.0,
+     "clock 2 shifted -2 h": 0.0,
+     "clock 2 shifted +2 h": 0.0,
+     "clock 2 shifted +4 h": 0.0,
+     "clock 2 shifted +8 h": 0.0,
+     "clock 2 stopped at 08:00": 0.0,
+     "clock 2 running backwards": 0.0
+    },
+    "clock 3": {
+     "clock 3 shifted -8 h": 0.0,
+     "clock 3 shifted -4 h": 0.0,
+     "clock 3 shifted -2 h": 0.0,
+     "clock 3 shifted +2 h": 0.0,
+     "clock 3 shifted +4 h": 0.0,
+     "clock 3 shifted +8 h": 0.0,
+     "clock 3 stopped at 08:00": 0.0,
+     "clock 3 running backwards": 0.0
+    },
+    "clock 4": {
+     "clock 4 shifted -8 h": 0.0,
+     "clock 4 shifted -4 h": 0.0,
+     "clock 4 shifted -2 h": 0.0,
+     "clock 4 shifted +2 h": 0.0,
+     "clock 4 shifted +4 h": 0.0,
+     "clock 4 shifted +8 h": 0.0,
+     "clock 4 stopped at 08:00": 0.0,
+     "clock 4 running backwards": 0.0
+    },
+    "daylight": {
+     "daylight shifted -8 h (no clocks)": 0.0,
+     "daylight shifted -4 h (no clocks)": 0.0,
+     "daylight shifted -2 h (no clocks)": 0.0,
+     "daylight shifted +2 h (no clocks)": 0.0,
+     "daylight shifted +4 h (no clocks)": 0.0,
+     "daylight shifted +8 h (no clocks)": 0.0
+    },
+    "body": {
+     "body shifted -8 h (no clocks)": 0.0,
+     "body shifted -4 h (no clocks)": 0.0,
+     "body shifted -2 h (no clocks)": 0.0,
+     "body shifted +2 h (no clocks)": 0.0,
+     "body shifted +4 h (no clocks)": 0.0,
+     "body shifted +8 h (no clocks)": 0.0
+    },
+    "light": {
+     "light stuck at 0.5 (no clocks)": 0.0,
+     "light inverted (no clocks)": 0.0,
+     "light biased by +0.3 (no clocks)": 0.0
+    },
+    "cortisol": {
+     "cortisol stuck at 0.5 (no clocks)": 0.0,
+     "cortisol inverted (no clocks)": 0.0,
+     "cortisol biased by +0.3 (no clocks)": 0.0
+    },
+    "temperature": {
+     "temperature stuck at 0.5 (no clocks)": 0.0,
+     "temperature inverted (no clocks)": 0.0,
+     "temperature biased by +0.3 (no clocks)": 0.0
+    }
+   },
+   "score": {
+    "edges into T recovered": [],
+    "clock noise recovered (h)": {
+     "morning": 0.2999,
+     "afternoon": 0.2958
+    }
+   }
+  }
+ },
+ "body as two sources": {
+  "recovery": {
+   "edges into T (share departing from the SCM)": {
+    "server": {
+     "server shifted -8 h": 0.0,
+     "server shifted -4 h": 0.0,
+     "server shifted -2 h": 0.0,
+     "server shifted +2 h": 0.0,
+     "server shifted +4 h": 0.0,
+     "server shifted +8 h": 0.0
+    },
+    "clock 1": {
+     "clock 1 shifted -8 h": 0.0,
+     "clock 1 shifted -4 h": 0.0,
+     "clock 1 shifted -2 h": 0.0,
+     "clock 1 shifted +2 h": 0.0,
+     "clock 1 shifted +4 h": 0.0,
+     "clock 1 shifted +8 h": 0.0,
+     "clock 1 stopped at 08:00": 0.0,
+     "clock 1 running backwards": 0.0
+    },
+    "clock 2": {
+     "clock 2 shifted -8 h": 0.0,
+     "clock 2 shifted -4 h": 0.0,
+     "clock 2 shifted -2 h": 0.0,
+     "clock 2 shifted +2 h": 0.0,
+     "clock 2 shifted +4 h": 0.0,
+     "clock 2 shifted +8 h": 0.0,
+     "clock 2 stopped at 08:00": 0.0,
+     "clock 2 running backwards": 0.0
+    },
+    "clock 3": {
+     "clock 3 shifted -8 h": 0.0,
+     "clock 3 shifted -4 h": 0.0,
+     "clock 3 shifted -2 h": 0.0,
+     "clock 3 shifted +2 h": 0.0,
+     "clock 3 shifted +4 h": 0.0,
+     "clock 3 shifted +8 h": 0.0,
+     "clock 3 stopped at 08:00": 0.0,
+     "clock 3 running backwards": 0.0
+    },
+    "clock 4": {
+     "clock 4 shifted -8 h": 0.0,
+     "clock 4 shifted -4 h": 0.0,
+     "clock 4 shifted -2 h": 0.0,
+     "clock 4 shifted +2 h": 0.0,
+     "clock 4 shifted +4 h": 0.0,
+     "clock 4 shifted +8 h": 0.0,
+     "clock 4 stopped at 08:00": 0.0,
+     "clock 4 running backwards": 0.0
+    },
+    "daylight": {
+     "daylight shifted -8 h (no clocks)": 0.016,
+     "daylight shifted -4 h (no clocks)": 0.008,
+     "daylight shifted -2 h (no clocks)": 0.0,
+     "daylight shifted +2 h (no clocks)": 0.0,
+     "daylight shifted +4 h (no clocks)": 0.008,
+     "daylight shifted +8 h (no clocks)": 0.008
+    },
+    "body": {
+     "body shifted -8 h (no clocks)": 0.0,
+     "body shifted -4 h (no clocks)": 0.0,
+     "body shifted -2 h (no clocks)": 0.0,
+     "body shifted +2 h (no clocks)": 0.0,
+     "body shifted +4 h (no clocks)": 0.0,
+     "body shifted +8 h (no clocks)": 0.0
+    },
+    "light": {
+     "light stuck at 0.5 (no clocks)": 0.176,
+     "light inverted (no clocks)": 0.0,
+     "light biased by +0.3 (no clocks)": 0.0
+    },
+    "cortisol": {
+     "cortisol stuck at 0.5 (no clocks)": 0.0,
+     "cortisol inverted (no clocks)": 0.0,
+     "cortisol biased by +0.3 (no clocks)": 0.0
+    },
+    "temperature": {
+     "temperature stuck at 0.5 (no clocks)": 0.0,
+     "temperature inverted (no clocks)": 0.0,
+     "temperature biased by +0.3 (no clocks)": 0.0
+    }
+   },
+   "score": {
+    "edges into T recovered": [],
+    "clock noise recovered (h)": {
+     "morning": 0.151,
+     "afternoon": 0.1489
+    }
+   }
+  }
+ },
+ "chronotype spread x2": {
+  "recovery": {
+   "edges into T (share departing from the SCM)": {
+    "server": {
+     "server shifted -8 h": 0.0,
+     "server shifted -4 h": 0.0,
+     "server shifted -2 h": 0.0,
+     "server shifted +2 h": 0.0,
+     "server shifted +4 h": 0.0,
+     "server shifted +8 h": 0.0
+    },
+    "clock 1": {
+     "clock 1 shifted -8 h": 0.0,
+     "clock 1 shifted -4 h": 0.0,
+     "clock 1 shifted -2 h": 0.0,
+     "clock 1 shifted +2 h": 0.0,
+     "clock 1 shifted +4 h": 0.0,
+     "clock 1 shifted +8 h": 0.0,
+     "clock 1 stopped at 08:00": 0.0,
+     "clock 1 running backwards": 0.0
+    },
+    "clock 2": {
+     "clock 2 shifted -8 h": 0.0,
+     "clock 2 shifted -4 h": 0.0,
+     "clock 2 shifted -2 h": 0.0,
+     "clock 2 shifted +2 h": 0.0,
+     "clock 2 shifted +4 h": 0.0,
+     "clock 2 shifted +8 h": 0.0,
+     "clock 2 stopped at 08:00": 0.0,
+     "clock 2 running backwards": 0.0
+    },
+    "clock 3": {
+     "clock 3 shifted -8 h": 0.0,
+     "clock 3 shifted -4 h": 0.0,
+     "clock 3 shifted -2 h": 0.0,
+     "clock 3 shifted +2 h": 0.0,
+     "clock 3 shifted +4 h": 0.0,
+     "clock 3 shifted +8 h": 0.0,
+     "clock 3 stopped at 08:00": 0.0,
+     "clock 3 running backwards": 0.0
+    },
+    "clock 4": {
+     "clock 4 shifted -8 h": 0.0,
+     "clock 4 shifted -4 h": 0.0,
+     "clock 4 shifted -2 h": 0.0,
+     "clock 4 shifted +2 h": 0.0,
+     "clock 4 shifted +4 h": 0.0,
+     "clock 4 shifted +8 h": 0.0,
+     "clock 4 stopped at 08:00": 0.0,
+     "clock 4 running backwards": 0.0
+    },
+    "daylight": {
+     "daylight shifted -8 h (no clocks)": 0.016,
+     "daylight shifted -4 h (no clocks)": 0.008,
+     "daylight shifted -2 h (no clocks)": 0.0,
+     "daylight shifted +2 h (no clocks)": 0.0,
+     "daylight shifted +4 h (no clocks)": 0.008,
+     "daylight shifted +8 h (no clocks)": 0.008
+    },
+    "body": {
+     "body shifted -8 h (no clocks)": 0.0,
+     "body shifted -4 h (no clocks)": 0.0,
+     "body shifted -2 h (no clocks)": 0.0,
+     "body shifted +2 h (no clocks)": 0.0,
+     "body shifted +4 h (no clocks)": 0.0,
+     "body shifted +8 h (no clocks)": 0.0
+    },
+    "light": {
+     "light stuck at 0.5 (no clocks)": 0.359,
+     "light inverted (no clocks)": 0.0,
+     "light biased by +0.3 (no clocks)": 0.0
+    },
+    "cortisol": {
+     "cortisol stuck at 0.5 (no clocks)": 0.0,
+     "cortisol inverted (no clocks)": 0.0,
+     "cortisol biased by +0.3 (no clocks)": 0.0
+    },
+    "temperature": {
+     "temperature stuck at 0.5 (no clocks)": 0.0,
+     "temperature inverted (no clocks)": 0.0,
+     "temperature biased by +0.3 (no clocks)": 0.0
+    }
+   },
+   "score": {
+    "edges into T recovered": [],
+    "clock noise recovered (h)": {
+     "morning": 0.151,
+     "afternoon": 0.1489
+    }
+   }
+  }
+ },
+ "cortisol 0.5 h late": {
+  "recovery": {
+   "edges into T (share departing from the SCM)": {
+    "server": {
+     "server shifted -8 h": 0.0,
+     "server shifted -4 h": 0.0,
+     "server shifted -2 h": 0.0,
+     "server shifted +2 h": 0.0,
+     "server shifted +4 h": 0.0,
+     "server shifted +8 h": 0.0
+    },
+    "clock 1": {
+     "clock 1 shifted -8 h": 0.0,
+     "clock 1 shifted -4 h": 0.0,
+     "clock 1 shifted -2 h": 0.0,
+     "clock 1 shifted +2 h": 0.0,
+     "clock 1 shifted +4 h": 0.0,
+     "clock 1 shifted +8 h": 0.0,
+     "clock 1 stopped at 08:00": 0.0,
+     "clock 1 running backwards": 0.0
+    },
+    "clock 2": {
+     "clock 2 shifted -8 h": 0.0,
+     "clock 2 shifted -4 h": 0.0,
+     "clock 2 shifted -2 h": 0.0,
+     "clock 2 shifted +2 h": 0.0,
+     "clock 2 shifted +4 h": 0.0,
+     "clock 2 shifted +8 h": 0.0,
+     "clock 2 stopped at 08:00": 0.0,
+     "clock 2 running backwards": 0.0
+    },
+    "clock 3": {
+     "clock 3 shifted -8 h": 0.0,
+     "clock 3 shifted -4 h": 0.0,
+     "clock 3 shifted -2 h": 0.0,
+     "clock 3 shifted +2 h": 0.0,
+     "clock 3 shifted +4 h": 0.0,
+     "clock 3 shifted +8 h": 0.0,
+     "clock 3 stopped at 08:00": 0.0,
+     "clock 3 running backwards": 0.0
+    },
+    "clock 4": {
+     "clock 4 shifted -8 h": 0.0,
+     "clock 4 shifted -4 h": 0.0,
+     "clock 4 shifted -2 h": 0.0,
+     "clock 4 shifted +2 h": 0.0,
+     "clock 4 shifted +4 h": 0.0,
+     "clock 4 shifted +8 h": 0.0,
+     "clock 4 stopped at 08:00": 0.0,
+     "clock 4 running backwards": 0.0
+    },
+    "daylight": {
+     "daylight shifted -8 h (no clocks)": 0.0,
+     "daylight shifted -4 h (no clocks)": 0.0,
+     "daylight shifted -2 h (no clocks)": 0.0,
+     "daylight shifted +2 h (no clocks)": 0.0,
+     "daylight shifted +4 h (no clocks)": 0.008,
+     "daylight shifted +8 h (no clocks)": 0.0
+    },
+    "body": {
+     "body shifted -8 h (no clocks)": 0.0,
+     "body shifted -4 h (no clocks)": 0.0,
+     "body shifted -2 h (no clocks)": 0.0,
+     "body shifted +2 h (no clocks)": 0.0,
+     "body shifted +4 h (no clocks)": 0.0,
+     "body shifted +8 h (no clocks)": 0.0
+    },
+    "light": {
+     "light stuck at 0.5 (no clocks)": 0.919,
+     "light inverted (no clocks)": 0.0,
+     "light biased by +0.3 (no clocks)": 0.0
+    },
+    "cortisol": {
+     "cortisol stuck at 0.5 (no clocks)": 0.0,
+     "cortisol inverted (no clocks)": 0.0,
+     "cortisol biased by +0.3 (no clocks)": 0.0
+    },
+    "temperature": {
+     "temperature stuck at 0.5 (no clocks)": 0.0,
+     "temperature inverted (no clocks)": 0.0,
+     "temperature biased by +0.3 (no clocks)": 0.0
+    }
+   },
+   "score": {
+    "edges into T recovered": [],
+    "clock noise recovered (h)": {
+     "morning": 0.151,
+     "afternoon": 0.1489
+    }
+   }
+  }
+ },
+ "uniform prior on T": {
+  "recovery": {
+   "edges into T (share departing from the SCM)": {
+    "server": {
+     "server shifted -8 h": 0.0,
+     "server shifted -4 h": 0.0,
+     "server shifted -2 h": 0.0,
+     "server shifted +2 h": 0.0,
+     "server shifted +4 h": 0.0,
+     "server shifted +8 h": 0.0
+    },
+    "clock 1": {
+     "clock 1 shifted -8 h": 0.0,
+     "clock 1 shifted -4 h": 0.0,
+     "clock 1 shifted -2 h": 0.0,
+     "clock 1 shifted +2 h": 0.0,
+     "clock 1 shifted +4 h": 0.0,
+     "clock 1 shifted +8 h": 0.0,
+     "clock 1 stopped at 08:00": 0.0,
+     "clock 1 running backwards": 0.0
+    },
+    "clock 2": {
+     "clock 2 shifted -8 h": 0.0,
+     "clock 2 shifted -4 h": 0.0,
+     "clock 2 shifted -2 h": 0.0,
+     "clock 2 shifted +2 h": 0.0,
+     "clock 2 shifted +4 h": 0.0,
+     "clock 2 shifted +8 h": 0.0,
+     "clock 2 stopped at 08:00": 0.0,
+     "clock 2 running backwards": 0.0
+    },
+    "clock 3": {
+     "clock 3 shifted -8 h": 0.0,
+     "clock 3 shifted -4 h": 0.0,
+     "clock 3 shifted -2 h": 0.0,
+     "clock 3 shifted +2 h": 0.0,
+     "clock 3 shifted +4 h": 0.0,
+     "clock 3 shifted +8 h": 0.0,
+     "clock 3 stopped at 08:00": 0.0,
+     "clock 3 running backwards": 0.0
+    },
+    "clock 4": {
+     "clock 4 shifted -8 h": 0.0,
+     "clock 4 shifted -4 h": 0.0,
+     "clock 4 shifted -2 h": 0.0,
+     "clock 4 shifted +2 h": 0.0,
+     "clock 4 shifted +4 h": 0.0,
+     "clock 4 shifted +8 h": 0.0,
+     "clock 4 stopped at 08:00": 0.0,
+     "clock 4 running backwards": 0.0
+    },
+    "daylight": {
+     "daylight shifted -8 h (no clocks)": 0.0,
+     "daylight shifted -4 h (no clocks)": 0.0,
+     "daylight shifted -2 h (no clocks)": 0.0,
+     "daylight shifted +2 h (no clocks)": 0.0,
+     "daylight shifted +4 h (no clocks)": 0.0,
+     "daylight shifted +8 h (no clocks)": 0.0
+    },
+    "body": {
+     "body shifted -8 h (no clocks)": 0.0,
+     "body shifted -4 h (no clocks)": 0.0,
+     "body shifted -2 h (no clocks)": 0.0,
+     "body shifted +2 h (no clocks)": 0.0,
+     "body shifted +4 h (no clocks)": 0.0,
+     "body shifted +8 h (no clocks)": 0.0
+    },
+    "light": {
+     "light stuck at 0.5 (no clocks)": 1.0,
+     "light inverted (no clocks)": 0.0,
+     "light biased by +0.3 (no clocks)": 0.0
+    },
+    "cortisol": {
+     "cortisol stuck at 0.5 (no clocks)": 0.0,
+     "cortisol inverted (no clocks)": 0.0,
+     "cortisol biased by +0.3 (no clocks)": 0.0
+    },
+    "temperature": {
+     "temperature stuck at 0.5 (no clocks)": 0.0,
+     "temperature inverted (no clocks)": 0.0,
+     "temperature biased by +0.3 (no clocks)": 0.0
+    }
+   },
+   "score": {
+    "edges into T recovered": [],
+    "clock noise recovered (h)": {
+     "morning": 0.151,
+     "afternoon": 0.1489
+    }
+   }
+  }
+ },
+ "daylight 0.25 h late": {
+  "recovery": {
+   "edges into T (share departing from the SCM)": {
+    "server": {
+     "server shifted -8 h": 0.0,
+     "server shifted -4 h": 0.0,
+     "server shifted -2 h": 0.0,
+     "server shifted +2 h": 0.0,
+     "server shifted +4 h": 0.0,
+     "server shifted +8 h": 0.0
+    },
+    "clock 1": {
+     "clock 1 shifted -8 h": 0.0,
+     "clock 1 shifted -4 h": 0.0,
+     "clock 1 shifted -2 h": 0.0,
+     "clock 1 shifted +2 h": 0.0,
+     "clock 1 shifted +4 h": 0.0,
+     "clock 1 shifted +8 h": 0.0,
+     "clock 1 stopped at 08:00": 0.0,
+     "clock 1 running backwards": 0.0
+    },
+    "clock 2": {
+     "clock 2 shifted -8 h": 0.0,
+     "clock 2 shifted -4 h": 0.0,
+     "clock 2 shifted -2 h": 0.0,
+     "clock 2 shifted +2 h": 0.0,
+     "clock 2 shifted +4 h": 0.0,
+     "clock 2 shifted +8 h": 0.0,
+     "clock 2 stopped at 08:00": 0.0,
+     "clock 2 running backwards": 0.0
+    },
+    "clock 3": {
+     "clock 3 shifted -8 h": 0.0,
+     "clock 3 shifted -4 h": 0.0,
+     "clock 3 shifted -2 h": 0.0,
+     "clock 3 shifted +2 h": 0.0,
+     "clock 3 shifted +4 h": 0.0,
+     "clock 3 shifted +8 h": 0.0,
+     "clock 3 stopped at 08:00": 0.0,
+     "clock 3 running backwards": 0.0
+    },
+    "clock 4": {
+     "clock 4 shifted -8 h": 0.0,
+     "clock 4 shifted -4 h": 0.0,
+     "clock 4 shifted -2 h": 0.0,
+     "clock 4 shifted +2 h": 0.0,
+     "clock 4 shifted +4 h": 0.0,
+     "clock 4 shifted +8 h": 0.0,
+     "clock 4 stopped at 08:00": 0.0,
+     "clock 4 running backwards": 0.0
+    },
+    "daylight": {
+     "daylight shifted -8 h (no clocks)": 0.95,
+     "daylight shifted -4 h (no clocks)": 0.944,
+     "daylight shifted -2 h (no clocks)": 0.976,
+     "daylight shifted +2 h (no clocks)": 0.976,
+     "daylight shifted +4 h (no clocks)": 0.951,
+     "daylight shifted +8 h (no clocks)": 0.919
+    },
+    "body": {
+     "body shifted -8 h (no clocks)": 0.952,
+     "body shifted -4 h (no clocks)": 0.952,
+     "body shifted -2 h (no clocks)": 0.952,
+     "body shifted +2 h (no clocks)": 0.952,
+     "body shifted +4 h (no clocks)": 0.952,
+     "body shifted +8 h (no clocks)": 0.952
+    },
+    "light": {
+     "light stuck at 0.5 (no clocks)": 0.0,
+     "light inverted (no clocks)": 0.952,
+     "light biased by +0.3 (no clocks)": 0.952
+    },
+    "cortisol": {
+     "cortisol stuck at 0.5 (no clocks)": 0.952,
+     "cortisol inverted (no clocks)": 0.952,
+     "cortisol biased by +0.3 (no clocks)": 0.952
+    },
+    "temperature": {
+     "temperature stuck at 0.5 (no clocks)": 0.952,
+     "temperature inverted (no clocks)": 0.952,
+     "temperature biased by +0.3 (no clocks)": 0.952
+    }
+   },
+   "score": {
+    "edges into T recovered": [
+     "body",
+     "cortisol",
+     "daylight",
+     "light",
+     "temperature"
+    ],
+    "clock noise recovered (h)": {
+     "morning": 0.1042,
+     "afternoon": 0.147
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,8 @@
+ward k 4 familiar worst gap 18.38 held-out passed 0 /12 random mean passed 0.0
+ward k 1 familiar worst gap 24.66 held-out passed 0 /12 random mean passed 0.0
+ward k 16 familiar worst gap 2.92 held-out passed 5 /12 random mean passed 0.0
+ward arithmetic {'+1+1': 1.8, '+1-1': 12.4, '-1+1': 12.3, '-1-1': 1.5} no patch {'+1+1': 18.8, '+1-1': 10.3, '-1+1': 18.8, '-1-1': 21.6}
+qwen k 4 familiar worst gap 14.14 held-out passed 0 /12 random mean passed 0.0
+qwen k 1 familiar worst gap 24.66 held-out passed 0 /12 random mean passed 0.0
+qwen k 16 familiar worst gap 4.66 held-out passed 0 /12 random mean passed 0.0
+qwen arithmetic {'+1+1': 24.0, '+1-1': 32.1, '-1+1': 14.9, '-1-1': 32.1} no patch {'+1+1': 18.8, '+1-1': 10.3, '-1+1': 18.8, '-1-1': 21.6}

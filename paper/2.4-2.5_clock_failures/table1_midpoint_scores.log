@@ -1,0 +1,18 @@
+normal [20, 10] [21, 8] [21, 9] 22
+difference clean EHR clock drifts +3 h 28.199999999999996 28.4
+EHR clock drifts +3 h [17, 11] [18, 8] [142, 155] 26
+one device clock random [17, 8] [20, 11] [72, 70] 11
+paired gain pp [36.4 36.2]
+wins and losses, original vs midpoint [189 188] [7 7]
+ward mean range over 20 clusters [0.2 0.2] [0.56 0.56]
+server +3 h (four clocks wrong) [11, 12] [35, 30] [193, 193] 192
+window sensor blocked [9, 3] [10, 4] [12, 8] 13
+difference robust_one_record_at_a_time patient jet-lagged +6 h 3.5999999999999996 3.8
+patient jet-lagged +6 h [20, 11] [19, 11] [16, 7] 15
+difference clean held out: EHR clock stuck at 08:00 33.0 32.800000000000004
+held out: EHR clock stuck at 08:00 [14, 9] [11, 4] [164, 163] 20
+held out: server frozen at 08:00 [168, 168] [116, 115] [168, 168] 103
+held out: server flipped 12 h [147, 148] [136, 128] [191, 195] 194
+no window sensor + EHR clock drifts +3 h [86, 91] [79, 91] [156, 166] 15
+no window sensor + server +3 h [243, 242] [226, 223] [236, 231] 234
+server +3 h and patient jet-lagged +3 h [23, 27] [43, 39] [209, 206] 204

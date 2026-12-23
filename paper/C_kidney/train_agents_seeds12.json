@@ -1,0 +1,236 @@
+{
+ "1": {
+  "normal": {
+   "aware reader (knows the intervention)": {
+    "progression_acc": 98.85714285714286,
+    "false_alarm": 0.8326114159206853,
+    "missed": 30.180180180180184,
+    "stage": 80.50416666666666,
+    "p30": 99.49166666666667
+   },
+   "trained across interventions": {
+    "progression_acc": 99.13809523809523,
+    "false_alarm": 0.43796323033978246,
+    "missed": 40.54054054054054,
+    "stage": 80.39583333333333,
+    "p30": 99.4375
+   },
+   "trained without clock breaks": {
+    "progression_acc": 98.86666666666667,
+    "false_alarm": 0.8470497641736453,
+    "missed": 27.927927927927925,
+    "stage": 80.47916666666667,
+    "p30": 99.41250000000001
+   }
+  },
+  "injury": {
+   "aware reader (knows the intervention)": {
+    "progression_acc": 88.7,
+    "false_alarm": 5.626320555387866,
+    "missed": 32.49154453213078,
+    "stage": 80.32083333333333,
+    "p30": 98.0875
+   },
+   "trained across interventions": {
+    "progression_acc": 87.11904761904762,
+    "false_alarm": 3.1512224569876244,
+    "missed": 49.22209695603157,
+    "stage": 79.03333333333333,
+    "p30": 97.00833333333333
+   },
+   "trained without clock breaks": {
+    "progression_acc": 89.45238095238095,
+    "false_alarm": 7.527920313914881,
+    "missed": 21.826381059751974,
+    "stage": 81.05,
+    "p30": 98.85833333333333
+   }
+  },
+  "trimethoprim": {
+   "aware reader (knows the intervention)": {
+    "progression_acc": 99.2,
+    "false_alarm": 0.6478237919285954,
+    "missed": 20.496894409937887,
+    "stage": 80.4625,
+    "p30": 99.4
+   },
+   "trained across interventions": {
+    "progression_acc": 99.15714285714286,
+    "false_alarm": 0.6430250971735688,
+    "missed": 26.70807453416149,
+    "stage": 79.99583333333334,
+    "p30": 99.47916666666666
+   },
+   "trained without clock breaks": {
+    "progression_acc": 97.98571428571428,
+    "false_alarm": 1.9002831229905464,
+    "missed": 16.77018633540373,
+    "stage": 78.83333333333333,
+    "p30": 99.4375
+   }
+  },
+  "steroids": {
+   "aware reader (knows the intervention)": {
+    "progression_acc": 99.23333333333333,
+    "false_alarm": 0.6046065259117083,
+    "missed": 21.875,
+    "stage": 81.0,
+    "p30": 99.23333333333333
+   },
+   "trained across interventions": {
+    "progression_acc": 99.19047619047619,
+    "false_alarm": 0.5566218809980806,
+    "missed": 33.75,
+    "stage": 79.7625,
+    "p30": 99.33333333333333
+   },
+   "trained without clock breaks": {
+    "progression_acc": 98.80952380952381,
+    "false_alarm": 1.0700575815738962,
+    "missed": 16.875,
+    "stage": 79.91666666666667,
+    "p30": 99.38749999999999
+   }
+  },
+  "diet": {
+   "aware reader (knows the intervention)": {
+    "progression_acc": 98.76666666666667,
+    "false_alarm": 0.8254151070160284,
+    "missed": 53.70370370370371,
+    "stage": 78.06666666666666,
+    "p30": 97.62083333333334
+   },
+   "trained across interventions": {
+    "progression_acc": 96.95238095238096,
+    "false_alarm": 2.653805547557347,
+    "missed": 53.70370370370371,
+    "stage": 75.25416666666666,
+    "p30": 95.63333333333334
+   },
+   "trained without clock breaks": {
+    "progression_acc": 93.26190476190476,
+    "false_alarm": 6.440157404741338,
+    "missed": 45.06172839506173,
+    "stage": 69.59583333333333,
+    "p30": 88.91250000000001
+   }
+  }
+ },
+ "2": {
+  "normal": {
+   "aware reader (knows the intervention)": {
+    "progression_acc": 99.03333333333333,
+    "false_alarm": 0.6641640196361537,
+    "missed": 29.27927927927928,
+    "stage": 80.475,
+    "p30": 99.52083333333334
+   },
+   "trained across interventions": {
+    "progression_acc": 99.1,
+    "false_alarm": 0.48127827509866206,
+    "missed": 40.090090090090094,
+    "stage": 80.39583333333333,
+    "p30": 99.44166666666666
+   },
+   "trained without clock breaks": {
+    "progression_acc": 98.97142857142858,
+    "false_alarm": 0.7459813264029262,
+    "missed": 27.47747747747748,
+    "stage": 80.65416666666667,
+    "p30": 99.4375
+   }
+  },
+  "injury": {
+   "aware reader (knows the intervention)": {
+    "progression_acc": 88.71904761904761,
+    "false_alarm": 5.4210685179595535,
+    "missed": 33.167981961668545,
+    "stage": 80.42916666666666,
+    "p30": 98.14583333333333
+   },
+   "trained across interventions": {
+    "progression_acc": 86.31904761904762,
+    "false_alarm": 2.9580440688198006,
+    "missed": 53.73167981961669,
+    "stage": 78.54166666666667,
+    "p30": 96.4875
+   },
+   "trained without clock breaks": {
+    "progression_acc": 89.89047619047619,
+    "false_alarm": 7.038937518865077,
+    "missed": 21.57835400225479,
+    "stage": 81.15416666666667,
+    "p30": 98.8625
+   }
+  },
+  "trimethoprim": {
+   "aware reader (knows the intervention)": {
+    "progression_acc": 99.2,
+    "false_alarm": 0.6430250971735688,
+    "missed": 21.11801242236025,
+    "stage": 80.5125,
+    "p30": 99.40416666666667
+   },
+   "trained across interventions": {
+    "progression_acc": 99.13333333333333,
+    "false_alarm": 0.6766159604587552,
+    "missed": 25.465838509316768,
+    "stage": 79.86666666666666,
+    "p30": 99.43333333333332
+   },
+   "trained without clock breaks": {
+    "progression_acc": 98.29523809523809,
+    "false_alarm": 1.5739718796487354,
+    "missed": 18.633540372670808,
+    "stage": 79.10416666666666,
+    "p30": 99.425
+   }
+  },
+  "steroids": {
+   "aware reader (knows the intervention)": {
+    "progression_acc": 99.28095238095239,
+    "false_alarm": 0.5422264875239924,
+    "missed": 23.75,
+    "stage": 81.10000000000001,
+    "p30": 99.24166666666666
+   },
+   "trained across interventions": {
+    "progression_acc": 99.16190476190476,
+    "false_alarm": 0.6046065259117083,
+    "missed": 31.25,
+    "stage": 79.84583333333333,
+    "p30": 99.3625
+   },
+   "trained without clock breaks": {
+    "progression_acc": 98.9904761904762,
+    "false_alarm": 0.9021113243761996,
+    "missed": 15.0,
+    "stage": 80.10833333333333,
+    "p30": 99.35416666666667
+   }
+  },
+  "diet": {
+   "aware reader (knows the intervention)": {
+    "progression_acc": 98.58571428571429,
+    "false_alarm": 1.0365678088108263,
+    "missed": 50.0,
+    "stage": 78.48333333333333,
+    "p30": 97.84166666666667
+   },
+   "trained across interventions": {
+    "progression_acc": 97.16666666666667,
+    "false_alarm": 2.452250695844131,
+    "missed": 51.85185185185185,
+    "stage": 75.10833333333333,
+    "p30": 95.44583333333333
+   },
+   "trained without clock breaks": {
+    "progression_acc": 93.50952380952381,
+    "false_alarm": 6.166618677416259,
+    "missed": 48.148148148148145,
+    "stage": 70.25,
+    "p30": 89.72083333333333
+   }
+  }
+ }
+}

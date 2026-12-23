@@ -3,7 +3,7 @@ Kidney stage over chronological time: the single-visit world of kidney_world.py,
 
 In plain words
 --------------
-Each patient has a hidden GFR that changes over 540 days. At eight visits a doctor sees the blood markers and must
+Each patient has a hidden GFR that changes over 540 days. At eight visits a clinician sees the blood markers and must
 say the stage, and whether the kidney is getting worse ("progression"). Some patients really get worse (an injury:
 a changed time). Others only have a marker pushed off by a drug, steroids or a diet (a broken clock). A good reader
 calls the first and ignores the second. Three small neural agents are trained here and compared with CKD-EPI.
@@ -116,7 +116,7 @@ def sample_mixture(n, rng, kinds=KINDS, prior=None, p: KW.Params = KW.P):
 
 def features(x, aware: bool = False) -> np.ndarray:
     """(n, V, F) per-visit inputs: log readings (cystatin 0 with a mask when not measured), time, gap, covariates;
-    aware adds which kind of intervention is active at the visit (the doctor who knows the intervention)."""
+    aware adds which kind of intervention is active at the visit (the reader who knows the intervention)."""
     n, V = x["t"].shape
     lcy = np.log(x["scys"])
     m = ~np.isnan(lcy)                                                     # True where cystatin C was measured

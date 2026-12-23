@@ -1,0 +1,144 @@
+{
+ "true SCM evidence x0.9": {
+  "CBN recovered": true,
+  "fails": [],
+  "edges and weights run": false
+ },
+ "true SCM evidence x0.8": {
+  "CBN recovered": false,
+  "fails": [
+   "R4"
+  ],
+  "edges and weights run": false
+ },
+ "light noise x1.25": {
+  "CBN recovered": false,
+  "fails": [
+   "R3",
+   "R4"
+  ],
+  "edges and weights run": false
+ },
+ "light noise x0.8": {
+  "CBN recovered": false,
+  "fails": [
+   "R3",
+   "R4"
+  ],
+  "edges and weights run": false
+ },
+ "cortisol 0.25 h late": {
+  "CBN recovered": false,
+  "fails": [
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "edges and weights run": false
+ },
+ "temperature 0.25 h late": {
+  "CBN recovered": false,
+  "fails": [
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "edges and weights run": false
+ },
+ "prior weight 0.4 near doses": {
+  "CBN recovered": false,
+  "fails": [
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "edges and weights run": false
+ },
+ "prior weight 0.6 near doses": {
+  "CBN recovered": false,
+  "fails": [
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "edges and weights run": false
+ },
+ "true SCM": {
+  "CBN recovered": true,
+  "fails": [],
+  "edges and weights run": true
+ },
+ "clock noise x0.8": {
+  "CBN recovered": false,
+  "fails": [
+   "R3"
+  ],
+  "edges and weights run": true
+ },
+ "clock noise x1.25": {
+  "CBN recovered": false,
+  "fails": [
+   "R3"
+  ],
+  "edges and weights run": true
+ },
+ "daylight moves the body": {
+  "CBN recovered": false,
+  "fails": [
+   "R2",
+   "R4"
+  ],
+  "edges and weights run": true
+ },
+ "body as two sources": {
+  "CBN recovered": false,
+  "fails": [
+   "R4",
+   "R5"
+  ],
+  "edges and weights run": true
+ },
+ "daylight 0.25 h late": {
+  "CBN recovered": false,
+  "fails": [
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "edges and weights run": false
+ },
+ "day 1 h longer": {
+  "CBN recovered": false,
+  "fails": [
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "edges and weights run": false
+ },
+ "chronotype spread x1.5": {
+  "CBN recovered": false,
+  "fails": [
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "edges and weights run": false
+ },
+ "chronotype spread x0.67": {
+  "CBN recovered": false,
+  "fails": [
+   "R4",
+   "R5"
+  ],
+  "edges and weights run": false
+ },
+ "body noise x1.5": {
+  "CBN recovered": false,
+  "fails": [
+   "R4",
+   "R5"
+  ],
+  "edges and weights run": false
+ }
+}

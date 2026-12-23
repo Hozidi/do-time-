@@ -1,0 +1,9 @@
+model,fresh_head,free,centroid_correct,mode_correct,mean_TV,cycle_rank_including_ties
+ward,False,X,36,70,0.08566927888491709,2
+ward,False,Y,36,72,0.07710546938425138,2
+ward,True,X,31,8,0.5784913568518228,20
+ward,True,Y,34,16,0.5812131954330536,20
+qwen,False,X,18,16,0.559946852157785,2
+qwen,False,Y,13,16,0.5631936763150294,2
+qwen,True,X,18,15,0.5749825224341617,2
+qwen,True,Y,13,14,0.5776910495594143,2

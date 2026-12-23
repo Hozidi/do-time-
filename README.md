@@ -1,91 +1,70 @@
-# A Brief History of do(Time): causal world models of latent time for clinical decisions
+# A Brief History of do(Time)
 
-Code for a short report on one capability: **telling a broken clock from a changed time**.
+**Learning Time as a Latent Cause.** Hocine Zidi. Research task 4 for the van der Schaar Lab, University of Cambridge, December 2026.
 
-Time is never observed directly. A clinic reads it from clocks, daylight, the body and the order of events, and any
-of these can break. We treat time as a hidden cause and every clock as one of its noisy children. A model that
-understands time acts as well as one told which clock broke, and by Richens and Everitt (2024) a model that keeps
-deciding well across a rich enough family of breaks must have learned an approximate causal model. Everything here
-is simulated from stated mechanisms, apart from one pre-registered test on real kidney patients (ARK).
+> Can a model distinguish the passage of time from changes in the mechanisms through which time is observed?
 
-## Install
+In a simulated hospital ward, I train a transformer (WardPFN) to infer the true hour from clocks, daylight and physiology that can fail, sometimes together. This repository holds the ward, the model, and one folder of results for each section of the paper.
 
-```bash
-git clone https://github.com/Hozidi/do-time- && cd do-time-
-pip install -e .                      # numpy, scipy, networkx, matplotlib
-pip install -e ".[time]"              # + torch and pandas: the PFNs, the kidney agents and the ARK test
-pip install modal && modal setup      # only for the GPU runs (costs below)
+## What the paper finds
+
+| Section | Result | Folder |
+|---|---|---|
+| 2.1 to 2.3 | When delays beat timestamps, when one policy can be optimal under every fault, and how many independent mechanisms that takes | [2.1-2.3_theory](paper/2.1-2.3_theory) |
+| 2.4, 2.5 | With the server three hours fast, dosing error is 2.2% for WardPFN and 38.6% for the same model trained without faults | [2.4-2.5_clock_failures](paper/2.4-2.5_clock_failures) |
+| 2.5 | Swapping six directions of the hidden state for another patient's makes the decision follow that patient in 90% of cases, with every reading held fixed | [2.5_time_inside_the_model](paper/2.5_time_inside_the_model) |
+| 2.6 | The same frozen models get both decisions right in 92.1 to 99.6% of pairs across four schedules. Pretraining on time cuts decision labels 20- to 30-fold on three of four tasks | [2.6_new_schedules](paper/2.6_new_schedules) |
+| 2.7 | In a small clock world the causal network was read back from two agents, and neither handled any of 31 new interventions | [2.7_network_recovery](paper/2.7_network_recovery), [2.7_combining_hidden_states](paper/2.7_combining_hidden_states) |
+| 3 | Timeductor, a pilot on elapsed time | [3_timeductor](paper/3_timeductor) |
+| Appendix C | Kidney function: telling biological change from a change in its measurement | [C_kidney](paper/C_kidney) |
+| Appendices D, E | What decisions can reveal about the ward's network. No recovery is claimed for the ward | [D_identifiability](paper/D_identifiability), [E_ward_recovery](paper/E_ward_recovery) |
+
+## Check it
+
+```sh
+python check_numbers.py                               # the paper's main numbers from the saved results: plain Python, one second
+pip install -e ".[dev]"
+python paper/2.1-2.3_theory/check_maths.py            # the equations, numerically
+python paper/2.6_new_schedules/paired_test.py         # the test of Section 2.6 on eight trained models: laptop, 10 seconds
+python -m pytest -q tests                             # the simulator and the model: half a minute
 ```
 
-## One command per result
+`paired_test.py` needs the trained models, which are too large for GitHub. The link is in [checkpoints](checkpoints).
 
-CPU unless a cost is given. GPU runs go through [Modal](https://modal.com), save a checkpoint every few minutes and
-resume with `--run-id`; download their outputs with `modal volume get lcw-results <folder>`.
+## Read the code in this order
 
-**Part I: latent event times (theory and the PFN heads)**
+1. [`causal_worlds/time_of_day_world.py`](causal_worlds/time_of_day_world.py) is the ward: the hidden hour, the seven readings and the faults (Figure 1).
+2. [`causal_worlds/interventions.py`](causal_worlds/interventions.py) moves the clocks, or moves time itself. This is the paper's central contrast, in 60 lines.
+3. [`causal_worlds/time_of_day_pfn.py`](causal_worlds/time_of_day_pfn.py) is WardPFN: `features`, `build_model`, `train_pfn`, then `p_task`, which turns its distribution over the hour into any schedule's decision.
+4. [`causal_worlds/world3.py`](causal_worlds/world3.py) is the harder ward, where the server, the daylight or the body clock can each be the one that is wrong.
+5. [`paper/2.6_new_schedules/paired_test.py`](paper/2.6_new_schedules/paired_test.py) puts 1 to 4 together in 70 lines.
+6. [`paper/2.7_network_recovery/decoder.py`](paper/2.7_network_recovery/decoder.py) reads a causal network back from yes/no decisions (Richens and Everitt, 2024).
 
-| Result | Command | Time or cost |
-|---|---|---|
-| Train the PFN, three seeds | `modal run --detach modal_pfn.py --seeds 0,1,2 --minutes 60` | about $1 a seed |
-| Tables (crossovers, total correlations) | `python examples/analyse_pfn.py RUN_FOLDER` | seconds |
-| Figure `docs/pfn_heads.png` | `python examples/draw_pfn_figure.py RUN_FOLDER` | seconds |
-
-**Part II: the hospital clock (world 2)**
-
-| Result | Command | Time or cost |
-|---|---|---|
-| Figure `docs/time_of_day_scm_world2.png` | `python examples/draw_time_of_day_scm_world2.py` | seconds |
-| Attainability: can any single policy reach low regret? | `python examples/tod_attainability.py --world 2 --desync 1 --history 12,9,6,3,2,1,0 --n 500` | 30 s |
-| Reference doctors for every ward | `python examples/tod_decision_references.py` | minutes |
-| WardPFN, three arms, twelve test wards | `modal run --detach modal_tod_pfn.py` | 20 min, about $1 |
-| Missing sensor read as blocked | `python examples/tod_missing_as_blocked.py results/state.pt` | a minute |
-| Experiment D (time encoder to decisions) | `modal run --detach modal_tod_pfn.py --decisions-only --time-run RUN` | about $0.60 |
-| Experiment D, LP-FT follow-up and seeds | `--followup-only` and `--seeds-only` (see `modal_tod_pfn.py`) | $0.35 and $0.75 |
-| Figure `docs/time_of_day_experiment_d.png` | `python examples/draw_time_of_day_experiment_d.py` | seconds |
-| Learning curves, cleared or not (trees) | `python examples/tod_learning_curve.py` | minutes |
-
-**Part III: kidney stage as a hidden time**
-
-| Result | Command | Time |
-|---|---|---|
-| One visit: calibration and attainability | `python examples/kidney_single_visit.py` | a minute |
-| Over 18 months: three agents, one seed | `python examples/kidney_train_agents.py --seed 0` (then `1`, `2`) | 5 min a seed |
-| Figure `docs/kidney_time.png` | `python examples/draw_kidney_time.py results` | seconds |
-| Pre-registered test on ARK's real patients | `python examples/kidney_ark.py iohexol_mGFR_eGFR` | seconds |
-| Sensitivity sweep | `python examples/kidney_sweep.py` | 25 min |
-
-The ARK data are not in this repository: clone
-[ARKconsortium/iohexol_mGFR_eGFR](https://github.com/ARKconsortium/iohexol_mGFR_eGFR) and pass its folder.
-
-Saved results sit at the repository root (`results_kidney_*.json`), in `results/tables/` (ward and probe reference
-tables) and in `docs/`. Predictions written before the
-tests they predict: `docs/kidney_predictions.md`, `docs/tod_llm_predictions.md`, `docs/cue_transfer_predictions.md`.
-Tests: `pytest`.
-
-## What to read, in order
-
-| Module | What it is |
+| In the code | In the paper |
 |---|---|
-| `causal_worlds/pfn_theory.py` | Part I in closed form: the exact Gaussian posterior, its total correlations and crossovers |
-| `causal_worlds/pfn_time.py` | Part I learned: one PFN backbone with clock, delay and order-first heads |
-| `causal_worlds/time_of_day_world.py` | Worlds 1 and 2: hidden time, three sources (server, sun, body), their cues and breaks; the ideal doctors and the majority vote |
-| `causal_worlds/time_of_day_pfn.py` | WardPFN: reads a whole ward of records at once |
-| `causal_worlds/kidney_world.py` | Part III, one visit: GFR hidden, creatinine and cystatin C as clocks, CKD-EPI, Bayes readers |
-| `causal_worlds/kidney_time.py` | Part III over time: trajectories, progression calls, the sequence agents |
+| `T`, `server_shift`, `sun_shift`, `jet_lag` | true time *T*, server offset *A*, daylight shift *s*, body shift *j* |
+| `set_world(2)` | the main ward: daylight is always on time (Sections 2.4 to 2.6) |
+| `set_world(3)` | at most one source is wrong, and it can be any of the three (Section 2.5, Appendices D and E) |
+| `robust`, `clean` | trained with faults, trained without them |
+| `break`, `regime` | a fault, and the condition of a ward |
+| `gate` | the three-point criterion |
+| `reader told the break` | the oracle that knows the intervention |
 
-Earlier work in the same repository, not needed for the report: the Learning Causal Worlds pilot (`world.py`,
-`simulator.py`, `filtering.py`, `rollout.py`, `studio.py`, `presets.py`, `text.py`, `llm.py`, `experiment.py`,
-`recovery.py`, `cli.py`, `reference/pilot.py`, `modal_app.py`; its README is `docs/learning_causal_worlds_README.md`; the pilot on its own is public at
-[Hozidi/learning-causal-worlds](https://github.com/Hozidi/learning-causal-worlds)),
-the onset world (`patient_time_world.py`), the transfer of a time encoder (`time_transfer.py`, `time_cues.py`) and
-language-model agents in the time-of-day world (`time_of_day_llm.py`, `time_of_day_run.py`, `modal_tod.py`).
+[`training`](training) holds the four Modal scripts that trained the ward models. You only need them to train the models again.
 
-## Licence
+## On the title
 
-MIT.
+A Brief History of do(Time) carries four layers of meaning:
+
+- A Brief History — the causal sequence pillar: reconstructing chronology from event order and causal delays when clocks are noisy or absent.
+- $\mathrm{do}(\mathrm{Time})$ — the interventional pillar: treating observation time as a latent cause in a structural causal model and distinguishing $p(x \mid \mathrm{do}(\cdot))$ from observational fit $p(x)$.
+- A nod to DAMTP — Stephen Hawking's *A Brief History of Time*, written at Cambridge's Department of Applied Mathematics and Theoretical Physics.
+- "Doin' Time" — a quiet nod to Sublime / Lana Del Rey, and to the stakes of being trapped by a broken clock in a clinical setting.
 
 ---
 
-*On the title:* Hawking's *A Brief History of Time*, Pearl's do-operator, and doing time, which is where timing
-errors in a clinic can end up. Sublime (and Lana Del Rey) fans may spot a fourth. The six pages stay straight-faced;
-the joke lives only here.
+**Use of AI tools.** The ideas, experimental design and interpretation are my own. AI tools helped edit the prose, and the code was written with AI assistance from my design; I ran and checked every result.
+
+I used Modal's free compute credits for the experiments.
+
+[MIT licence](LICENSE)

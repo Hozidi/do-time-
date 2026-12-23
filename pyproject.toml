@@ -4,22 +4,22 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "causal-worlds"
-version = "0.1.0"
-description = "SCM simulator, exact Bayes-optimal reference policy and regret gate for training and certifying LLM agents (Learning Causal Worlds)"
+version = "0.8.0"
+description = "A Brief History of do(Time): learning time as a latent cause"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [{ name = "Hocine Zidi" }]
-dependencies = ["numpy>=1.24", "scipy>=1.10", "networkx>=3.0", "matplotlib>=3.6"]
+dependencies = ["numpy>=1.24", "scipy>=1.10", "torch>=2.2"]
 
 [project.optional-dependencies]
-time = ["torch>=2.2", "pandas>=2.0", "scikit-learn>=1.3"]
-llm = ["torch>=2.2", "transformers>=4.45", "peft>=0.12", "accelerate>=0.30"]
-modal = ["modal>=0.70"]
 dev = ["pytest>=7"]
+figures = ["matplotlib>=3.6"]
+ark = ["pandas>=2.0"]
+training = ["modal>=0.70"]
 
 [tool.setuptools]
-packages = ["causal_worlds"]
+packages = ["causal_worlds", "causal_worlds.ward_recovery"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

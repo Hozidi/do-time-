@@ -1,0 +1,102 @@
+{
+  "kind": "qwen",
+  "source": "15696d6bdaf989d01e40157aefcd292252b929c4505d2dcd5b677842eb36b967",
+  "plan": "503e71953467846d2d3e8fa7535d15422e029938db68b2084c731b1bacefd46a",
+  "data_seed": 840371,
+  "seed": 840379,
+  "recovered": true,
+  "recovery": {
+    "passed": true,
+    "edges": [
+      "T->X",
+      "T->Y"
+    ],
+    "q_error": 0.005324715062191565,
+    "second_q_difference": 0.0011689969505823683,
+    "queries": 648,
+    "rows": {
+      "T": {
+        "max_tv": 0.00924163707697754,
+        "max_entry": 0.006419072534180448,
+        "row_error": 0.011871858317616057,
+        "smallest": 0.10578057949064312,
+        "second_difference": 0.0009761128974854483
+      },
+      "X": {
+        "max_tv": 0.007390106004866226,
+        "max_entry": 0.0060851600911756565,
+        "row_error": 0.0029728360500045348,
+        "smallest": 0.027516031420015352,
+        "second_difference": 0.0015092377141647517
+      },
+      "Y": {
+        "max_tv": 0.008250438720641046,
+        "max_entry": 0.005998523286106505,
+        "row_error": 0.0036677301961658415,
+        "smallest": 0.027878635789737816,
+        "second_difference": 0.0016539262905513885
+      }
+    }
+  },
+  "worst_in_family_pp": 0.06656198160000099,
+  "checkpoint": "ef5f955d7015a494eb5c1810985a0eb66986fb9487ae7190ed7d07e6be508557",
+  "held_out_evaluated": true,
+  "model": "Qwen/Qwen2.5-14B-Instruct",
+  "revision": "cf98f3b3bbb457ad9e2bb7baf9a0125b6b88caa8",
+  "pairs": {
+    "n": 4,
+    "passed": 0,
+    "mean_agent_pct": 21.253162913563862,
+    "mean_bayes_pct": 9.413600792444571,
+    "mean_regression_pct": 9.417450494695073,
+    "regression_passes": 4,
+    "mean_gap_pp": 11.839562121119286,
+    "worst_gap_pp": 35.44544705052199,
+    "posterior_tv": 0.5390316240454751,
+    "naive_controls_fail": 4,
+    "all_controls_fail": 0,
+    "agent_passes_where_all_controls_fail": 0
+  },
+  "novel": {
+    "n": 27,
+    "passed": 0,
+    "mean_agent_pct": 23.17958152694805,
+    "mean_bayes_pct": 10.081086209051787,
+    "mean_regression_pct": 10.08662091316268,
+    "regression_passes": 27,
+    "mean_gap_pp": 13.098495317896257,
+    "worst_gap_pp": 48.937553032377465,
+    "posterior_tv": 0.644605943851092,
+    "naive_controls_fail": 21,
+    "all_controls_fail": 0,
+    "agent_passes_where_all_controls_fail": 0
+  },
+  "singles": {
+    "n": 6,
+    "passed": 0,
+    "mean_agent_pct": 18.66316810877102,
+    "mean_bayes_pct": 8.571830531205453,
+    "mean_regression_pct": 8.580684807504653,
+    "regression_passes": 6,
+    "mean_gap_pp": 10.091337577565563,
+    "worst_gap_pp": 40.77612657918801,
+    "posterior_tv": 0.48961015274820713,
+    "naive_controls_fail": 0,
+    "all_controls_fail": 0,
+    "agent_passes_where_all_controls_fail": 0
+  },
+  "mixed": {
+    "n": 21,
+    "passed": 0,
+    "mean_agent_pct": 24.469985360712908,
+    "mean_bayes_pct": 10.512302117007883,
+    "mean_regression_pct": 10.516888371922114,
+    "regression_passes": 21,
+    "mean_gap_pp": 13.957683243705029,
+    "worst_gap_pp": 48.937553032377465,
+    "posterior_tv": 0.6888904555947735,
+    "naive_controls_fail": 21,
+    "all_controls_fail": 0,
+    "agent_passes_where_all_controls_fail": 0
+  }
+}

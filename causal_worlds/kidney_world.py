@@ -3,10 +3,10 @@ Kidney stage as a hidden time: one clinic visit, simulated from published physio
 
 In plain words
 --------------
-The kidney's true filtering rate, GFR, is hidden. It sets the disease stage (KDIGO G1 to G5). A doctor never sees GFR;
+The kidney's true filtering rate, GFR, is hidden. It sets the disease stage (KDIGO G1 to G5). A clinician never sees GFR;
 they see two blood markers, creatinine and cystatin C, which act like two clocks reading the hidden stage. Each marker
 can be "broken" by something that has nothing to do with the kidney: a drug (trimethoprim), a diet, or steroids. This
-module builds that world, the equations doctors use today (CKD-EPI), and an ideal Bayes reader that knows the world.
+module builds that world, the equations clinicians use today (CKD-EPI), and an ideal Bayes reader that knows the world.
 
 The world (one visit)
 ---------------------
@@ -163,7 +163,7 @@ def sample_mixture(n: int, rng: np.random.Generator, prior: Optional[Dict[str, f
 
 
 # ------------------------------------------------------------------------------------------------ Bayes readers
-# The ideal doctor: for every GFR on the grid, how likely are this patient's two readings? Unknown magnitudes
+# The ideal reader: for every GFR on the grid, how likely are this patient's two readings? Unknown magnitudes
 # (s, and f, g or c) are averaged out over a small grid of their own (a quadrature).
 _Q = (np.arange(16) + 0.5) / 16                                      # 16 midpoints of [0, 1]
 
@@ -209,7 +209,7 @@ def likelihood(x: Dict[str, np.ndarray], kind: str, p: Params = P, use_weight: b
 
 def posterior(x, kinds, weights=None, p: Params = P, use_weight: bool = True, chunk: int = 200) -> np.ndarray:
     """(n, G) posterior over the grid under a mixture of kinds.
-    kinds=[k] is the doctor told the intervention; kinds=KINDS with weights=PRIOR is the robust reader."""
+    kinds=[k] is the reader told the intervention; kinds=KINDS with weights=PRIOR is the robust reader."""
     weights = weights or {k: 1.0 for k in kinds}
     n = len(x["scr"])
     if n > chunk:                                                    # 200 patients at a time keeps memory small

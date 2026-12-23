@@ -1,0 +1,7 @@
+# Fresh donor check
+
+This check follows exploratory analysis of the 2- and 6-dimensional patterns. The main comparison was set before viewing these results.
+
+Reuse each of the six trained continuous-time WardPFNs and the same frozen six time directions estimated on the 14,000 labelled training examples. New test cases have a server shifted d hours for d in ±2, ±3, ±4, ±5 and ±6, all familiar fault sizes. Each size has 500 new records in 20 wards of 25, with uniformly distributed true times. The donor is a separately simulated individual in a different, clean ward observed at t+d, with independent sensor noise and chronotype. Expected displayed times agree across the two, and no donor readings go into the recipient's raw input. A control donor follows the identical clean-ward simulation at the recipient's original true time t.
+
+Swap six time-associated coordinates and score the fraction of predicted hours within one hour of donor true time. Compare unedited inputs, six fault directions, six random directions, eight norm-preserving coordinate shuffles of each actual edit, and full-representation replacement. Measure how often the dosing action follows the target when its ground truth changes. Check movement with a same-time donor and when the correct action is unchanged. Retain every model and every shift. These are synthetic, within-family interventions and a post-hoc experimental design, not an independently preregistered result.

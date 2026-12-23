@@ -1,0 +1,24 @@
+{
+  "ward": {
+    "in_family_max_difference": 6.896257400512695e-05,
+    "pairs": {
+      "max_difference": 4.018843173980713e-05,
+      "changed_binary_actions": 0
+    },
+    "novel": {
+      "max_difference": 4.4286251068115234e-05,
+      "changed_binary_actions": 0
+    }
+  },
+  "qwen": {
+    "in_family_max_difference": 1.0728836059570312e-06,
+    "pairs": {
+      "max_difference": 1.1622905731201172e-06,
+      "changed_binary_actions": 0
+    },
+    "novel": {
+      "max_difference": 1.3709068298339844e-06,
+      "changed_binary_actions": 0
+    }
+  }
+}

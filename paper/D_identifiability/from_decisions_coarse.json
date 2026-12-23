@@ -1,0 +1,334 @@
+{
+ "chronotype spread x1.5": {
+  "best domain": "body only: body +2 h",
+  "records with a flip": 1240,
+  "median |dq*|": 0.1026,
+  "share |dq*| > 0.05": 0.843,
+  "by domain": {
+   "light only: daylight +2 h": {
+    "records with a flip": 1042,
+    "median |dq*|": 0.0,
+    "share |dq*| > 0.05": 0.0
+   },
+   "light only: daylight -1 h": {
+    "records with a flip": 816,
+    "median |dq*|": 0.0,
+    "share |dq*| > 0.05": 0.0
+   },
+   "body only: body +2 h": {
+    "records with a flip": 1240,
+    "median |dq*|": 0.1026,
+    "share |dq*| > 0.05": 0.843
+   },
+   "body only: body -1 h": {
+    "records with a flip": 750,
+    "median |dq*|": 0.0547,
+    "share |dq*| > 0.05": 0.547
+   },
+   "clocks only: clock 1 +0.5 h": {
+    "records with a flip": 108,
+    "median |dq*|": 0.0,
+    "share |dq*| > 0.05": 0.0
+   },
+   "clocks only: server +3 h": {
+    "records with a flip": 868,
+    "median |dq*|": 0.0,
+    "share |dq*| > 0.05": 0.0
+   },
+   "light and body: daylight +2 h": {
+    "records with a flip": 1100,
+    "median |dq*|": 0.0491,
+    "share |dq*| > 0.05": 0.486
+   },
+   "light and body: body +2 h": {
+    "records with a flip": 112,
+    "median |dq*|": 0.0779,
+    "share |dq*| > 0.05": 0.554
+   },
+   "everything: server +3 h": {
+    "records with a flip": 885,
+    "median |dq*|": 0.0,
+    "share |dq*| > 0.05": 0.001
+   },
+   "everything: clock 1 +0.5 h": {
+    "records with a flip": 113,
+    "median |dq*|": 0.0,
+    "share |dq*| > 0.05": 0.009
+   },
+   "body only: cortisol level +0.3": {
+    "records with a flip": 905,
+    "median |dq*|": 0.0,
+    "share |dq*| > 0.05": 0.104
+   },
+   "body only: temperature level -0.3": {
+    "records with a flip": 473,
+    "median |dq*|": 0.0,
+    "share |dq*| > 0.05": 0.159
+   },
+   "light only: light level +0.2": {
+    "records with a flip": 460,
+    "median |dq*|": 0.0,
+    "share |dq*| > 0.05": 0.0
+   },
+   "light and clocks: server +1 h": {
+    "records with a flip": 827,
+    "median |dq*|": 0.0,
+    "share |dq*| > 0.05": 0.0
+   },
+   "light and clocks: clock 1 +1 h": {
+    "records with a flip": 235,
+    "median |dq*|": 0.0,
+    "share |dq*| > 0.05": 0.0
+   }
+  }
+ },
+ "chronotype spread x0.67": {
+  "best domain": "light and body: body +2 h",
+  "records with a flip": 159,
+  "median |dq*|": 0.1314,
+  "share |dq*| > 0.05": 0.623,
+  "by domain": {
+   "light only: daylight +2 h": {
+    "records with a flip": 1042,
+    "median |dq*|": 0.0,
+    "share |dq*| > 0.05": 0.0
+   },
+   "light only: daylight -1 h": {
+    "records with a flip": 816,
+    "median |dq*|": 0.0,
+    "share |dq*| > 0.05": 0.0
+   },
+   "body only: body +2 h": {
+    "records with a flip": 1223,
+    "median |dq*|": 0.0542,
+    "share |dq*| > 0.05": 0.56
+   },
+   "body only: body -1 h": {
+    "records with a flip": 742,
+    "median |dq*|": 0.0201,
+    "share |dq*| > 0.05": 0.175
+   },
+   "clocks only: clock 1 +0.5 h": {
+    "records with a flip": 108,
+    "median |dq*|": 0.0,
+    "share |dq*| > 0.05": 0.0
+   },
+   "clocks only: server +3 h": {
+    "records with a flip": 868,
+    "median |dq*|": 0.0,
+    "share |dq*| > 0.05": 0.0
+   },
+   "light and body: daylight +2 h": {
+    "records with a flip": 1110,
+    "median |dq*|": 0.0337,
+    "share |dq*| > 0.05": 0.371
+   },
+   "light and body: body +2 h": {
+    "records with a flip": 159,
+    "median |dq*|": 0.1314,
+    "share |dq*| > 0.05": 0.623
+   },
+   "everything: server +3 h": {
+    "records with a flip": 885,
+    "median |dq*|": 0.0,
+    "share |dq*| > 0.05": 0.0
+   },
+   "everything: clock 1 +0.5 h": {
+    "records with a flip": 112,
+    "median |dq*|": 0.0,
+    "share |dq*| > 0.05": 0.0
+   },
+   "body only: cortisol level +0.3": {
+    "records with a flip": 908,
+    "median |dq*|": 0.0,
+    "share |dq*| > 0.05": 0.075
+   },
+   "body only: temperature level -0.3": {
+    "records with a flip": 467,
+    "median |dq*|": 0.0,
+    "share |dq*| > 0.05": 0.128
+   },
+   "light only: light level +0.2": {
+    "records with a flip": 460,
+    "median |dq*|": 0.0,
+    "share |dq*| > 0.05": 0.0
+   },
+   "light and clocks: server +1 h": {
+    "records with a flip": 827,
+    "median |dq*|": 0.0,
+    "share |dq*| > 0.05": 0.0
+   },
+   "light and clocks: clock 1 +1 h": {
+    "records with a flip": 235,
+    "median |dq*|": 0.0,
+    "share |dq*| > 0.05": 0.0
+   }
+  }
+ },
+ "body noise x1.5": {
+  "best domain": "light and body: body +2 h",
+  "records with a flip": 109,
+  "median |dq*|": 0.0786,
+  "share |dq*| > 0.05": 0.569,
+  "by domain": {
+   "light only: daylight +2 h": {
+    "records with a flip": 1042,
+    "median |dq*|": 0.0,
+    "share |dq*| > 0.05": 0.0
+   },
+   "light only: daylight -1 h": {
+    "records with a flip": 816,
+    "median |dq*|": 0.0,
+    "share |dq*| > 0.05": 0.0
+   },
+   "body only: body +2 h": {
+    "records with a flip": 1234,
+    "median |dq*|": 0.0402,
+    "share |dq*| > 0.05": 0.367
+   },
+   "body only: body -1 h": {
+    "records with a flip": 728,
+    "median |dq*|": 0.0224,
+    "share |dq*| > 0.05": 0.102
+   },
+   "clocks only: clock 1 +0.5 h": {
+    "records with a flip": 108,
+    "median |dq*|": 0.0,
+    "share |dq*| > 0.05": 0.0
+   },
+   "clocks only: server +3 h": {
+    "records with a flip": 868,
+    "median |dq*|": 0.0,
+    "share |dq*| > 0.05": 0.0
+   },
+   "light and body: daylight +2 h": {
+    "records with a flip": 1101,
+    "median |dq*|": 0.0283,
+    "share |dq*| > 0.05": 0.327
+   },
+   "light and body: body +2 h": {
+    "records with a flip": 109,
+    "median |dq*|": 0.0786,
+    "share |dq*| > 0.05": 0.569
+   },
+   "everything: server +3 h": {
+    "records with a flip": 885,
+    "median |dq*|": 0.0,
+    "share |dq*| > 0.05": 0.001
+   },
+   "everything: clock 1 +0.5 h": {
+    "records with a flip": 113,
+    "median |dq*|": 0.0,
+    "share |dq*| > 0.05": 0.009
+   },
+   "body only: cortisol level +0.3": {
+    "records with a flip": 895,
+    "median |dq*|": 0.0127,
+    "share |dq*| > 0.05": 0.27
+   },
+   "body only: temperature level -0.3": {
+    "records with a flip": 464,
+    "median |dq*|": 0.0064,
+    "share |dq*| > 0.05": 0.254
+   },
+   "light only: light level +0.2": {
+    "records with a flip": 460,
+    "median |dq*|": 0.0,
+    "share |dq*| > 0.05": 0.0
+   },
+   "light and clocks: server +1 h": {
+    "records with a flip": 827,
+    "median |dq*|": 0.0,
+    "share |dq*| > 0.05": 0.0
+   },
+   "light and clocks: clock 1 +1 h": {
+    "records with a flip": 235,
+    "median |dq*|": 0.0,
+    "share |dq*| > 0.05": 0.0
+   }
+  }
+ },
+ "body noise x0.67": {
+  "best domain": "light and body: body +2 h",
+  "records with a flip": 162,
+  "median |dq*|": 0.0297,
+  "share |dq*| > 0.05": 0.444,
+  "by domain": {
+   "light only: daylight +2 h": {
+    "records with a flip": 1042,
+    "median |dq*|": 0.0,
+    "share |dq*| > 0.05": 0.0
+   },
+   "light only: daylight -1 h": {
+    "records with a flip": 816,
+    "median |dq*|": 0.0,
+    "share |dq*| > 0.05": 0.0
+   },
+   "body only: body +2 h": {
+    "records with a flip": 1224,
+    "median |dq*|": 0.0182,
+    "share |dq*| > 0.05": 0.045
+   },
+   "body only: body -1 h": {
+    "records with a flip": 723,
+    "median |dq*|": 0.0114,
+    "share |dq*| > 0.05": 0.029
+   },
+   "clocks only: clock 1 +0.5 h": {
+    "records with a flip": 108,
+    "median |dq*|": 0.0,
+    "share |dq*| > 0.05": 0.0
+   },
+   "clocks only: server +3 h": {
+    "records with a flip": 868,
+    "median |dq*|": 0.0,
+    "share |dq*| > 0.05": 0.0
+   },
+   "light and body: daylight +2 h": {
+    "records with a flip": 1105,
+    "median |dq*|": 0.0136,
+    "share |dq*| > 0.05": 0.15
+   },
+   "light and body: body +2 h": {
+    "records with a flip": 162,
+    "median |dq*|": 0.0297,
+    "share |dq*| > 0.05": 0.444
+   },
+   "everything: server +3 h": {
+    "records with a flip": 886,
+    "median |dq*|": 0.0,
+    "share |dq*| > 0.05": 0.001
+   },
+   "everything: clock 1 +0.5 h": {
+    "records with a flip": 112,
+    "median |dq*|": 0.0,
+    "share |dq*| > 0.05": 0.0
+   },
+   "body only: cortisol level +0.3": {
+    "records with a flip": 892,
+    "median |dq*|": 0.0,
+    "share |dq*| > 0.05": 0.087
+   },
+   "body only: temperature level -0.3": {
+    "records with a flip": 445,
+    "median |dq*|": 0.0,
+    "share |dq*| > 0.05": 0.085
+   },
+   "light only: light level +0.2": {
+    "records with a flip": 460,
+    "median |dq*|": 0.0,
+    "share |dq*| > 0.05": 0.0
+   },
+   "light and clocks: server +1 h": {
+    "records with a flip": 827,
+    "median |dq*|": 0.0,
+    "share |dq*| > 0.05": 0.0
+   },
+   "light and clocks: clock 1 +1 h": {
+    "records with a flip": 235,
+    "median |dq*|": 0.0,
+    "share |dq*| > 0.05": 0.0
+   }
+  }
+ }
+}
